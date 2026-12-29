@@ -1,2 +1,8 @@
-# poe2-guides
-Witch and Shadow for now
+# PoE2 build guides
+
+Open the guides here: https://danne023.github.io/poe2-guides/
+
+- **Trap Infiltrator Shadow** (`shadow.html`)
+- **Minion Army Witch** (`witch.html`)
+
+Refresh the page to get the latest version. Your checkmarks are saved in your own browser.
