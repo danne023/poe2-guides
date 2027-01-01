@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "core": {
+  "v": 500,
+  "n": "0.5.0",
+  "note": []
+ },
+ "app": {
+  "v": 500,
+  "n": "0.5.0",
+  "file": "app-500.gz",
+  "sha": "36aa4ad7b9ad6d01b46dab8aeae5e6034e911e813efdcced15d46156d5fb261a",
+  "size": 203839,
+  "api": 1,
+  "note": [
+   "First version with updates"
+  ]
+ },
+ "builds": [
+  {
+   "id": "dagger",
+   "v": 1,
+   "n": "Nightfall Assassin Shadow",
+   "file": "dagger-1.gz",
+   "sha": "05cc9e4ea771af26e10e289bfe9d1c6a3d0be58fd91bc7a6e4fb68f7cc229f72",
+   "size": 288087,
+   "api": 1,
+   "note": [
+    "First version"
+   ]
+  },
+  {
+   "id": "shadow",
+   "v": 1,
+   "n": "Trap Infiltrator Shadow",
+   "file": "shadow-1.gz",
+   "sha": "a6772a0782af05529f0dc5f448c3bcf1eade48868724375980677be25db614fd",
+   "size": 290040,
+   "api": 1,
+   "note": [
+    "First version"
+   ]
+  },
+  {
+   "id": "witch",
+   "v": 1,
+   "n": "Minion Army Witch",
+   "file": "witch-1.gz",
+   "sha": "adbbfe82934e4f9b7a14123fe79450610eba1b857766e88a459c9cdce2e6fb1e",
+   "size": 301342,
+   "api": 1,
+   "note": [
+    "First version"
+   ]
+  },
+  {
+   "id": "duelist",
+   "v": 1,
+   "n": "Explosive Bleed Duelist",
+   "file": "duelist-1.gz",
+   "sha": "afc8a84c17feda3563ce7d34d94f428e578560f658391d0205aaf3b0385b21db",
+   "size": 303492,
+   "api": 1,
+   "note": [
+    "First version"
+   ]
+  }
+ ]
+}
