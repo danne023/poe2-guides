@@ -5,10 +5,13 @@
   "note": []
  },
  "app": {
-  "v": 500,
-  "n": "0.5.0",
+  "v": 600,
+  "n": "0.6.0",
   "note": [
-   "First version with updates"
+   "New look: darker and calmer, closer to the game",
+   "One plain font that is easier to read",
+   "Every group has its own box with a title and lines",
+   "Messages no longer cover your buttons"
   ]
  },
  "dagger": {

@@ -6,14 +6,17 @@
   "note": []
  },
  "app": {
-  "v": 500,
-  "n": "0.5.0",
-  "file": "app-500.gz",
-  "sha": "36aa4ad7b9ad6d01b46dab8aeae5e6034e911e813efdcced15d46156d5fb261a",
-  "size": 203839,
+  "v": 600,
+  "n": "0.6.0",
+  "file": "app-600.gz",
+  "sha": "0491aa72b749bf022a140a2fc33a0ca1fd53f1db23eaf1af4c4ae3bc42502351",
+  "size": 135711,
   "api": 1,
   "note": [
-   "First version with updates"
+   "New look: darker and calmer, closer to the game",
+   "One plain font that is easier to read",
+   "Every group has its own box with a title and lines",
+   "Messages no longer cover your buttons"
   ]
  },
  "builds": [

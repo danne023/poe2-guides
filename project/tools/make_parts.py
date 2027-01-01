@@ -5,8 +5,9 @@ B={'dagger':('Nightfall Assassin Shadow','Nightfall','Nightfall Assassin','Night
 C={'shadow':'Shadow|Infiltrator|Assassin','dagger':'Shadow|Assassin|Infiltrator','witch':'Witch|Infernalist|Blood Mage|Lich|Abyssal Lich','duelist':'Duelist|Master at Arms|Knight'}
 X=json.load(open(W+'overlay/screens/build-cards.json'))
 css=open(W+'overlay/screens/window.css').read()+'@keyframes flx{to{stroke-dashoffset:-34}}.flx{animation:flx 1s linear infinite}@media(prefers-reduced-motion:reduce){.flx{animation:none}}'
-h=open(W+'build/site/dagger.html').read();i=h.index('<style>\n@font-face');fonts=h[i+8:h.index('</style>',i)]
-mods={'app':dict(m='app',api=1,v=V['app']['v'],n=V['app']['n'],js=open(W+'overlay/screens/window.js').read(),css=css,start=open(W+'overlay/screens/home.html').read().replace('/*FONTS*/',fonts))}
+import base64
+fonts=''.join("@font-face{font-family:'Source Sans 3';font-weight:%d;src:url(data:font/woff2;base64,%s) format('woff2')}"%(w,base64.b64encode(open(W+f'guides/fonts/source-sans-3-latin-{w}-normal.woff2','rb').read()).decode()) for w in(400,600,700))
+mods={'app':dict(m='app',api=1,v=V['app']['v'],n=V['app']['n'],js=open(W+'overlay/screens/window.js').read(),css=css.replace('/*FONTS*/',fonts),start=open(W+'overlay/screens/home.html').read().replace('/*FONTS*/',fonts))}
 for g,(f,n,t,full) in B.items():mods[g]=dict(m='build',api=1,id=g,o=list(B).index(g)+1,v=V[g]['v'],n=n,title=t,full=full,cls=C[g].split('|'),card=X[g],html=open(W+f'build/site/{g}.html').read())
 def pack(o):return gzip.compress(json.dumps(o,ensure_ascii=False,separators=(',',':')).encode(),9,mtime=0)
 pub=sys.argv[1] if len(sys.argv)>1 else W+'build/site/app';shutil.rmtree(pub,ignore_errors=True);os.makedirs(pub)

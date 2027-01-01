@@ -1,0 +1,2 @@
+/* a pretend GitHub that gives exactly the files in build/site/app: does the exe that people already have take them? */
+const X=require('../program/pretend-github.js'),fs=require('fs'),D=__dirname+'/../../build/site/app/',W={};X.start(W,'x');X.S.list=JSON.parse(fs.readFileSync(D+'list.json'));for(const f of fs.readdirSync(D))if(f.endsWith('.gz'))X.S.files[f]=fs.readFileSync(D+f);console.log('up');setTimeout(()=>process.exit(),400000);
