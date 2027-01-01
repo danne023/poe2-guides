@@ -1,0 +1,3 @@
+const go={s3:[3,2],s2:[2],s4:[3,2],s5:[2],s6:[3,0],s8:[3,2],s7:[3,0],s0:[3,2],s9:[2],s10:[3,0],s13:[3,2],s12:[3,0],s14:[3,2],s16:[3,0],s18:[3,0],s21:[3,2],s22:[3,2],s19:[2],s20:[3,0],t2:[3,0],t3:[3,2],t4:[3,2],t5:[3,2],t6:[3,2],t7:[2],u5:[2],u2:[3,2],u3:[3,2],u4:[3,1],v1:[3,2],v2:[3,0],v3:[3,2]};
+const WHEN={s4:5,s8:10,s7:'Freythorn',s13:16,s11:'Trial of the Sekhemas',s12:'Trial of the Sekhemas',s14:27,s17:'The Temple of Chaos',s16:'The Azak Bog',s18:45,s21:45,s22:49,s19:52,s20:'Blighted Crypt',t1:70,t3:76,u1:85};
+const ENDS=[['b','Nightfall','Normal gear, nothing special to buy. Start here.'],['s','Big Hits','The same build with one special belt. About 15% more boss damage in my numbers.']];

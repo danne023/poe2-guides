@@ -1,0 +1,1609 @@
+{
+ "name": "Nightfall Assassin Shadow",
+ "author": "PoE2 guides",
+ "link": "https://danne023.github.io/poe2-guides/dagger.html",
+ "description": "Nightfall. Normal gear, nothing special to buy. Start here. Calculated, not play-tested. The link has the full guide with pictures.",
+ "ascendancy": "Shadow1",
+ "passives": [
+  {
+   "id": "attack_speed25",
+   "level_interval": [
+    2,
+    100
+   ],
+   "additional_text": "Point 1"
+  },
+  {
+   "id": "intelligence3",
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "Point 2: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence4",
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "Point 3: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence5",
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "Point 4: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "Point 5: Everything you do is faster"
+  },
+  {
+   "id": "intelligence9",
+   "level_interval": [
+    7,
+    100
+   ],
+   "additional_text": "Point 6: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence10",
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Point 7: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity6",
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "Point 8: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity5",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 9: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "energy_shield_recovery5",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 10"
+  },
+  {
+   "id": "energy_shield_recovery12",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 11: A lot more damage from hiding"
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "Point 12"
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 13: More evasion and energy shield"
+  },
+  {
+   "id": "lightning43",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 14"
+  },
+  {
+   "id": "lightning41",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 15: More damage after you pull out metal"
+  },
+  {
+   "id": "attack41__",
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Point 16"
+  },
+  {
+   "id": "attack42",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Point 17"
+  },
+  {
+   "id": "attack43",
+   "level_interval": [
+    15,
+    100
+   ],
+   "additional_text": "Point 18"
+  },
+  {
+   "id": "attack45",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Point 19: More attack damage"
+  },
+  {
+   "id": "attributes28",
+   "level_interval": [
+    17,
+    100
+   ],
+   "additional_text": "Point 20: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence7",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 21: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "blind18",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 22"
+  },
+  {
+   "id": "blind16",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 23"
+  },
+  {
+   "id": "blind14",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 24"
+  },
+  {
+   "id": "blind12",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 25: More damage to blinded enemies, and Shroud blinds them"
+  },
+  {
+   "id": "mana_regeneration11",
+   "level_interval": [
+    19,
+    100
+   ],
+   "additional_text": "Point 26"
+  },
+  {
+   "id": "mana_regeneration8",
+   "level_interval": [
+    20,
+    100
+   ],
+   "additional_text": "Point 27"
+  },
+  {
+   "id": "mana_regeneration17",
+   "level_interval": [
+    21,
+    100
+   ],
+   "additional_text": "Point 28: Skills cost less mana, and mana comes back faster"
+  },
+  {
+   "id": "dexterity10",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Point 29: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity11",
+   "level_interval": [
+    23,
+    100
+   ],
+   "additional_text": "Point 30: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity39",
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "Point 31: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity40",
+   "level_interval": [
+    25,
+    100
+   ],
+   "additional_text": "Point 32: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity42",
+   "level_interval": [
+    26,
+    100
+   ],
+   "additional_text": "Point 33: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity41",
+   "level_interval": [
+    27,
+    100
+   ],
+   "additional_text": "Point 34: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attributes26",
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "Point 35: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "blind1",
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "Point 36"
+  },
+  {
+   "id": "blind2",
+   "level_interval": [
+    30,
+    100
+   ],
+   "additional_text": "Point 37"
+  },
+  {
+   "id": "blind9",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 38: Blinded enemies miss you more"
+  },
+  {
+   "id": "attributes41",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 39: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence66",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 40: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attributes25",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 41: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "monkchakra1",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 42"
+  },
+  {
+   "id": "monkchakra2_",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Point 43"
+  },
+  {
+   "id": "monkchakra3",
+   "level_interval": [
+    33,
+    100
+   ],
+   "additional_text": "Point 44"
+  },
+  {
+   "id": "monkchakra6",
+   "level_interval": [
+    34,
+    100
+   ],
+   "additional_text": "Point 45: You attack faster, and mana takes some of the hits"
+  },
+  {
+   "id": "attack22",
+   "level_interval": [
+    35,
+    100
+   ],
+   "additional_text": "Point 46"
+  },
+  {
+   "id": "attack_speed5",
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Point 47"
+  },
+  {
+   "id": "attack_speed30",
+   "level_interval": [
+    37,
+    100
+   ],
+   "additional_text": "Point 48: You attack faster, +10 Strength"
+  },
+  {
+   "id": "intelligence25",
+   "level_interval": [
+    38,
+    100
+   ],
+   "additional_text": "Point 49: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity9",
+   "level_interval": [
+    39,
+    100
+   ],
+   "additional_text": "Point 50: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "shadow_stealth24",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "Point 51"
+  },
+  {
+   "id": "shadow_stealth22_",
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "Point 52"
+  },
+  {
+   "id": "shadow_stealth23_",
+   "level_interval": [
+    42,
+    100
+   ],
+   "additional_text": "Point 53"
+  },
+  {
+   "id": "shadow_stealth6",
+   "level_interval": [
+    43,
+    100
+   ],
+   "additional_text": "Point 54: You can hold 5 more Darkness"
+  },
+  {
+   "id": "dexterity7",
+   "level_interval": [
+    44,
+    100
+   ],
+   "additional_text": "Point 55: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "shadow_stealth21",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 56"
+  },
+  {
+   "id": "shadow_stealth19",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 57"
+  },
+  {
+   "id": "shadow_stealth11",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 58"
+  },
+  {
+   "id": "shadow_stealth4",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 59: One more Shade"
+  },
+  {
+   "id": "chaos8",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 60"
+  },
+  {
+   "id": "chaos6",
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Point 61"
+  },
+  {
+   "id": "chaos35",
+   "level_interval": [
+    47,
+    100
+   ],
+   "additional_text": "Point 62: More physical damage, +10 Strength"
+  },
+  {
+   "id": "attributes22_",
+   "level_interval": [
+    48,
+    100
+   ],
+   "additional_text": "Point 63: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attributes35",
+   "level_interval": [
+    49,
+    100
+   ],
+   "additional_text": "Point 64: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attributes75",
+   "level_interval": [
+    50,
+    100
+   ],
+   "additional_text": "Point 65: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "shadow_impale18",
+   "level_interval": [
+    51,
+    100
+   ],
+   "additional_text": "Point 66"
+  },
+  {
+   "id": "shadow_impale24",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Point 67"
+  },
+  {
+   "id": "shadow_stealth20",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 68"
+  },
+  {
+   "id": "shadow_stealth5",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 69: One more Shade"
+  },
+  {
+   "id": "physical47",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 70"
+  },
+  {
+   "id": "physical46",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 71"
+  },
+  {
+   "id": "physical49",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 72"
+  },
+  {
+   "id": "physical40",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Point 73: Extra physical damage"
+  },
+  {
+   "id": "jewel_slot2003",
+   "level_interval": [
+    55,
+    100
+   ],
+   "additional_text": "Point 74: Put a jewel here. About 9% more damage each with a good one"
+  },
+  {
+   "id": "attack18",
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "Point 75"
+  },
+  {
+   "id": "mana_leech2",
+   "level_interval": [
+    57,
+    100
+   ],
+   "additional_text": "Point 76"
+  },
+  {
+   "id": "accuracy30",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Point 77: Much more damage to rare enemies and bosses"
+  },
+  {
+   "id": "evasion_and_energy_shield5",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 78"
+  },
+  {
+   "id": "evasion_and_energy_shield8",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 79"
+  },
+  {
+   "id": "evasion_and_energy_shield22",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 80"
+  },
+  {
+   "id": "evasion_and_energy_shield11",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 81: Your body armour also gives energy shield"
+  },
+  {
+   "id": "criticals10",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 82"
+  },
+  {
+   "id": "criticals45",
+   "level_interval": [
+    60,
+    100
+   ],
+   "additional_text": "Point 83"
+  },
+  {
+   "id": "criticals29",
+   "level_interval": [
+    61,
+    100
+   ],
+   "additional_text": "Point 84: You pick up everything around you when you leave hiding"
+  },
+  {
+   "id": "criticals13",
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Point 85"
+  },
+  {
+   "id": "criticals19",
+   "level_interval": [
+    63,
+    100
+   ],
+   "additional_text": "Point 86"
+  },
+  {
+   "id": "criticals50",
+   "level_interval": [
+    64,
+    100
+   ],
+   "additional_text": "Point 87: Bigger critical hits from hiding"
+  },
+  {
+   "id": "jewel_slot2004",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "Point 88: Put a jewel here. About 9% more damage each with a good one"
+  },
+  {
+   "id": "dexterity38",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Point 89: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity36",
+   "level_interval": [
+    67,
+    100
+   ],
+   "additional_text": "Point 90: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "blind5",
+   "level_interval": [
+    68,
+    100
+   ],
+   "additional_text": "Point 91"
+  },
+  {
+   "id": "blind7",
+   "level_interval": [
+    69,
+    100
+   ],
+   "additional_text": "Point 92"
+  },
+  {
+   "id": "blind10",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Point 93: More damage to blinded enemies"
+  },
+  {
+   "id": "evasion_and_energy_shield30",
+   "level_interval": [
+    71,
+    100
+   ],
+   "additional_text": "Point 94"
+  },
+  {
+   "id": "evasion_and_energy_shield36",
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "Point 95"
+  },
+  {
+   "id": "evasion_and_energy_shield32",
+   "level_interval": [
+    73,
+    100
+   ],
+   "additional_text": "Point 96"
+  },
+  {
+   "id": "evasion_and_energy_shield31",
+   "level_interval": [
+    74,
+    100
+   ],
+   "additional_text": "Point 97: More evasion, energy shield and resistance"
+  },
+  {
+   "id": "criticals12",
+   "level_interval": [
+    75,
+    100
+   ],
+   "additional_text": "Point 98"
+  },
+  {
+   "id": "criticals3",
+   "level_interval": [
+    76,
+    100
+   ],
+   "additional_text": "Point 99: Bigger critical hits, and kills give mana"
+  },
+  {
+   "id": "physical5",
+   "level_interval": [
+    77,
+    100
+   ],
+   "additional_text": "Point 100"
+  },
+  {
+   "id": "physical4",
+   "level_interval": [
+    78,
+    100
+   ],
+   "additional_text": "Point 101"
+  },
+  {
+   "id": "physical3",
+   "level_interval": [
+    79,
+    100
+   ],
+   "additional_text": "Point 102"
+  },
+  {
+   "id": "physical32__",
+   "level_interval": [
+    80,
+    100
+   ],
+   "additional_text": "Point 103: More physical damage"
+  },
+  {
+   "id": "physical30",
+   "level_interval": [
+    81,
+    100
+   ],
+   "additional_text": "Point 104: Bigger critical hits"
+  },
+  {
+   "id": "attack13_",
+   "level_interval": [
+    82,
+    100
+   ],
+   "additional_text": "Point 105"
+  },
+  {
+   "id": "attack14",
+   "level_interval": [
+    83,
+    100
+   ],
+   "additional_text": "Point 106"
+  },
+  {
+   "id": "attack16",
+   "level_interval": [
+    84,
+    100
+   ],
+   "additional_text": "Point 107: More damage, and Blind works better"
+  },
+  {
+   "id": "attack_speed57",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Point 108"
+  },
+  {
+   "id": "attack_speed59",
+   "level_interval": [
+    86,
+    100
+   ],
+   "additional_text": "Point 109"
+  },
+  {
+   "id": "attack_speed60_",
+   "level_interval": [
+    87,
+    100
+   ],
+   "additional_text": "Point 110: You attack faster and dodge more"
+  },
+  {
+   "id": "evasion_and_energy_shield17",
+   "level_interval": [
+    88,
+    100
+   ],
+   "additional_text": "Point 111"
+  },
+  {
+   "id": "evasion_and_energy_shield15",
+   "level_interval": [
+    89,
+    100
+   ],
+   "additional_text": "Point 112: Harder to hit, and you move faster"
+  },
+  {
+   "id": "evasion_and_energy_shield34",
+   "level_interval": [
+    90,
+    100
+   ],
+   "additional_text": "Point 113"
+  },
+  {
+   "id": "evasion_and_energy_shield28",
+   "level_interval": [
+    91,
+    100
+   ],
+   "additional_text": "Point 114: Resistance, and energy shield comes back sooner"
+  },
+  {
+   "id": "AscendancyShadow1Small7",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Darkness Effect"
+  },
+  {
+   "id": "AscendancyShadow1Notable6",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "First Blood"
+  },
+  {
+   "id": "AscendancyShadow1Small5",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Ambush Damage"
+  },
+  {
+   "id": "AscendancyShadow1Notable8",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Dark Fortune"
+  },
+  {
+   "id": "AscendancyShadow1Small1",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Critical Hits against Unique Targets"
+  },
+  {
+   "id": "AscendancyShadow1Notable1",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Reaper's Touch"
+  },
+  {
+   "id": "AscendancyShadow1Small6_",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Damage against Unique Targets"
+  },
+  {
+   "id": "AscendancyShadow1Notable5",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Prospero's Blade"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemShroud",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Dash away and vanish. Enemies lose you. Leaves a Shade behind and blinds enemies near it. A kill with another skill makes it ready again.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemConceal",
+     "level_interval": [
+      1,
+      100
+     ],
+     "additional_text": "10 Darkness each time you vanish. Darkness makes hits from hiding stronger"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "level_interval": [
+      45,
+      100
+     ],
+     "additional_text": "Ready again 40% faster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBeguilingShades",
+     "level_interval": [
+      33,
+      100
+     ],
+     "additional_text": "A Shade gives itself up so you are not seen"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemDeatheater",
+     "level_interval": [
+      45,
+      100
+     ],
+     "additional_text": "Dead bodies near you give life and mana when you vanish"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "level_interval": [
+      45,
+      100
+     ],
+     "additional_text": "Costs 40% less mana"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemViperStrike",
+   "level_interval": [
+    1,
+    13
+   ],
+   "additional_text": "Dash to an enemy and poison it. From hiding, the poison bursts onto the others.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      1,
+      13
+     ],
+     "additional_text": "25% extra physical damage"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "level_interval": [
+      1,
+      13
+     ],
+     "additional_text": "30% stronger poison that ends sooner"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEtherealKnives",
+   "level_interval": [
+    1,
+    65
+   ],
+   "additional_text": "Throw a fan of knives that stick in enemies. From hiding it does not reveal you."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "Hit everything in front of you and cover it in darkness for 6 seconds. From hiding, you dash in first.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+     "level_interval": [
+      6,
+      30
+     ],
+     "additional_text": "15% faster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      6,
+      30
+     ],
+     "additional_text": "25% extra physical damage"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemImpale",
+     "level_interval": [
+      45,
+      100
+     ],
+     "additional_text": "Metal sticks in every enemy you hit. Shadow Assault pulls it out"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      31,
+      100
+     ],
+     "additional_text": "30% extra physical damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+     "level_interval": [
+      45,
+      100
+     ],
+     "additional_text": "20% faster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      31,
+      65
+     ],
+     "additional_text": "35% bigger area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Up to 30% more damage when you are close"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "35% more physical damage, 10% slower"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemJaggedEdge",
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "Always on. Pulling metal out of enemies sharpens your daggers for 8 seconds."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Three quick strikes. The last one makes a Shade, and all your Shades strike too. From hiding, you skip straight to the last strike.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      16,
+      100
+     ],
+     "additional_text": "30% extra physical damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "level_interval": [
+      14,
+      100
+     ],
+     "additional_text": "30% more area damage, half the area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+     "level_interval": [
+      22,
+      30
+     ],
+     "additional_text": "15% faster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+     "level_interval": [
+      55,
+      100
+     ],
+     "additional_text": "Up to 30% more damage when you are close"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+     "level_interval": [
+      45,
+      100
+     ],
+     "additional_text": "35% more physical damage, 10% slower"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemCrescendoThree",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Boosts your last strike so it hits harder"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemAscendancyBloodstalker",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Vanish a second time and leave another Shade. Killing its target heals you.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemConceal",
+     "level_interval": [
+      22,
+      100
+     ],
+     "additional_text": "10 Darkness each time you vanish. Darkness makes hits from hiding stronger"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "level_interval": [
+      45,
+      100
+     ],
+     "additional_text": "Ready again 40% faster"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemGhostDance",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "Always on. When you get hit, you get energy shield back.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "level_interval": [
+      45,
+      100
+     ],
+     "additional_text": "Ready again 40% faster"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEclipse",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Needs full Glory. For a while every attack counts as hidden and your Shades do not fade. Glory grows when you gain Darkness.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemGloriousCarnage",
+     "level_interval": [
+      52,
+      100
+     ],
+     "additional_text": "Every kill also gives Glory"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+     "level_interval": [
+      52,
+      100
+     ],
+     "additional_text": "20% faster to cast"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "level_interval": [
+      52,
+      100
+     ],
+     "additional_text": "Costs 40% less mana"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemGrimBargain",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Always on. Critical hits make Darkness grow, and Darkness makes your hidden hits even stronger."
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    4
+   ],
+   "additional_text": "Glass Shank. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    4
+   ],
+   "additional_text": "Glass Shank. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    5,
+    9
+   ],
+   "additional_text": "Crone Knife. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    5,
+    9
+   ],
+   "additional_text": "Crone Knife. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    10,
+    15
+   ],
+   "additional_text": "Simple Dagger. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    10,
+    15
+   ],
+   "additional_text": "Simple Dagger. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    16,
+    26
+   ],
+   "additional_text": "Skinning Knife. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    16,
+    26
+   ],
+   "additional_text": "Skinning Knife. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    27,
+    32
+   ],
+   "additional_text": "Engraved Knife. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    27,
+    32
+   ],
+   "additional_text": "Engraved Knife. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    33,
+    44
+   ],
+   "additional_text": "Obsidian Dagger. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    33,
+    44
+   ],
+   "additional_text": "Obsidian Dagger. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    45,
+    48
+   ],
+   "additional_text": "Mail Breaker. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    45,
+    48
+   ],
+   "additional_text": "Mail Breaker. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    49,
+    71
+   ],
+   "additional_text": "Phantom Kris. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    49,
+    71
+   ],
+   "additional_text": "Phantom Kris. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    72,
+    75
+   ],
+   "additional_text": "Honed Dagger. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    72,
+    75
+   ],
+   "additional_text": "Honed Dagger. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    76,
+    76
+   ],
+   "additional_text": "Spectral Kris. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    76,
+    76
+   ],
+   "additional_text": "Spectral Kris. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    77,
+    100
+   ],
+   "additional_text": "Ornate Knife. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    77,
+    100
+   ],
+   "additional_text": "Ornate Knife. Highest physical damage, then critical hits and attack speed"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Evasion, energy shield and life"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Evasion, energy shield, life, resistances"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Physical damage to attacks, life, resistances"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Movement speed first, then life, resistances"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Physical damage to attacks, mana leech, resistances"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Physical damage to attacks, mana leech, resistances"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Melee skill levels, life, Dexterity and Intelligence"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Life, Strength for your red gems, resistances"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 2,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Thawing, then Staunching, then Antidote"
+  }
+ ]
+}

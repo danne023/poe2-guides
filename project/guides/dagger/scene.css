@@ -1,0 +1,8 @@
+#pl,#en{transition:transform .4s cubic-bezier(.3,1.3,.6,1),opacity .35s}#dg{transform-origin:146px 192px;transition:transform .3s}
+.fx{opacity:0;transition:opacity .3s}#imp,#nig,#dim,#shd>g{opacity:0;transition:opacity .35s}#disc{transform:translate(-62px,-30px);transition:transform .8s}
+.hid #pl{opacity:.34}[data-a=H] #smk,[data-a=P] #smk{opacity:1}[data-a=H] #pl{transform:translateX(50px)}[data-a=P] #pl{transform:translateX(70px)}
+.eng #nig{opacity:1}.ecl #disc{transform:none}.ecl #dim{opacity:.45}[data-a=E] #disc{transform:none}
+[data-a=K] #fxK{opacity:1}[data-a=K] #dg{transform:rotate(-20deg)}
+[data-a=V] #pl,[data-a=B] #pl,[data-a=A] #pl{transform:translateX(132px)}[data-a=V] #dg,[data-a=B] #dg,[data-a=A] #dg{transform:rotate(-16deg)}
+[data-a=V] #fxV,[data-a=B] #fxC,[data-a=A] #fxB{opacity:1}[data-a=V] #en,[data-a=B] #en,[data-a=A] #en{transform:translateX(12px)}
+[data-a=E] #smk{opacity:1}

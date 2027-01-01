@@ -1,0 +1,35 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+RES|663780|META  2 rare Greatswords, 3 charges|hits 22.5 burst 1073878 speed 8.96 pts 87 str 342 dex 123
+  	Brutality II x1.31, Heavy Swing x1.22, Heft x1.21, Close Combat II x1.18, Heightened Charges x1.18
+  	Blazing Arms(3), Crushing Verdict(8), Guts and Glory(4), Armed to the Teeth(3), Voracious(3), Overwhelm(8), Curved Weapon(1), Combat Prowess(3), Greatsword(6), Mass Hysteria(4), Nimble Strength(5), Blade Flurry(7), Cross Strike(2), Sanguinic Corruption(4), Readied Recovery(4), Heavy Weaponry(4)
+RES|804256|2 Sable Edge, 3 charges|hits 22.5 burst 920605 speed 12.67 pts 88 str 252 dex 177
+  	Brutality II x1.31, Heavy Swing x1.22, Heft x1.19, Close Combat II x1.18, Heightened Charges x1.18
+  	Blazing Arms(3), Crushing Verdict(8), Overwhelm(8), Curved Weapon(1), Guts and Glory(4), Armed to the Teeth(3), Voracious(3), Greatsword(6), Combat Prowess(3), Sanguinic Corruption(4), Mass Hysteria(4), Readied Recovery(4), Blade Flurry(7), Heavy Weaponry(4), Cruel Methods(4), Cross Strike(2), Vampiric Transfusion(2)
+RES|864862|2 Sable Edge, 4 charges|hits 30.0 burst 1316467 speed 13.83 pts 88 str 252 dex 177
+  	Brutality II x1.31, Heavy Swing x1.22, Heightened Charges x1.19, Heft x1.19, Close Combat II x1.18
+  	Blazing Arms(3), Crushing Verdict(8), Guts and Glory(4), Armed to the Teeth(3), Overwhelm(8), Curved Weapon(1), Voracious(3), Greatsword(6), Combat Prowess(3), Sanguinic Corruption(4), Blade Flurry(7), Readied Recovery(4), Mass Hysteria(4), Heavy Weaponry(4), Cruel Methods(4), Cross Strike(2), Vampiric Transfusion(2)
+RES|553726|2 rare Messers, 3 charges, no Giant's Blood|hits 22.5 burst 620839 speed 12.94 pts 88 str 86 dex 98
+  	Brutality II x1.32, Heavy Swing x1.23, Heft x1.19, Close Combat II x1.18, Heightened Charges x1.18
+  	Armed to the Teeth(8), Heavy Weaponry(6), Unerring Impact(3), Coated Arms(7), Blade Flurry(5), Cross Strike(2), Unexpected Finesse(6), The Frenzied Bear(9), Prolonged Assault(3), Locked On(4), Short Temper(5), Sand in the Eyes(9), Quick Sand(2), Giantslayer(5), Passthrough Rounds(3), Cull the Hordes(3), Swift Flight(5), Dispatch Foes(3)
+RES|356480|1 Sable Edge, 5 charges, no Giant's Blood|hits 18.8 burst 760138 speed 11.79 pts 88 str 86 dex 86
+  	Pure Brutality x1.31, Heavy Swing x1.23, Heft x1.19, Heightened Charges x1.18, Close Combat II x1.18
+  	Guts and Glory(1), Maiming Strike(3), Honed Blade(6), Armed to the Teeth(3), Frenetic(6), Precision Salvo(4), Material Solidification(4), Heavy Weaponry(5), Inspiring Ally(5), Acceleration(4), Chakra of Impact(5), Chakra of Rhythm(2), Autumn Forest(4), Rapid Strike(6), Reaching Strike(2), Nurturing Guardian(3)
+DONE

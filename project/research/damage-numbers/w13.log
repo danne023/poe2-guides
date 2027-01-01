@@ -1,0 +1,61 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+R	Vaal Guard	base	per 27177 army 253656	spd	0.5941770647653	cd	1.683	hit	45655	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+A	Vaal Guard	army 28.6 ehp 0.0 speed 0.0 life 0.0	Self Sacrificing	-20% increased Spirit Reservation Efficiency / 40% increased Reservation Efficiency of Minion Skills	-	path	99
+A	Vaal Guard	army 7.2 ehp 0.0 speed 0.0 life 0.0	Warlord Leader	Allies in your Presence deal 40% increased Damage / 40% increased Presence Area of Effect	Fear+Fear+Paranoia	path	22
+A	Vaal Guard	army 5.4 ehp 0.0 speed 0.0 life 0.0	Comradery	30% increased Damage / Minions deal 30% increased Damage	-	path	99
+A	Vaal Guard	army 3.9 ehp 0.0 speed 0.0 life 0.0	Profane Commander	30% increased Presence Area of Effect / 4% increased Spirit	Guilt+Isolation+Isolation	path	3
+A	Vaal Guard	army 2.9 ehp 0.0 speed 0.0 life 0.0	Evocational Practitioner	5% increased Spirit Reservation Efficiency / Meta Skills gain 25% increased Energy if you've dealt a Critical Hit Recently	Paranoia+Envy+Suffering	path	14
+A	Vaal Guard	army 2.9 ehp 0.0 speed 0.0 life 0.0	The Noble Wolf	25% increased Magnitude of Ailments you inflict against Marked Enemies / 5% increased Spirit Reservation Efficiency / +10 to Dexterity	Fear+Greed+Guilt	path	20
+A	Vaal Guard	army 2.7 ehp 0.0 speed 0.0 life 0.0	Deadly Swarm	Minions deal 15% increased Damage / Minions gain 20% increased Movement Speed if they have dealt a Critical Hit Recently	-	path	7
+A	Vaal Guard	army 1.4 ehp -5.4 speed 0.0 life 0.0	Forbidden Path	5% reduced maximum Life / -10% to all Elemental Resistances / Minions Recoup 30% of Damage taken as Life / Minions Gain 20% of Elemental Damage as Extra Chaos Damage	-	path	99
+A	Vaal Guard	army 0.0 ehp 0.0 speed 0.0 life 0.0	Glorious Anticipation	Skills gain 1 Glory every 2 seconds for each Rare or Unique monster in your Presence	Paranoia+Despair+Despair	path	18
+A	Vaal Guard	army 0.0 ehp 0.0 speed 0.0 life 0.0	Long Distance Relationship	30% increased Presence Area of Effect / Minions have 15% increased Area of Effect	Guilt+Envy+Paranoia	path	22
+A	Vaal Guard	army 0.0 ehp 0.0 speed 0.0 life 0.0	Lifelong Friend	Minions Revive 35% faster if all your Minions are Companions	Despair+Despair+Ire	path	20
+A	Vaal Guard	army 0.0 ehp 0.0 speed 0.0 life 0.0	Give Up Your Essence	Allies in your Presence Regenerate 2% of your Maximum Life per second / 30% increased Life Cost of Skills	-	path	99
+A	Vaal Guard	army 0.0 ehp 0.0 speed 0.0 life 0.0	Right Hand of Darkness	Spells Gain 5% of Damage as extra Chaos Damage / Minions have 20% increased Area of Effect / Minions have 10% chance to inflict Withered on Hit	Envy+Isolation+Suffering	path	4
+A	Vaal Guard	army 0.0 ehp 0.0 speed 0.0 life 0.0	Lust for Sacrifice	50% increased Minion Damage while you have at least two different active Offerings	Disgust+Suffering+Paranoia	path	3
+A	Vaal Guard	army 0.0 ehp 0.0 speed 0.0 life 0.0	Necrotic Touch	Enemies your Undead Minions Critically Hit have 75% reduced Life Regeneration Rate for 4 seconds	Despair+Despair+Suffering	path	1
+A	Vaal Guard	army 0.0 ehp 0.0 speed 0.0 life 0.0	Hunting Companion	20% increased Culling Strike Threshold / Culling Strike against Beasts while your Companion is in your Presence	Guilt+Envy+Ire	path	20
+S	13511	5
+S	344	5
+S	32763	5
+S	29123	6
+S	61419	6
+S	17820	6
+S	33631	6
+S	28544	1
+S	36130	6
+S	25970	6
+S	38615	5
+S	50864	5
+SP	Normal	Minion Damage and Command Speed	Minions deal 6% increased Damage / Minions have 8% increased Cooldown Recovery Rate for Command Skills	path	2
+SP	Notable	Deadly Swarm	Minions deal 15% increased Damage / Minions gain 20% increased Movement Speed if they have dealt a Critical Hit Recently	path	7
+SP	Normal	Command Skill Cooldown	Minions have 20% increased Cooldown Recovery Rate for Command Skills	path	4
+SP	Normal	Minion Attack and Cast Speed	Minions have 5% increased Attack and Cast Speed	path	4
+SP	Notable	Mass Hysteria	Allies in your Presence have 6% increased Attack Speed / 6% increased Attack Speed	path	24
+SP	Normal	Minion Damage and Command Speed	Minions deal 6% increased Damage / Minions have 8% increased Cooldown Recovery Rate for Command Skills	path	3
+SP	Normal	Attack Speed and Minion Attack Speed	3% increased Attack Speed / Minions have 3% increased Attack Speed	path	8
+SP	Normal	Minion Damage and Command Speed	Minions deal 6% increased Damage / Minions have 8% increased Cooldown Recovery Rate for Command Skills	path	1
+SP	Normal	Attack Speed and Minion Attack Speed	3% increased Attack Speed / Minions have 3% increased Attack Speed	path	9
+SP	Notable	Among the Hordes	3% increased Movement Speed / 15% increased Attack Damage / Minions have 10% increased Movement Speed	path	10
+SP	Normal	Minion Damage and Command Skill Cooldown	Minions deal 6% increased Damage / Minions have 8% increased Cooldown Recovery Rate for Command Skills	path	4
+SP	Normal	Command Skill Cooldown	Minions have 20% increased Cooldown Recovery Rate for Command Skills	path	3
+SP	Normal	Minion Attack and Cast Speed	Minions have 5% increased Attack and Cast Speed	path	3

@@ -1,0 +1,34 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+R|2646|898|Molten Blast|Massive Greathammer|x1 spd2.00|Ballistics x1.50, Ferocity x1.43, Hit and Run x1.37
+R|13936|4869|Hammer of the Gods|Massive Greathammer|x1 spd0.64|Bleed III x1.66, Brutality II x1.31, Concentrated Area x1.31
+R|18491|230|Guillotine|Dreaming Quarterstaff|x1 spd1.00|Bone Shrapnel x41.66, Bleed III x1.47, Brutality II x1.31
+R|18491|223|Anchor Drop|Massive Greathammer|x1 spd1.00|Bone Shrapnel x42.96, Bleed III x1.47, Brutality II x1.31
+R|944|303|Stampede|Massive Greathammer|x1 spd1.15|Heavy Swing x1.54, Pure Brutality x1.44, Concentrated Area x1.41
+R|5869|1986|High Velocity Rounds|Trarthan Cannon|x1 spd1.62|Ballistics x1.50, Bleed III x1.47, Brutality II x1.34
+R|694|152|Fragmentation Rounds|Trarthan Cannon|x1 spd1.62|Bleed III x2.10, Ballistics x1.55, Brutality II x1.41
+R|1351|337|Siege Cascade|Trarthan Cannon|x1 spd1.22|Bleed III x1.92, Ballistics x1.52, Brutality II x1.37
+R|3235|926|Armour Piercing Rounds|Trarthan Cannon|x1 spd9.64|Ballistics x1.69, Brutality II x1.48, Ferocity x1.40
+R|3207|1105|Explosive Shot|Trarthan Cannon|x1 spd1.13|Bleed III x1.52, Ballistics x1.47, Brutality II x1.31
+R|418|148|Incendiary Shot|Trarthan Cannon|x1 spd3.18|Ballistics x1.41, Ferocity x1.41, Hit and Run x1.42
+R|4648|1679|Rapid Shot|Trarthan Cannon|x1 spd17.46|Ballistics x1.42, Ferocity x1.39, Hit and Run x1.40
+R|1374|474|Glacial Bolt|Trarthan Cannon|x1 spd3.18|Ballistics x1.48, Ferocity x1.40, Hit and Run x1.40
+R|470|171|Permafrost Bolts|Trarthan Cannon|x1 spd3.18|Ballistics x1.40, Ferocity x1.40, Hit and Run x1.40
+R|1305|467|Hailstorm Rounds|Trarthan Cannon|x1 spd1.75|Ballistics x1.43, Ferocity x1.40, Hit and Run x1.40

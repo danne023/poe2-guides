@@ -1,0 +1,11 @@
+import os;ROOT=os.environ.get('PROJECT') or os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../..');ROOT=ROOT.rstrip('/')+'/';HERE=ROOT+'tests/windows/'
+exec(open(HERE+'main_test.py').read().split("sh('wineserver -k');time.sleep(1);shutil")[0])
+sh('wineserver -k');time.sleep(2);shutil.rmtree(A,ignore_errors=True);shutil.rmtree(os.path.dirname(D),ignore_errors=True);shutil.copytree(ROOT+'build/windows/PoE2 Guide Overlay-win32-x64',D);small();gw=game();run(secs=170);ready();px=lambda n,x,y:shot(n).getpixel((x,y))
+def op():click(X+339,Y+29,1);sh(f'xdotool mousemove {X+200} {Y+400}');sh('xdotool click --repeat 40 --delay 30 5');time.sleep(1.2);click(X+230,Y+610,2)
+op();a=px('g1',700,120);time.sleep(25);c=px('g1b',700,120);T('full guide shows at once, in full size',a[2]>120 and a[2]>a[0]+40 and near(a,c),[a,c])
+click(260+160+30,40+300);m=shot('g3');click(260+800,40+300);h=shot('g4');sh('xdotool click --repeat 6 5');time.sleep(1);s=shot('g5')
+click(260+1080-130,40+820-45,2);b=shot('g2');T('back to the small window at once',near(b.getpixel((700,120)),(255,255,255)) and b.getpixel((X+248,Y+10))[2]>40)
+click(X+45,Y+88,1);key('ctrl+alt+1');key('ctrl+alt+1');T('small window picture is right after hide and show',shot('g6').getpixel((X+20,Y+72))[0]>200,shot('g6').getpixel((X+20,Y+72)))
+o=Image.new('RGB',(1640,930))
+for k,n in enumerate(('g1','g3','g4','g5')):o.paste(Image.open(f'/tmp/{n}.png').convert('RGB').resize((820,461)),((k%2)*820,(k//2)*465))
+o.save('/tmp/G.png');print('failed',bad)

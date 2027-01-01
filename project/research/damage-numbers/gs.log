@@ -1,0 +1,69 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+Rare Greatsword x2 | Perforate | FINAL 38192 Greatsword                     P560 C0 crit7.5 | DPS 20345 hit 7936 burst 7936 x1 speed 2.56 crit7.1 bleed 17847
+   	Bleed III x2.12, Brutality II x1.32, Concentrated Area x1.32, Heavy Swing x1.28, Hit and Run x1.24
+   	Blazing Arms(3), Greatsword(6), Guts and Glory(4), Armed to the Teeth(3), Sanguinic Corruption(4), Curved Weapon(7), Overwhelm(2), Combat Prowess(3), Blade Flurry(7), Cross Strike(2), Heavy Weaponry(4), Crimson Assault(6), Perfectly Placed Knife(4), Vampiric Transfusion(2)
+Rare Greatsword x2 | Cyclone | FINAL 74364 Greatsword                     P560 C0 crit7.5 | DPS 74364 hit 5615 burst 11229 x2 speed 6.62 crit7.5 bleed 0
+   	Hit and Run x1.40, Ferocity x1.39, Brutality II x1.36, Concentrated Area x1.35, Heavy Swing x1.26
+   	Blazing Arms(3), Guts and Glory(4), Armed to the Teeth(3), Greatsword(6), Sanguinic Corruption(4), Combat Prowess(3), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Unerring Impact(3), Mass Hysteria(4), Cruel Methods(4), Curved Weapon(7), Overwhelm(2), Untouchable(1)
+Rare Greatsword x2 | Charged Slash | FINAL 13009 Greatsword                     P560 C0 crit7.5 | DPS 40743 hit 13009 burst 26017 x2 speed 1.57 crit7.5 bleed 0
+   	Concentrated Area x1.32, Elemental Penetration x1.32, Lightning Attunement x1.27, Elemental Armament II x1.21, Elemental Focus x1.22
+   	Blazing Arms(3), Greatsword(6), Curved Weapon(7), Overwhelm(2), Guts and Glory(4), Armed to the Teeth(3), Heavy Weaponry(6), Unerring Impact(3), Devastation(3), Cross Strike(5), Prolonged Assault(5), The Frenzied Bear(7), Untouchable(1)
+Rare Greatsword x2 | Worldcutter | FINAL 51464 Greatsword                     P560 C0 crit7.5 | DPS 27715 hit 51464 burst 51464 x1 speed 0.54 crit7.5 bleed 0
+   	Heavy Swing x1.36, Pure Brutality x1.31, Concentrated Area x1.31, Heft x1.21, Close Combat II x1.18
+   	Blazing Arms(3), Sanguinic Corruption(4), Greatsword(6), Curved Weapon(7), Overwhelm(2), Cruel Methods(4), Strike True(4), Guts and Glory(4), Armed to the Teeth(3), Heavy Weaponry(6), Devastation(3), Prolonged Assault(5), Locked On(5)
+Rare Greatsword x2 | Rain of Steel | FINAL 48448 Greatsword                     P560 C0 crit7.5 | DPS 28381 hit 48448 burst 48448 x1 speed 0.59 crit7.5 bleed 0
+   	Brutality II x1.31, Concentrated Area x1.31, Heft x1.21, Close Combat II x1.18, Heavy Projectiles II x1.15
+   	Blazing Arms(3), Sanguinic Corruption(4), Greatsword(6), Curved Weapon(7), Overwhelm(2), Cruel Methods(4), Strike True(4), Guts and Glory(4), Heavy Ammunition(7), Careful Aim(3), Devastation(3), Prolonged Assault(5), Locked On(5)
+Rare Greatsword x2 | Blade Plunge | FINAL 8287 Greatsword                     P560 C0 crit7.5 | DPS 16437 hit 8287 burst 16573 x2 speed 0.99 crit7.5 bleed 0
+   	Heavy Swing x1.42, Pure Brutality x1.35, Concentrated Area x1.34, Heft x1.22, Close Combat II x1.19
+   	Blazing Arms(3), Sanguinic Corruption(4), Greatsword(6), Curved Weapon(7), Overwhelm(2), Cruel Methods(4), Guts and Glory(4), Armed to the Teeth(3), Strike True(4), Heavy Weaponry(6), Devastation(3), Prolonged Assault(5), Locked On(5)
+Rare Greatsword x2 | Earthrend | FINAL 30591 Greatsword                     P560 C0 crit7.5 | DPS 11834 hit 8033 burst 8033 x1 speed 1.47 crit7.3 bleed 18757
+   	Bleed III x2.63, Brutality II x1.32, Concentrated Area x1.32, Heavy Swing x1.29, Heft x1.22
+   	Blazing Arms(3), Greatsword(6), Guts and Glory(4), Armed to the Teeth(3), Sanguinic Corruption(4), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Crimson Assault(6), Perfectly Placed Knife(4), The Frenzied Bear(4), Locked On(4), Fast Acting Toxins(4), Vampiric Transfusion(2)
+ZERO	Rare Greatsword x2	Seething Metal
+Rare Greatsword x2 | Haemorrhage | FINAL 19337 Greatsword                     P560 C0 crit7.5 | DPS 19337 hit 5052 burst 5052 x1 speed 3.83 crit7.5 bleed 0
+   	Hit and Run x1.40, Ferocity x1.40, Brutality II x1.36, Concentrated Area x1.35, Heavy Swing x1.25
+   	Blazing Arms(3), Guts and Glory(4), Armed to the Teeth(3), Greatsword(6), Sanguinic Corruption(4), Combat Prowess(3), Curved Weapon(7), Overwhelm(2), Mass Hysteria(4), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Unerring Impact(3), Cruel Methods(4), Untouchable(1)
+Rare Greatsword x2 | Skewer | FINAL 43182 Greatsword                     P560 C0 crit7.5 | DPS 66622 hit 43182 burst 86365 x2 speed 0.77 crit7.5 bleed 0
+   	Heavy Swing x1.36, Pure Brutality x1.31, Heft x1.21, Close Combat II x1.18, Charge Inhibitor x1.15
+   	Blazing Arms(3), Sanguinic Corruption(4), Greatsword(6), Curved Weapon(7), Overwhelm(2), Cruel Methods(4), Strike True(4), Guts and Glory(4), Armed to the Teeth(3), Heavy Weaponry(6), Devastation(3), Prolonged Assault(5), Locked On(5)
+Rare Greatsword x2 | Gladiator's Prowess | FINAL 47135 Greatsword                     P560 C0 crit7.5 | DPS 32320 hit 11219 burst 22437 x2 speed 1.44 crit7.1 bleed 14814
+   	Bleed III x1.57, Brutality II x1.32, Concentrated Area x1.32, Hit and Run x1.30, Heavy Swing x1.26
+   	Blazing Arms(3), Greatsword(6), Guts and Glory(4), Armed to the Teeth(3), Sanguinic Corruption(4), Curved Weapon(7), Overwhelm(2), Combat Prowess(3), Mass Hysteria(4), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Crimson Assault(6), Vampiric Transfusion(2)
+Rare Greatsword x2 | Sand Scour | FINAL 15983 Greatsword                     P560 C0 crit7.5 | DPS 27308 hit 15983 burst 31967 x2 speed 0.85 crit7.5 bleed 0
+   	Heavy Swing x1.39, Concentrated Area x1.33, Pure Brutality x1.32, Heft x1.22, Close Combat II x1.18
+   	Blazing Arms(3), Sanguinic Corruption(4), Greatsword(6), Curved Weapon(7), Overwhelm(2), Cruel Methods(4), Strike True(4), Guts and Glory(4), Armed to the Teeth(3), Heavy Weaponry(6), Devastation(3), Prolonged Assault(5), Locked On(5)
+Rare Greatsword x2 | Bloodied Blade | FINAL 28993 Greatsword                     P560 C0 crit7.5 | DPS 17597 hit 15665 burst 15665 x1 speed 1.12 crit7.4 bleed 11397
+   	Bleed III x1.79, Brutality II x1.31, Concentrated Area x1.31, Hit and Run x1.28, Heavy Swing x1.26
+   	Blazing Arms(3), Greatsword(6), Guts and Glory(4), Armed to the Teeth(3), Sanguinic Corruption(4), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Unerring Impact(3), Cruel Methods(4), Bloodletting(3), Combat Prowess(3), Curved Weapon(7), Overwhelm(2), Vampiric Transfusion(2)
+Rare Greatsword x2 | Engage | FINAL 15983 Greatsword                     P560 C0 crit7.5 | DPS 35227 hit 15983 burst 31967 x2 speed 1.10 crit7.5 bleed 0
+   	Heavy Swing x1.39, Concentrated Area x1.33, Pure Brutality x1.32, Heft x1.22, Close Combat II x1.18
+   	Blazing Arms(3), Sanguinic Corruption(4), Greatsword(6), Curved Weapon(7), Overwhelm(2), Cruel Methods(4), Strike True(4), Guts and Glory(4), Armed to the Teeth(3), Heavy Weaponry(6), Devastation(3), Prolonged Assault(5), Locked On(5)
+ZERO	Rare Greatsword x2	Sandblast
+Rare Greatsword x2 | Guillotine | FINAL 105861 Greatsword                     P560 C0 crit7.5 | DPS 51713 hit 41704 burst 41704 x1 speed 1.24 crit13.0 bleed 54148
+   	Bone Shrapnel x29.70, Bleed III x1.96, Brutality II x1.30, Concentrated Area x1.30, Heft x1.21
+   	Sanguinic Corruption(4), Cruel Methods(4), Combat Prowess(3), Vampiric Transfusion(2), Bloodletting(3), Brute Strength(5), Lasting Trauma(7), Overwhelming Strike(4), Champion of Theopolis(5), Untouchable(1), Beef(4), Blood Rush(7), Barbaric Strength(7)
+Rare Greatsword x2 | Rending Dash | FINAL 14373 Greatsword                     P560 C0 crit7.5 | DPS 8696 hit 23245 burst 23245 x1 speed 0.37 crit7.4 bleed 0
+   	Poison II x1.64, Heavy Swing x1.36, Cooldown Recovery II x1.36, Brutality II x1.31, Concentrated Area x1.31
+   	Blazing Arms(3), Sanguinic Corruption(4), Greatsword(6), Curved Weapon(7), Overwhelm(2), Exposed Wounds(2), Cruel Methods(4), Guts and Glory(4), Armed to the Teeth(3), Heavy Weaponry(6), Unerring Impact(3), Devastation(3), Cross Strike(5), Prolonged Assault(5)
+Rare Greatsword x2 | Blade Conduit | FINAL 8257 Greatsword                     P560 C0 crit7.5 | DPS 8257 hit 17712 burst 35424 x2 speed 0.23 crit7.5 bleed 0
+   	Elemental Penetration x1.43, Cooldown Recovery II x1.40, Elemental Armament II x1.25, Lightning Attunement x1.25, Elemental Focus x1.25
+   	Blazing Arms(3), Greatsword(6), Curved Weapon(7), Overwhelm(2), Guts and Glory(4), Strike True(4), Heavy Contact(6), Nimble Strength(6), Crushing Verdict(7), Overwhelming Strike(4), Everlasting Glory(4), Thrill of the Fight(4)

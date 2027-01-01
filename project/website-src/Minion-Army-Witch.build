@@ -1,0 +1,1637 @@
+{
+ "name": "Minion Army Witch",
+ "author": "PoE2 guides",
+ "link": "https://danne023.github.io/poe2-guides/witch.html",
+ "description": "Bomb army. Keep what you have. Guards throw grenades from far away. Calculated, not play-tested. The link has the full guide with pictures.",
+ "ascendancy": "Witch1",
+ "passives": [
+  {
+   "id": "spells18",
+   "level_interval": [
+    2,
+    100
+   ],
+   "additional_text": "Point 1"
+  },
+  {
+   "id": "intelligence11",
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "Point 2: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence12",
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "Point 3: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence13",
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "Point 4: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "witch_sorceress_notable1",
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "Point 5"
+  },
+  {
+   "id": "elemental14",
+   "level_interval": [
+    7,
+    100
+   ],
+   "additional_text": "Point 6"
+  },
+  {
+   "id": "cold2",
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Point 7"
+  },
+  {
+   "id": "cold34",
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "Point 8: Your army hits harder and a bit faster"
+  },
+  {
+   "id": "intelligence14",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 9: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence15",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 10: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence35_",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 11: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "spells53",
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "Point 12"
+  },
+  {
+   "id": "spells55",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 13"
+  },
+  {
+   "id": "spells59",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 14: Your army hits much harder after you hit something"
+  },
+  {
+   "id": "intelligence16",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 15: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence17",
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Point 16: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence84",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Point 17: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "energy_shield12",
+   "level_interval": [
+    15,
+    100
+   ],
+   "additional_text": "Point 18"
+  },
+  {
+   "id": "energy_shield16",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Point 19"
+  },
+  {
+   "id": "energy_shield35",
+   "level_interval": [
+    17,
+    100
+   ],
+   "additional_text": "Point 20: A lot more energy shield, a little less mana"
+  },
+  {
+   "id": "intelligence86",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 21: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "minion_defence20",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 22"
+  },
+  {
+   "id": "minion_defence12",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 23"
+  },
+  {
+   "id": "minion_defence19",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 24"
+  },
+  {
+   "id": "minion_defence15",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 25: Your army has more life"
+  },
+  {
+   "id": "energy_shield7",
+   "level_interval": [
+    19,
+    100
+   ],
+   "additional_text": "Point 26"
+  },
+  {
+   "id": "energy_shield13",
+   "level_interval": [
+    20,
+    100
+   ],
+   "additional_text": "Point 27"
+  },
+  {
+   "id": "energy_shield34_",
+   "level_interval": [
+    21,
+    100
+   ],
+   "additional_text": "Point 28: More energy shield and mana"
+  },
+  {
+   "id": "minion_defence13",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Point 29"
+  },
+  {
+   "id": "physical13",
+   "level_interval": [
+    23,
+    100
+   ],
+   "additional_text": "Point 30"
+  },
+  {
+   "id": "minion_offence26",
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "Point 31"
+  },
+  {
+   "id": "minion_offence20",
+   "level_interval": [
+    25,
+    100
+   ],
+   "additional_text": "Point 32"
+  },
+  {
+   "id": "minion_offence23",
+   "level_interval": [
+    26,
+    100
+   ],
+   "additional_text": "Point 33"
+  },
+  {
+   "id": "minion_offence15",
+   "level_interval": [
+    27,
+    100
+   ],
+   "additional_text": "Point 34: More physical damage for your army"
+  },
+  {
+   "id": "energy_shield11",
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "Point 35"
+  },
+  {
+   "id": "energy_shield37",
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "Point 36: More energy shield, harder to stun"
+  },
+  {
+   "id": "energy_shield_recovery29",
+   "level_interval": [
+    30,
+    100
+   ],
+   "additional_text": "Point 37"
+  },
+  {
+   "id": "energy_shield_recovery14",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 38: Your army has more life and comes back sooner"
+  },
+  {
+   "id": "energy_shield10_",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 39"
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 40: More energy shield, +10 Intelligence"
+  },
+  {
+   "id": "intelligence6",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 41: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "attributes21",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 42: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "attributes57",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Point 43: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence46",
+   "level_interval": [
+    33,
+    100
+   ],
+   "additional_text": "Point 44: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence47",
+   "level_interval": [
+    34,
+    100
+   ],
+   "additional_text": "Point 45: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "minion_reservation1",
+   "level_interval": [
+    35,
+    100
+   ],
+   "additional_text": "Point 46"
+  },
+  {
+   "id": "minion_reservation5",
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Point 47"
+  },
+  {
+   "id": "minion_reservation4",
+   "level_interval": [
+    37,
+    100
+   ],
+   "additional_text": "Point 48"
+  },
+  {
+   "id": "minion_reservation14",
+   "level_interval": [
+    38,
+    100
+   ],
+   "additional_text": "Point 49: Your army deals extra chaos damage"
+  },
+  {
+   "id": "attributes78",
+   "level_interval": [
+    39,
+    100
+   ],
+   "additional_text": "Point 50: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "energy_shield29",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "Point 51"
+  },
+  {
+   "id": "energy_shield41",
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "Point 52"
+  },
+  {
+   "id": "energy_shield38",
+   "level_interval": [
+    42,
+    100
+   ],
+   "additional_text": "Point 53: A lot more energy shield"
+  },
+  {
+   "id": "minion_defence31",
+   "level_interval": [
+    43,
+    100
+   ],
+   "additional_text": "Point 54"
+  },
+  {
+   "id": "minion_defence33",
+   "level_interval": [
+    44,
+    100
+   ],
+   "additional_text": "Point 55"
+  },
+  {
+   "id": "minion_defence35",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 56: Your army heals all the time"
+  },
+  {
+   "id": "intelligence48",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 57: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "attributes33",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 58: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence49",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 59: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "attributes53",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 60: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence76",
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Point 61: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "minion_defence6",
+   "level_interval": [
+    47,
+    100
+   ],
+   "additional_text": "Point 62"
+  },
+  {
+   "id": "minion_defence7",
+   "level_interval": [
+    48,
+    100
+   ],
+   "additional_text": "Point 63"
+  },
+  {
+   "id": "minion_offence40",
+   "level_interval": [
+    49,
+    100
+   ],
+   "additional_text": "Point 64: Bigger explosions, and special moves come back sooner"
+  },
+  {
+   "id": "minion_offence24_",
+   "level_interval": [
+    50,
+    100
+   ],
+   "additional_text": "Point 65"
+  },
+  {
+   "id": "minion_offence21_",
+   "level_interval": [
+    51,
+    100
+   ],
+   "additional_text": "Point 66: You and your army are faster"
+  },
+  {
+   "id": "minion_offence3",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Point 67"
+  },
+  {
+   "id": "minion_offence5",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 68"
+  },
+  {
+   "id": "minion_offence6",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 69"
+  },
+  {
+   "id": "minion_offence39",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 70: Dead helpers come back sooner"
+  },
+  {
+   "id": "intelligence57",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 71: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence56",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 72: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence45",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Point 73: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence54",
+   "level_interval": [
+    55,
+    100
+   ],
+   "additional_text": "Point 74: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence53_",
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "Point 75: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "energy_shield24",
+   "level_interval": [
+    57,
+    100
+   ],
+   "additional_text": "Point 76"
+  },
+  {
+   "id": "energy_shield23",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Point 77"
+  },
+  {
+   "id": "energy_shield36",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 78: More energy shield"
+  },
+  {
+   "id": "intelligence52",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 79: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence51",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 80: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "minion_offence7",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 81"
+  },
+  {
+   "id": "minion_offence9",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 82"
+  },
+  {
+   "id": "minion_defence11__",
+   "level_interval": [
+    60,
+    100
+   ],
+   "additional_text": "Point 83"
+  },
+  {
+   "id": "minion_offence11",
+   "level_interval": [
+    61,
+    100
+   ],
+   "additional_text": "Point 84"
+  },
+  {
+   "id": "minion_offence12_",
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Point 85"
+  },
+  {
+   "id": "minion_offence14",
+   "level_interval": [
+    63,
+    100
+   ],
+   "additional_text": "Point 86: Your army costs less Spirit, so you can have more"
+  },
+  {
+   "id": "minion_offence35",
+   "level_interval": [
+    64,
+    100
+   ],
+   "additional_text": "Point 87"
+  },
+  {
+   "id": "minion_offence16",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "Point 88: Your army is harder to kill"
+  },
+  {
+   "id": "jewel_slot2006",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Point 89: Put a jewel with minion damage and energy shield here"
+  },
+  {
+   "id": "attributes83",
+   "level_interval": [
+    67,
+    100
+   ],
+   "additional_text": "Point 90: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence41__",
+   "level_interval": [
+    68,
+    100
+   ],
+   "additional_text": "Point 91: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence71",
+   "level_interval": [
+    69,
+    100
+   ],
+   "additional_text": "Point 92: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "attributes3",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Point 93: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "sentinels5",
+   "level_interval": [
+    71,
+    100
+   ],
+   "additional_text": "Point 94"
+  },
+  {
+   "id": "sentinels4",
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "Point 95"
+  },
+  {
+   "id": "sentinels1",
+   "level_interval": [
+    73,
+    100
+   ],
+   "additional_text": "Point 96"
+  },
+  {
+   "id": "sentinels2",
+   "level_interval": [
+    74,
+    100
+   ],
+   "additional_text": "Point 97"
+  },
+  {
+   "id": "sentinels10",
+   "level_interval": [
+    75,
+    100
+   ],
+   "additional_text": "Point 98: You and your army hit harder"
+  },
+  {
+   "id": "sentinels3",
+   "level_interval": [
+    76,
+    100
+   ],
+   "additional_text": "Point 99"
+  },
+  {
+   "id": "sentinels11",
+   "level_interval": [
+    77,
+    100
+   ],
+   "additional_text": "Point 100: Your army has more life"
+  },
+  {
+   "id": "minion_offence30_",
+   "level_interval": [
+    78,
+    100
+   ],
+   "additional_text": "Point 101"
+  },
+  {
+   "id": "minion_offence33_",
+   "level_interval": [
+    79,
+    100
+   ],
+   "additional_text": "Point 102: Bigger critical hits for your army"
+  },
+  {
+   "id": "auras8",
+   "level_interval": [
+    80,
+    100
+   ],
+   "additional_text": "Point 103"
+  },
+  {
+   "id": "auras6",
+   "level_interval": [
+    81,
+    100
+   ],
+   "additional_text": "Point 104"
+  },
+  {
+   "id": "auras19",
+   "level_interval": [
+    82,
+    100
+   ],
+   "additional_text": "Point 105: 4% more Spirit, and your bonuses reach further"
+  },
+  {
+   "id": "intelligence58",
+   "level_interval": [
+    83,
+    100
+   ],
+   "additional_text": "Point 106: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence59",
+   "level_interval": [
+    84,
+    100
+   ],
+   "additional_text": "Point 107: Choose Intelligence. Take Strength once or twice for red support gems"
+  },
+  {
+   "id": "intelligence102",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Point 108"
+  },
+  {
+   "id": "energy_shield46_",
+   "level_interval": [
+    86,
+    100
+   ],
+   "additional_text": "Point 109"
+  },
+  {
+   "id": "energy_shield33_",
+   "level_interval": [
+    87,
+    100
+   ],
+   "additional_text": "Point 110: A lot more energy shield"
+  },
+  {
+   "id": "minion_defence5",
+   "level_interval": [
+    88,
+    100
+   ],
+   "additional_text": "Point 111"
+  },
+  {
+   "id": "minion_defence21",
+   "level_interval": [
+    89,
+    100
+   ],
+   "additional_text": "Point 112: Your army takes less elemental damage"
+  },
+  {
+   "id": "AscendancyWitch1Small7",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Minion Damage"
+  },
+  {
+   "id": "AscendancyWitch1Notable7",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Vassal of K'Tash"
+  },
+  {
+   "id": "AscendancyWitch1Small4",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Life"
+  },
+  {
+   "id": "AscendancyWitch1Notable4",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Altered Flesh"
+  },
+  {
+   "id": "AscendancyWitch1Small3",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Life"
+  },
+  {
+   "id": "AscendancyWitch1Notable3",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Beidat's Will"
+  },
+  {
+   "id": "AscendancyWitch1Small2",
+   "level_interval": [
+    80,
+    100
+   ],
+   "additional_text": "Life"
+  },
+  {
+   "id": "AscendancyWitch1Notable2",
+   "level_interval": [
+    80,
+    100
+   ],
+   "additional_text": "Beidat's Hand"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gem/SkillGemUnearth",
+   "level_interval": [
+    1,
+    65
+   ],
+   "additional_text": "Bone spikes from the ground. Dead bodies in the area turn into short-lived bone helpers.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      1,
+      65
+     ],
+     "additional_text": "25% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistence",
+     "level_interval": [
+      1,
+      65
+     ],
+     "additional_text": "Lasts 30% longer"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemContagion",
+   "level_interval": [
+    1,
+    21
+   ],
+   "additional_text": "Put it on one enemy. When that enemy dies, the damage jumps to the others nearby.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemUnleash",
+     "level_interval": [
+      1,
+      21
+     ],
+     "additional_text": "Charges up over time, then casts again by itself"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      1,
+      21
+     ],
+     "additional_text": "35% bigger area"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalArsonist",
+   "level_interval": [
+    1,
+    40
+   ],
+   "additional_text": "A skeleton that throws bombs. It comes back to life if it dies.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemScattershot",
+     "level_interval": [
+      1,
+      30
+     ],
+     "additional_text": "2 more bombs, less damage each"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemLastGasp",
+     "level_interval": [
+      1,
+      30
+     ],
+     "additional_text": "Keeps fighting for 4 seconds after it should have died"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemScattershotTwo",
+     "level_interval": [
+      31,
+      40
+     ],
+     "additional_text": "2 more bombs, a bit less damage each"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+     "level_interval": [
+      31,
+      40
+     ],
+     "additional_text": "25% more elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzy",
+     "level_interval": [
+      33,
+      40
+     ],
+     "additional_text": "30% more minion damage, but they take 20% more"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalWarriorWeaponSkill",
+   "level_interval": [
+    1,
+    65
+   ],
+   "additional_text": "Free with your sceptre. Stands in front and takes hits."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRagingSpirits",
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "Always on. Every fire spell you or your demon casts also calls flaming skulls.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemFireInfusion",
+     "level_interval": [
+      11,
+      100
+     ],
+     "additional_text": "25% extra fire damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+     "level_interval": [
+      11,
+      100
+     ],
+     "additional_text": "15% faster attacks"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemFlameWall",
+   "level_interval": [
+    10,
+    65
+   ],
+   "additional_text": "A line of fire on the ground. It is a fire spell, so it calls Raging Spirits.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      10,
+      65
+     ],
+     "additional_text": "35% bigger area"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemPainOffering",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Puts one of your skeletons on a spike. While the spike stands, your army hits harder and faster.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistence",
+     "level_interval": [
+      14,
+      65
+     ],
+     "additional_text": "Lasts 30% longer"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      14,
+      65
+     ],
+     "additional_text": "35% bigger area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+     "level_interval": [
+      33,
+      100
+     ],
+     "additional_text": "They take 40% less damage and deal 40% less"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemDanseMacabre",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Uses a second skeleton to make the spike 30% stronger"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "45% bigger area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Costs 40% less mana"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemDemonMagus",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Your demon. It casts the spells you put inside it, by itself.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+     "level_interval": [
+      45,
+      100
+     ],
+     "additional_text": "20% faster casting"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemLoyalty",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Your demon takes 10% of the damage that would hit you"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Costs 40% less mana"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Always on. Insects fly out at close enemies, poison them and break their armour. Nothing can kill them.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      22,
+      65
+     ],
+     "additional_text": "25% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+     "level_interval": [
+      22,
+      65
+     ],
+     "additional_text": "15% faster attacks"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "35% more minion damage, but they take 30% more"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemRageThree",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "5 Rage per melee hit, and faster attacks until Rage is full"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "35% more melee physical damage, 10% slower"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHeft",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% higher maximum physical hit"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemVulnerability",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "A curse on an area. Hits ignore part of the enemies' armour."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSummonSpectre",
+   "level_interval": [
+    43,
+    100
+   ],
+   "additional_text": "Bind a Vaal Guard. A monster you bind with Bind Spectre. It throws grenades from far away.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      43,
+      100
+     ],
+     "additional_text": "30% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemMuster",
+     "level_interval": [
+      43,
+      100
+     ],
+     "additional_text": "7% more damage for each different kind of undead you have"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzy",
+     "level_interval": [
+      43,
+      65
+     ],
+     "additional_text": "30% more minion damage, but they take 20% more"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "35% more minion damage, but they take 30% more"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% more area damage, half the area"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHeft",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% higher maximum physical hit"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalCleric",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Heals your other minions and brings skeletons back.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+     "level_interval": [
+      52,
+      100
+     ],
+     "additional_text": "They take 40% less damage and deal 40% less"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemLastGasp",
+     "level_interval": [
+      52,
+      100
+     ],
+     "additional_text": "Keeps fighting for 4 seconds after it should have died"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkeletalStormMage",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "A skeleton that shoots lightning. Press its button, and lightning strikes every dead skeleton.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemConduction",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Twice as likely to shock"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemOvercharge",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Shocks are 50% stronger, but can also hit you"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "35% more minion damage, but they take 30% more"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemColdPenetration",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Ignores 30% of elemental resistance"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemMuster",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "7% more damage for each different kind of undead you have"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemConvalescence",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Emergency button. Your energy shield starts refilling at once and cannot be interrupted.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Ready again 40% faster"
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    66,
+    100
+   ],
+   "unique_name": "Prism Guardian",
+   "additional_text": "For your other hand. +50 Spirit and some of every resistance. Needs 50 Strength and 50 Intelligence."
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    16,
+    100
+   ],
+   "unique_name": "Bones of Ullr",
+   "additional_text": "Your undead cost 20 to 30% less Spirit. Higher is better."
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    11
+   ],
+   "additional_text": "Rattling Sceptre. Levels of all minion skills, then Spirit"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    12,
+    20
+   ],
+   "additional_text": "Lupine Sceptre. Levels of all minion skills, then Spirit"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    21,
+    32
+   ],
+   "additional_text": "Ochre Sceptre. Levels of all minion skills, then Spirit"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    33,
+    44
+   ],
+   "additional_text": "Devouring Sceptre. Levels of all minion skills, then Spirit"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    45,
+    53
+   ],
+   "additional_text": "Devotional Sceptre. Levels of all minion skills, then Spirit"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    54,
+    60
+   ],
+   "additional_text": "Aromatic Sceptre. Levels of all minion skills, then Spirit"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    61,
+    100
+   ],
+   "additional_text": "Hallowed Sceptre. Levels of all minion skills, then Spirit"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    64
+   ],
+   "additional_text": "A shield with energy shield and resistances"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Energy shield, Spirit, life"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Energy shield, levels of minion skills, resistances"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Energy shield, life, resistances"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    15
+   ],
+   "additional_text": "Movement speed, energy shield, resistances"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Resistances, mana, chaos resistance"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Resistances, mana, chaos resistance"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Levels of minion skills, Spirit"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Life, Strength for your red gems, resistances"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 2,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Thawing, then Staunching, then Antidote"
+  }
+ ]
+}

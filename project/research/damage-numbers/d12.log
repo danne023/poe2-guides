@@ -1,0 +1,91 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+R	base	dmg  +0.0%  ehp  +0.0%	life	2234	es	2522	ev	6287	physmax	4950	fire	9901	chaos	5347	53	75	53	31
+A	7.4 -10.0	Cooked	50% increased Critical Damage Bonus / 25% reduced Armour, Evasion and Energy Shield	Suffering+Ire+Envy
+A	7.3 0.0	Dangerous Blossom	Gain 10% of Damage as Extra Physical Damage	Paranoia+Envy+Isolation
+A	7.3 0.0	Battle Fever	4% increased Skill Speed / 25% increased Physical Damage	Disgust+Guilt+Isolation
+A	7.0 0.0	In Your Face	40% increased Melee Damage with Hits on targets within 2 metres	Fear+Greed+Envy
+A	6.3 0.0	Grace of the Ancestors	10% increased Attack Speed / Every Rage also grants 1% increased Evasion Rating	Melancholy+Envy+Fear
+A	6.1 0.0	Crushing Fear	10% increased effect of Intimidate / Empowered Attacks deal 35% increased Damage	Guilt+Despair+Paranoia
+A	5.9 0.0	Direct Approach	40% increased Critical Damage Bonus against Unique Enemies	Disgust+Paranoia+Paranoia
+A	5.6 0.0	Sand in the Eyes	9% increased Attack Speed / Blind you inflict with Hits against Enemies is also applied to You	Despair+Despair+Despair
+A	5.6 0.0	Crushing Verdict	5% reduced Attack Speed / 30% increased Stun Buildup / 50% increased Attack Damage	Envy+Suffering+Ire
+A	5.2 0.0	Giantslayer	30% increased Damage with Hits against Rare and Unique Enemies / 30% increased chance to inflict Ailments against Rare or Unique Enemies	Despair+Isolation+Despair
+A	5.2 0.0	Guided Hand	The next Attack you use within 4 seconds after Heavy Stunning a Rare or Unique Enemy is Ancestrally Boosted / Ancestrally Boosted Attacks deal 30% increased Damage	Fear+Envy+Envy
+A	5.2 0.0	Bolstering Yell	Empowered Attacks deal 30% increased Damage / Warcry Skills have 30% increased Area of Effect	Suffering+Disgust+Paranoia
+A	5.2 0.7	Barbaric Strength	35% increased Critical Damage Bonus / 10% increased Mana Cost of Skills / +15 to Strength	Guilt+Despair+Envy
+A	4.9 0.0	Reaving	8% increased Attack Speed with One Handed Weapons / +15 to Dexterity	Despair+Ire+Envy
+A	4.9 0.0	Rapid Strike	+30 to Accuracy Rating / 8% increased Melee Attack Speed	Ire+Fear+Fear
+A	4.9 0.0	Deep Trance	8% increased Attack Speed / 15% increased Cost Efficiency	Fear+Ire+Despair
+A	4.9 0.0	Blade Flurry	8% increased Attack Speed while Dual Wielding	Envy+Envy+Despair
+A	4.9 0.0	Pure Chaos	Gain 11% of Damage as Extra Chaos Damage	Envy+Isolation+Guilt
+A	4.5 0.0	Rapier	30% increased Critical Damage Bonus with One Handed Melee Weapons / +0.2 metres to Melee Strike Range with One Handed Weapons	Fear+Ire+Disgust
+A	4.3 0.0	Crushing Judgement	25% increased Armour Break Duration / 25% increased Attack Area Damage	Greed+Isolation+Ire
+A	4.3 0.0	Coated Arms	25% increased Damage with One Handed Weapons / Attacks with One-Handed Weapons have 20% increased Chance to inflict Ailments	Fear+Greed+Paranoia
+A	4.3 0.0	Constricting	Debuffs you inflict have 5% increased Slow Magnitude / 25% increased Physical Damage	Fear+Greed+Greed
+AE	0.0 14.1	Careful Consideration	30% reduced Evasion Rating if you have been Hit Recently / 100% increased Evasion Rating if you haven't been Hit Recently	Paranoia+Paranoia+Greed
+AE	0.0 7.7	Subterfuge Mask	+1 to Evasion Rating per 1 Item Energy Shield on Equipped Helmet	Ire+Suffering+Paranoia
+AE	0.0 7.7	Afterimage	60% increased Evasion Rating if you have Hit an Enemy Recently / 5% reduced Movement Speed Penalty from using Skills while moving	Guilt+Greed+Disgust
+AE	1.1 7.5	Volcanic Skin	Gain 10% of Damage as Extra Fire Damage / +20% to Fire Resistance	Suffering+Isolation+Paranoia
+AE	0.0 6.6	Patient Barrier	50% increased maximum Energy Shield / 20% slower start of Energy Shield Recharge	Suffering+Isolation+Fear
+AE	0.0 5.7	Mental Perseverance	10% of Damage is taken from Mana before Life / +15 to Intelligence	Ire+Disgust+Greed
+AE	0.0 5.6	Inner Faith	20% increased Evasion Rating / 20% increased maximum Energy Shield / 25% reduced effect of Curses on you	Envy+Greed+Isolation
+AE	0.0 5.6	Spiral into Insanity	29% increased Chaos Damage / 20% increased Armour, Evasion and Energy Shield	Greed+Isolation+Envy
+AE	0.0 5.5	Melding	40% increased maximum Energy Shield / 10% reduced maximum Mana	Guilt+Envy+Suffering
+AE	0.0 5.1	Beastial Skin	100% increased Evasion Rating from Equipped Body Armour	Greed+Disgust+Envy
+S	38296	4	Jewel Socket
+S	25809	1	Jewel Socket
+S	32671	1	Jewel Socket
+S	15438	5	Jewel Socket
+S	31683	5	Jewel Socket
+L	Agile Succession	1	dmg 3.5% ehp 4.7%
+L	Honed Blade	1	dmg 8.7% ehp 0.0%
+L	Tenfold Attacks	1	dmg 2.1% ehp 0.5%
+L	Shimmering	1	dmg 0.0% ehp 4.7%
+L	Deceptive Coin	1	dmg 0.0% ehp 0.0%
+L	Disorientation	1	dmg 4.3% ehp 4.7%
+L	First Principle of the Hollow	2	dmg 0.0% ehp 10.7%
+L	Chakra of Thought	1	dmg 9.2% ehp 4.1%
+L	Spectral Ward	1	dmg 0.0% ehp 3.5%
+L	Dissimulation	1	dmg 0.0% ehp 0.0%
+L	Oath of the Brotherhood	8	dmg 0.0% ehp 0.0%
+L	From the Shadows	1	dmg 0.0% ehp 4.7%
+L	Mindful Awareness	1	dmg 0.0% ehp 9.8%
+L	A Debt to Darkness	1	dmg 0.0% ehp 0.0%
+L	Weak Points	1	dmg 0.0% ehp 0.0%
+L	Concussive Attack	1	dmg 4.3% ehp 0.0%
+L	Pocket Sand	1	dmg 0.0% ehp 9.0%
+L	Material Solidification	1	dmg 5.8% ehp 0.0%
+L	Staggering Palm	1	dmg 4.3% ehp 0.0%
+L	Assassinate	1	dmg 3.0% ehp 0.0%
+L	Nimble Hands	3	dmg 4.9% ehp 14.2%
+L	Silent Steps	1	dmg 0.0% ehp 0.0%
+L	Blinding Strike	1	dmg 3.5% ehp 2.6%
+L	First Teachings of the Keeper	2	dmg 0.0% ehp 6.0%
+L	Shatter Palm	1	dmg 4.5% ehp 0.0%
+L	Stylebender	1	dmg 4.3% ehp 0.5%
+L	Conservative Casting	1	dmg 0.0% ehp 0.0%
+L	Distracted Target	1	dmg 3.5% ehp 0.0%
+R	sapphire good	dmg  +8.6%  ehp  +2.7%	life	2234	es	2680	ev	6287	physmax	5108	fire	10217	chaos	5461	53	75	53	31
+R	sapphire dmg only 3 mods	dmg  +8.6%  ehp  +0.0%	life	2234	es	2522	ev	6287	physmax	4950	fire	9901	chaos	5347	53	75	53	31
+R	emerald good	dmg  +6.2%  ehp  +0.0%	life	2234	es	2522	ev	6287	physmax	4950	fire	9901	chaos	5347	53	75	53	31
+R	sorrowshroud	dmg  +0.0%  ehp -36.9%	life	2114	es	1877	ev	5698	physmax	4175	fire	4912	chaos	4690	18	50	53	31
+R	coil	dmg +12.8%  ehp -14.1%	life	2134	es	2522	ev	6287	physmax	4842	fire	5696	chaos	5189	18	75	53	31
+R	deflect 8%	dmg  +0.0%  ehp  +2.7%	life	2234	es	2522	ev	6287	physmax	4950	fire	9901	chaos	5347	53	75	53	31

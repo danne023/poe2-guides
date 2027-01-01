@@ -1,0 +1,26 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Uniques loaded
+Rares loaded
+Startup time: 0 ms
+start                                        pts 64 | DPS 388465 | life 2507 armour 10361 res 75/70/60/20 EHP 10025 | str 281 dex 66 frenzy 3 crit 5 hit% 95
+SUP	Pure Brutality x1.35, Heavy Swing x1.23, Heft x1.22, Close Combat II x1.22, Heightened Charges x1.21
+best supports                                pts 64 | DPS 389590 | life 2507 armour 10361 res 75/70/60/20 EHP 10025 | str 281 dex 66 frenzy 3 crit 5 hit% 95
+w=0.7                                        pts 108 | DPS 989930 | life 2537 armour 14833 res 75/70/60/20 EHP 12712 | str 311 dex 76 frenzy 3 crit 5 hit% 100
+  	Curved Weapon(1), Smash(4), Backup Plan(2), Voracious(3), Cruel Methods(3), Blazing Arms(3), Blade Flurry(5), Greatsword(6), Combat Prowess(3), Shockproof(4), Heavy Weaponry(4), Mass Hysteria(4), Cross Strike(2)
+cost	323	leech	450.00813177123	cycle s	1.1124013462182	burst s	0.86289549376798
+IDS	23797 46060 27108 42981 24880 34747 6529 37084 4377 45488 62640 38501 29997 17686 30636 41512 41147 31370 58815 32448 151 58528 14091 24753 50273 58109 43575 57292 57774 47893 5710 2394 43461 25990 45363 25753 23993 3131 44419 13708 36170 53853 10048 29788

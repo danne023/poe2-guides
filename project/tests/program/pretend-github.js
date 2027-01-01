@@ -1,0 +1,9 @@
+/* a pretend GitHub on this PC */
+const https=require('https'),fs=require('fs'),zlib=require('zlib'),crypto=require('crypto'),cp=require('child_process');
+const D='/tmp/srvkey/';if(!fs.existsSync(D+'c.pem')){fs.mkdirSync(D,{recursive:true});cp.execSync(`openssl req -x509 -newkey rsa:2048 -nodes -days 400 -keyout ${D}k.pem -out ${D}c.pem -subj /CN=localhost -addext subjectAltName=DNS:localhost 2>/dev/null`)}
+const S={hits:[],files:{},odd:{},list:null};
+exports.start=(WH,SC)=>{S.srv=https.createServer({key:fs.readFileSync(D+'k.pem'),cert:fs.readFileSync(D+'c.pem')},(q,r)=>{S.hits.push(q.url);S.head=q.headers;const f=q.url.replace('/poe2-guides/app/',''),o=S.odd[f];if(o==='hang')return;if(o==='500'){r.writeHead(500);return r.end()}if(o==='move'){r.writeHead(302,{location:'https://example.com/x'});return r.end()}const b=f==='list.json'?S.list&&Buffer.from(typeof S.list==='string'?S.list:JSON.stringify(S.list)):S.files[f];if(!b){r.writeHead(404);return r.end('no')}if(o==='cut'){r.writeHead(200,{'content-length':b.length});r.write(b.subarray(0,b.length>>1));return setTimeout(()=>r.destroy(),100)}r.writeHead(200);r.end(b)}).listen(45900);WH.host='localhost';WH.port=45900;if(SC!=='upcert')WH.ca=fs.readFileSync(D+'c.pem','utf8');return S};
+exports.S=S;
+const M=require('../../build/program/modules.js'),base=n=>JSON.parse(zlib.gunzipSync(fs.readFileSync(__dirname+'/../../build/program/base/'+n+'.gz')));
+exports.mod=(n,f)=>{const o=base(n);f(o);return o};
+exports.pub=(mods,core,note={})=>{S.list={v:1,core:core||{v:500,n:'0.5.0',note:[]},app:null,builds:[]};for(const o of mods){const b=zlib.gzipSync(JSON.stringify(o)),id=o.m==='app'?'app':o.id,f=`${id}-${o.v}.gz`;S.files[f]=b;const e={v:o.v,n:o.m==='app'?o.n:o.full,file:f,sha:crypto.createHash('sha256').update(b).digest('hex'),size:b.length,api:o.api,note:note[id]||['Something new']};if(id==='app')S.list.app=e;else S.list.builds.push({id,...e})}return S.list};

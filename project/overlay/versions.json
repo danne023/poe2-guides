@@ -1,0 +1,38 @@
+{
+ "core": {
+  "v": 500,
+  "n": "0.5.0",
+  "note": []
+ },
+ "app": {
+  "v": 500,
+  "n": "0.5.0",
+  "note": [
+   "First version with updates"
+  ]
+ },
+ "dagger": {
+  "v": 1,
+  "note": [
+   "First version"
+  ]
+ },
+ "shadow": {
+  "v": 1,
+  "note": [
+   "First version"
+  ]
+ },
+ "witch": {
+  "v": 1,
+  "note": [
+   "First version"
+  ]
+ },
+ "duelist": {
+  "v": 1,
+  "note": [
+   "First version"
+  ]
+ }
+}

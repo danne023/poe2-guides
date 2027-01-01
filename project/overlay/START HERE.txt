@@ -1,0 +1,71 @@
+PoE2 GUIDE OVERLAY - test version 0.5
+
+START
+0. Did you use an older version? Close it first. Your progress comes with you.
+1. Right-click the zip and choose Extract All. Do not start it from inside the zip.
+2. In Path of Exile 2: Options, Graphics, choose Windowed Fullscreen. In normal Fullscreen it cannot be seen.
+3. Open "PoE2 Guide Overlay.exe".
+   Windows may say "Windows protected your PC", because this program is new and not signed.
+   If you got it from someone you trust: More info, Run anyway.
+4. Choose your build, or press Continue.
+5. Press the settings button and turn on "Follow my game". It looks for your character and asks if it is you.
+   Or press + until it shows your level, and answer the question about your skill tree.
+
+HOME SCREEN
+- Every character has its own save file. You can have many, also of the same build.
+- The button with three dots: rename, start over, save a copy to a file, delete. You can undo start over and delete.
+- "Open a saved character" opens a file that you or a friend saved.
+
+WINDOW
+- The button with two arrows switches between a big window (planning) and a small one (playing). Each keeps its own size and place.
+- Drag the top bar to move it. Drag an edge or a yellow corner to resize it.
+- Point at any skill tree point, skill, gem, gear or button to read about it.
+- Skill tree: drag the map, turn the wheel to zoom, click a point for more.
+
+- Mini: a thin bar with only your next step. The arrow button brings the window back.
+- Find: search for any point, skill, gem, item or area. You can type only while it is open.
+
+UPDATES
+- The guide looks for new versions when it starts, and every 6 hours. It shows them on the home screen. You press Update.
+- There are two kinds of parts: the app (screens and features) and the builds. Only the part that changed is downloaded, less than 1 MB.
+- Each new version is checked and tried out in a hidden window first. If anything is wrong, you keep the old one.
+- The button with three dots beside "Look for updates" has: updates off, install by itself, go back to the version before.
+- The program itself (this exe) never changes itself. If it needs a new version, the guide tells you and opens the download page.
+
+KEYS (hold Ctrl and Alt)
+1  Show or hide
+2  Next
+3  Back one
+4  Change the tab
+6  Big or small window.
+7  Mini bar.
+5  Lock. Your clicks go to the game. Press it again to unlock.
+You can choose other keys, or switch them off, in the settings of the guide.
+
+IF SOMETHING IS WRONG
+- I cannot see it: check Windowed Fullscreen, then start the program again. That shows and unlocks it.
+- The keys do nothing: another program uses them. Choose Ctrl+Shift in the settings.
+- It covers something: move it by its top bar, or press 1.
+- The game feels less smooth: hide it with 1 while you fight. A window on top can switch off G-Sync or FreeSync.
+- It cannot see your life, resistances, gear or gems. The game does not write them in its log.
+- It does not follow my game: this needs the English game. Press "Choose the file" and pick Client.txt in the logs folder of the game.
+
+WHAT IT DOES NOT DO
+- It never presses keys or clicks for you.
+- It never changes the game or its files, and never reads the game's memory, your screen or your clipboard.
+- It asks for no login and sends nothing about you. It uses the internet only to read new guide versions from one address:
+  https://danne023.github.io/poe2-guides/app/   You can switch this off. The guide window itself has no internet access.
+- It does not read the game's log until you switch on "Follow my game" in the settings.
+  Then it uses only these lines: your level, your area and its level, skill points you take or give back, a respec, a death.
+  Your chat is skipped. "Find my character" reads the older lines of the same file once.
+- If someone changes the program, it does not start.
+
+Nobody can promise that a tool beside the game is 100% safe. The makers of the game do not promise it for any tool.
+
+CHECK IT YOURSELF
+The folder "code to read" has a copy of the code. Start with main.js, log.js and update.js.
+
+REMOVE IT
+Close it, then delete this folder and %APPDATA%\Nightfall Guide Overlay.
+
+This is a fan-made tool. It is not affiliated with or endorsed by Grinding Gear Games in any way.

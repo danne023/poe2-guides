@@ -1,0 +1,6 @@
+#pl,#en,#trs{transition:transform .45s cubic-bezier(.3,1.3,.6,1),opacity .35s}#dg{transform-origin:168px 192px;transition:transform .35s}
+.fx{opacity:0;transition:opacity .3s}#mk,#ice,#imp,#trs{opacity:0;transition:opacity .35s}
+.hid #pl{opacity:.32}[data-a=H] #smk,[data-a=X] #smk{opacity:1}[data-a=H] #pl{transform:translateX(56px)}
+[data-a=K] #fxK{opacity:1}[data-a=K] #dg{transform:rotate(-24deg)}[data-a=F] #dg,[data-a=C] #dg,[data-a=R] #dg,[data-a=U] #dg{transform:rotate(-34deg)}
+[data-a=C] #fxB,[data-a=T] #fxB{opacity:1}[data-a=U] #fxC{opacity:1}[data-a=C] #en,[data-a=T] #en{transform:translateX(12px)}
+.laid #trs{opacity:1}

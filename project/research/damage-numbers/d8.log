@@ -1,0 +1,95 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Uniques loaded
+Rares loaded
+Startup time: 0 ms
+Z	start	avg	13289	spd	1.59	dps	42281	crit	21.4	cm	2.55	life	1924	es	983	ev	1771	sp	107	ehp	5316
+F	Nimble Hands	5	5
+F	From the Shadows	6	11
+F	Mindful Awareness	2	13
+F	Weak Points	2	15
+F	Concussive Attack	4	19
+F	Distracted Target	6	25
+F	Conservative Casting	3	28
+F	A Debt to Darkness	7	35
+F	Dissimulation	5	40
+F	Deceptive Coin	7	47
+F	Silent Steps	7	54
+F	Honed Blade	7	61
+F	Spectral Ward	4	65
+Z	forced	avg	46190	spd	1.70	dps	157141	crit	22.4	cm	2.7	life	2134	es	1808	ev	3843	sp	107	ehp	9012
+G	Pocket Sand(3), Stylebender(3), First Principle of the Hollow(4), Chakra of Thought(5), Material Solidification(4), Assassinate(2), Tenfold Attacks(3), Staggering Palm(4), Shatter Palm(1), Blinding Strike(5), Disorientation(6), Agile Succession(3), Shimmering(2), First Teachings of the Keeper(2)
+Z	tree	avg	102029	spd	2.24	dps	456378	crit	24.6	cm	3.35	life	2234	es	2522	ev	6287	sp	107	ehp	18739
+V	  0.0% dmg   0.0% all	Weak Points
+V	 13.6% dmg  13.6% all	Honed Blade
+V	  2.1% dmg   2.4% all	Tenfold Attacks
+V	  0.0% dmg   0.0% all	Deceptive Coin
+V	  0.0% dmg   0.0% all	Dissimulation
+V	  0.0% dmg   2.1% all	Spectral Ward
+V	  0.0% dmg   2.9% all	Shimmering
+V	  3.5% dmg   6.3% all	Agile Succession
+V	  0.0% dmg   0.0% all	Oath of the Brotherhood
+V	  0.0% dmg   6.0% all	Mindful Awareness
+V	  7.6% dmg  10.2% all	Disorientation
+V	  5.3% dmg   6.8% all	Blinding Strike
+V	  6.2% dmg   6.2% all	Nimble Hands
+V	  5.0% dmg   5.0% all	Staggering Palm
+V	  5.8% dmg   5.8% all	Material Solidification
+V	  3.1% dmg   3.1% all	Assassinate
+V	  9.2% dmg  11.4% all	Chakra of Thought
+V	  0.0% dmg   2.9% all	From the Shadows
+V	  0.0% dmg   0.0% all	Conservative Casting
+V	  0.0% dmg   0.0% all	Silent Steps
+V	  5.5% dmg  10.7% all	Pocket Sand
+V	  0.0% dmg   6.6% all	First Principle of the Hollow
+V	  0.0% dmg   3.6% all	First Teachings of the Keeper
+V	  5.0% dmg   5.0% all	Concussive Attack
+V	  4.7% dmg   4.7% all	Shatter Palm
+V	  4.0% dmg   4.0% all	Distracted Target
+V	  5.0% dmg   5.2% all	Stylebender
+V	  0.0% dmg   0.0% all	A Debt to Darkness
+MANA	430	24.1	nil	nil	197	16	16	acc	99	res	53	75	53	31	Deflect	12	evade	55
+N	Weak Points	|	16% increased Damage if your Hits have Extracted Impale in the past 8 seconds / 16% increased Damage if you've inflicted a Damaging Ailment in the past 8 seconds / 10% increased Duration of Damaging Ailments on Enemies
+N	Honed Blade	|	15% increased Accuracy Rating / 50% increased Damage with Hits against Rare and Unique Enemies
+N	Tenfold Attacks	|	4% increased Attack Speed / 6% increased Attack Speed if you've been Hit Recently / +10 to Strength
+N	Deceptive Coin	|	+1 to Shade Limit / 25% chance for Damage of Enemies Hitting you to be Unlucky
+N	Dissimulation	|	15% increased Light Radius / +1 to Shade Limit / Shades have 25% increased maximum Life
+N	Spectral Ward	|	+1 to Maximum Energy Shield per 12 Item Evasion on Equipped Body Armour
+N	Shimmering	|	10% faster start of Energy Shield Recharge / 20% increased Evasion Rating if you haven't been Hit Recently / 3% increased Movement Speed while you have Energy Shield
+N	Agile Succession	|	6% increased Attack Speed / 30% increased Evasion Rating if you have Hit an Enemy Recently
+N	Oath of the Brotherhood	|	Collect all Remnants in your Presence when Stealth breaks / Remnants you create have 20% increased effect
+N	Mindful Awareness	|	24% increased Evasion Rating / 24% increased maximum Energy Shield
+N	Disorientation	|	25% increased Blind Effect / 25% increased Damage with Hits against Blinded Enemies
+N	Blinding Strike	|	10% increased Stun Buildup / 20% increased Attack Damage / 10% increased Blind Effect
+N	Nimble Hands	|	8% increased Skill Speed / +5 to Dexterity and Intelligence
+N	Staggering Palm	|	25% increased Knockback Distance / 25% increased Magnitude of Daze / 25% increased Physical Damage
+N	Material Solidification	|	Gain 8% of Damage as Extra Physical Damage / 15% increased effect of Fully Broken Armour
+N	Assassinate	|	10% increased Critical Hit Chance against targets that are on Low Life / 20% increased Critical Damage Bonus / Recover 10 Mana when you Kill an Enemy with a Critical Hit
+N	Chakra of Thought	|	8% of Damage is taken from Mana before Life / 15% increased Attack Speed while not on Low Mana
+N	Reaper's Touch	|	Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies / 15% more Damage against Rare and Unique enemies
+N	From the Shadows	|	30% increased Damage with Ambushing Skills / 30% increased Evasion Rating if Stealth has broken Recently / 6% increased Movement Speed while in Stealth
+N	Conservative Casting	|	20% increased Mana Regeneration Rate / 15% increased Mana Cost Efficiency
+N	Silent Steps	|	40% increased Critical Damage Bonus with Ambushing Skills / 8% increased Movement Speed while in Stealth
+N	Pocket Sand	|	50% increased Blind Effect
+N	First Principle of the Hollow	|	20% increased Evasion Rating / 20% increased maximum Energy Shield / +5% to Cold Resistance / +5% to Lightning Resistance
+N	First Teachings of the Keeper	|	+5% to Fire Resistance / +5% to Chaos Resistance / Gain Deflection Rating equal to 8% of Evasion Rating / 10% faster start of Energy Shield Recharge
+N	Concussive Attack	|	15% increased Stun Buildup / 25% increased Attack Damage
+N	Shatter Palm	|	30% increased Critical Damage Bonus / 30% increased Stun Buildup
+N	Distracted Target	|	20% increased Damage with Hits against Blinded Enemies / 20% increased Damage with Ambushing Skills
+N	Stylebender	|	Hits Break 30% increased Armour on targets with Ailments / +10 to Strength / 25% increased Physical Damage
+N	A Debt to Darkness	|	+5 to Maximum Darkness / 20% increased Shade duration
+IDS	8975 63084 53960 21336 2802 57821 27910 58593 33463 32183 16140 38676 36479 26034 53150 57230 25971 12253 4346 56045 19206 34621 7207 29408 50635 16013 5207 20236 34324 31840 53065 535 32701 62841 53941 43877 47895 61196 56493 29517 20677 65009 11871 18314 43691 5988 62984 38459 21746 30634 46782 45012 20916 49220 31286 26556 12925 39881 9050 41017 55088 4552 52695 7294 39307 37026 27513 162 60184 34168 24958 61373 17668 29306 51741 63064 34300 17215 55342 10364 64462 56838 17248 42379 34814 1801 13724 11604 60 49996 58426 42805 49356 31888 16705 53471 59657 16387 53698 53938 36931 41811 32721 46442 60138 11836 41877 24647 47569 17088 31765 60239

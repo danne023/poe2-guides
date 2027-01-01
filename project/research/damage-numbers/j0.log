@@ -1,0 +1,32 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+RES|689074|2 rare Greatswords, 5 charges|hits 37.5 burst 1784569 speed 9.71 pts 88 str 342 dex 123
+  	Pure Brutality x1.31, Heavy Swing x1.23, Heft x1.21, Heightened Charges x1.18, Close Combat II x1.18
+  	Giantslayer(4), Honed Blade(6), Quick Sand(4), Sand in the Eyes(2), Readied Recovery(3), Material Solidification(4), Voracious(3), Swift Flight(4), Guts and Glory(4), Armed to the Teeth(3), Blurred Motion(4), Frenetic(6)
+RES|910292|2 Sable Edge, 5 charges|hits 37.5 burst 1725950 speed 13.27 pts 88 str 252 dex 177
+  	Pure Brutality x1.31, Heavy Swing x1.23, Heft x1.19, Heightened Charges x1.18, Close Combat II x1.18
+  	Giantslayer(4), Honed Blade(6), Quick Sand(4), Readied Recovery(3), Material Solidification(4), Sand in the Eyes(2), Swift Flight(4), Voracious(3), Frenetic(6), Guts and Glory(4), Armed to the Teeth(3), Maiming Strike(4)
+RES|745791|Sable Edge + rare Greatsword, 3 charges|hits 22.5 burst 1006336 speed 10.75 pts 87 str 342 dex 177
+  	Pure Brutality x1.31, Heavy Swing x1.23, Heft x1.20, Close Combat II x1.18, Heightened Charges x1.18
+  	Blazing Arms(3), Crushing Verdict(8), Guts and Glory(4), Armed to the Teeth(3), Voracious(3), Overwhelm(8), Curved Weapon(1), Combat Prowess(3), Greatsword(6), Mass Hysteria(4), Cross Strike(7), Blade Flurry(2), Sanguinic Corruption(4), Readied Recovery(4), Heavy Weaponry(4), Cruel Methods(4), Untouchable(1)
+RES|611488|2 rare Messers, 5 charges, no Giant's Blood|hits 37.5 burst 1123387 speed 13.69 pts 88 str 86 dex 98
+  	Pure Brutality x1.32, Heavy Swing x1.23, Heft x1.19, Heightened Charges x1.18, Close Combat II x1.18
+  	Guts and Glory(1), Maiming Strike(3), Honed Blade(6), Armed to the Teeth(3), Precision Salvo(4), Material Solidification(4), Frenetic(6), Heavy Weaponry(5), Unerring Impact(1), Blade Flurry(6), Cross Strike(2), Inspiring Ally(5), Acceleration(4), Chakra of Impact(5), Chakra of Rhythm(2), Autumn Forest(4), Spring Forest(2)
+DONE

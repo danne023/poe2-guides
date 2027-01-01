@@ -1,0 +1,626 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+S|104|60.0|1.73|Treant Sage|MeleeAtAnimationSpeed|Construct|life 1.30|cd nil spd 0.75|The Viridian Wildwood (Map)
+S|192|93.0|2.06|It That Lashes|MeleeAtAnimationSpeedComboBrequel|Demon|life 2.30|cd nil spd 0.67|Hive Colony ; Hive Fortress ; Twisted Domain
+S|87|59.0|1.48|Tendril Sentinel|MeleeAtAnimationSpeed|Humanoid|life 1.25|cd nil spd 0.67|Derelict Mansion (Map) ; Ogham Manor (Act 1) ; Found in Maps
+S|104|60.0|1.73|Treant Mystic|MeleeAtAnimationSpeed|Construct|life 1.30|cd nil spd 0.75|The Viridian Wildwood (Map)
+S|81|57.0|1.42|It That Hunts|MeleeAtAnimationSpeed|Demon|life 1.20|cd nil spd 0.67|Hive Colony ; Hive Fortress ; Twisted Domain
+S|211|74.0|2.85|Nameless Dweller|MeleeAtAnimationSpeed|Beast|life 1.70|cd nil spd 1.00|The Viridian Wildwood (Map)
+S|194|57.0|3.40|It That Shreds|MeleeAtAnimationSpeed|Demon|life 1.20|cd nil spd 0.67|Hive Colony ; Hive Fortress ; Twisted Domain
+S|135|67.0|2.02|Ancestral Headtaker|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.67|Frenzied Village (Map) ; Halls of the Dead (Act 4) ; Morukoa Castle ; Sinkhole (Map) ; Found in Maps
+S|258|77.0|3.35|It That Guards|MPSBreachEliteBoneProjectile|Humanoid|life 1.80|cd nil spd 1.00|Hive Colony ; Hive Fortress ; Twisted Domain
+S|98|62.0|1.58|Nameless Horror|MeleeAtAnimationSpeed|Beast|life 1.35|cd nil spd 0.67|The Viridian Wildwood (Map)
+S|4454|62.0|71.84|Firebreather|MeleeAtAnimationSpeed|Humanoid|life 1.35|cd nil spd 30.30|
+S|60|50.0|1.20|Risen Rattler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Cemetery of the Eternals (Act 1) ; Crypt (Map) ; Epitaph (Map) ; Lofty Summit (Map) ; Mausoleum of the 
+S|53|40.0|1.33|Nameless Vermin|MeleeAtAnimationSpeed|Undead|life 0.75|cd nil spd 0.94|The Viridian Wildwood (Map)
+S|60|50.0|1.20|Risen Rattler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Cemetery of the Eternals (Act 1) ; Crypt (Map) ; Epitaph (Map) ; Lofty Summit (Map) ; Mausoleum of the 
+S|60|50.0|1.20|Risen Rattler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Cemetery of the Eternals (Act 1) ; Crypt (Map) ; Epitaph (Map) ; Lofty Summit (Map) ; Mausoleum of the 
+S|280|67.0|4.19|Druid of the Broken Circle|MPSExpeditionBoneCultistProjectiles|Undead|life 1.50|cd nil spd 0.75|Mystic Refuge (Act 3) ; Runic Catacombs ; Sprawling Jungle
+S|70|50.0|1.40|Risen Rattler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Cemetery of the Eternals (Act 1) ; Crypt (Map) ; Epitaph (Map) ; Lofty Summit (Map) ; Mausoleum of the 
+S|70|50.0|1.40|Risen Rattler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Cemetery of the Eternals (Act 1) ; Crypt (Map) ; Epitaph (Map) ; Lofty Summit (Map) ; Mausoleum of the 
+S|70|50.0|1.40|Risen Rattler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Cemetery of the Eternals (Act 1) ; Crypt (Map) ; Epitaph (Map) ; Lofty Summit (Map) ; Mausoleum of the 
+S|70|50.0|1.40|Risen Rattler|MeleeAtAnimationSpeedBow|Undead|life 1.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Cemetery of the Eternals (Act 1) ; Crypt (Map) ; Epitaph (Map) ; Lofty Summit (Map) ; Mausoleum of the 
+S|60|50.0|1.20|Risen Rattler|MPSBasicSkeletonProjectileCold|Undead|life 1.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Cemetery of the Eternals (Act 1) ; Crypt (Map) ; Epitaph (Map) ; Lofty Summit (Map) ; Mausoleum of the 
+S|132|50.0|2.64|Druidic Familiar|MeleeAtAnimationSpeedComboTEMP|Undead|life 1.00|cd nil spd 0.94|
+S|51|50.0|1.03|Bloom Serpent|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.57|Blooming Field (Map) ; Chimeral Wetlands (Act 3) ; The Red Vale (Act 1) ; Found in Maps
+S|117|67.0|1.74|Black Scythe Mercenary|DTTExpeditionScytheHand|Undead|life 1.50|cd nil spd 0.67|Mournful Cliffside ; Runic Catacombs ; Skull of the Titan (Act 2)
+S|53|38.0|1.38|Nameless Imp|MeleeAtAnimationSpeed|Beast|life 0.70|cd nil spd 1.01|
+S|49|50.0|0.97|Risen Farmhand|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.40|Farmlands Hideout (Map) ; Ogham Farmlands (Act 1) ; Plantation (Map) ; Found in Maps
+S|210|84.0|2.50|Fettered Scythe|MeleeAtAnimationSpeed|Demon|life 2.00|cd nil spd 0.67|
+S|60|50.0|1.19|Burning Dead|MeleeAtAnimationSpeedFire|Undead|life 1.00|cd nil spd 0.40|Inferno (Map) ; Ogham Village (Act 1) ; Found in Maps
+S|104|60.0|1.73|Skeleton Spriggan|MeleeAtAnimationSpeed|Construct|life 1.30|cd nil spd 0.75|Freythorn (Act 1) ; Menacing Ritual Site (Act 3) ; Ominous Altar (Map) ; Slash (Map) ; The Ezomyte Megaliths (Map) ; Found in Maps
+S|53|38.0|1.38|Bramble Ape|MeleeAtAnimationSpeed|Beast|life 0.70|cd nil spd 1.01|Hunting Grounds (Act 1) ; Found in Maps ; Untainted Paradise (Map)
+S|173|88.0|1.97|Fettered Snake|MeleeAtAnimationSpeed|Demon|life 2.15|cd nil spd 0.67|
+S|140|62.0|2.25|Risen Arbalest|EmptyActionAttackArbalestMultiShot|Undead|life 1.35|cd nil spd 0.67|Buried Shrines (Act 2) ; Marrow (Map) ; Rustbowl (Map) ; Serpent Clan Stronghold (Act 2) ; The Ezomyte Megaliths (Map) ; The Lost 
+S|79|55.0|1.44|Chaos Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.70|Necromancer's Gathering (Map)
+S|44|34.0|1.29|Skitter Golem|MeleeAtAnimationSpeed|Construct|life 0.60|cd nil spd 1.00|Hidden Grotto (Map) ; Sinter Rift (Map) ; Skull of the Titan (Act 2) ; Found in Maps ; Traitor's Passage (Act 2) ; Trial of the Se
+S|205|84.0|2.44|Treant|MeleeAtAnimationSpeed|Construct|life 2.00|cd nil spd 0.75|
+S|203|88.0|2.31|Fettered Spider|MeleeAtAnimationSpeedComboTEMP|Beast|life 2.15|cd nil spd 0.67|
+S|53|46.0|1.15|Vault Lurker|MeleeAtAnimationSpeed|Beast|life 0.90|cd nil spd 0.67|Skull of the Titan (Act 2) ; Spider Woods (Map) ; Found in Maps ; Traitor's Passage (Act 2) ; Trial of the Sekhemas (Floor 1)
+S|70|53.0|1.32|Rhex|MeleeAtAnimationSpeed|Beast|life 1.10|cd nil spd 0.67|Raucous Menagerie (Map) ; The Dreadnought's Wake (Act 2) ; Found in Maps
+S|91|55.0|1.65|Chaos Zealot|MMSVaalZealotChaosMortar|Humanoid|life 1.15|cd nil spd 0.80|Necromancer's Gathering (Map)
+S|70|46.0|1.53|Cinder Spider|GAHarvestSabreSpiderDualStrike|Beast|life 0.90|cd nil spd 0.94|Deshar (Act 2) ; Mastodon Badlands (Act 2) ; The Undercroft (Act 5) ; Found in Maps
+S|110|66.0|1.67|Fettered Grasper|MeleeAtAnimationSpeedComboTEMP|Demon|life 1.45|cd nil spd 0.67|
+S|115|55.0|2.09|Chaos Zealot|MPSVaalZealotColdProjectile|Humanoid|life 1.15|cd nil spd 0.80|Necromancer's Gathering (Map)
+S|29|34.0|0.86|Chyme Skitterer|MeleeAtAnimationSpeed|Beast|life 0.60|cd nil spd 0.67|The Drowned City (Act 3) ; The Matlan Waterways (Act 3) ; Found in Maps
+S|60|50.0|1.20|Fettered Writher|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|
+S|115|55.0|2.09|Chaos Zealot|GTVaalZealotSpearFireStorm|Humanoid|life 1.15|cd nil spd 0.80|Necromancer's Gathering (Map)
+S|137|84.0|1.63|Faridun Butcher|MeleeAtAnimationSpeed|Humanoid|life 2.00|cd nil spd 0.50|Arid Reservoir (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrable Fortress (Map) ; Lazari
+S|254|99.0|2.57|Desert Hulk|MeleeAtAnimationSpeed|Humanoid|life 2.50|cd nil spd 0.67|
+S|29|34.0|0.86|Abyss Fish|MeleeAtAnimationSpeed|Beast|life 0.60|cd nil spd 0.67|
+S|92|50.0|1.84|Unearthed Zombie|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.76|Lost Catacombs (Act 1) ; Mournful Cliffside ; Runic Catacombs ; Skull of the Titan (Act 2) ; Sprawling Jungle
+S|35|60.0|0.58|Spearfisher|MeleeAtAnimationSpeedColdCombo35|Humanoid|life 1.30|cd 6.006 spd 0.17|Morukoa Castle
+S|135|72.0|1.88|Unearthed Rampager|MeleeAtAnimationSpeed|Undead|life 1.65|cd nil spd 0.67|Lost Catacombs (Act 1) ; Runic Catacombs ; Skull of the Titan (Act 2)
+S|156|84.0|1.85|Gargantuan Wasp|MASExtraAttackDistance6|Beast|life 2.00|cd nil spd 0.57|Arastas (Act 4) ; Mournful Cliffside ; Found in Maps ; Trenches (Map)
+S|254|99.0|2.57|Forsaken Hulk|MeleeAtAnimationSpeed|Humanoid|life 2.50|cd nil spd 0.67|Mawdun Quarry (Act 2) ; Found in Maps
+S|156|60.0|2.60|Unearthed Runecaster|MPSMercurialCasterEnrage|Construct|life 1.30|cd nil spd 0.75|Deserted Post (Act 4) ; Lost Catacombs (Act 1) ; Mournful Cliffside ; Mystic Refuge (Act 3) ; Runic Catacombs ; Secluded Temple
+S|254|99.0|2.57|Rotting Hulk|MeleeAtAnimationSpeed|Undead|life 2.50|cd nil spd 0.67|Cenotes (Map) ; Sandswept Marsh (Act 3) ; Found in Maps ; Vastiri Outskirts (Act 2)
+S|139|60.0|2.32|Unearthed Soldier|MeleeAtAnimationSpeed|Construct|life 1.30|cd nil spd 0.87|Deserted Post (Act 4) ; Mournful Cliffside ; Mystic Refuge (Act 3) ; Runic Catacombs ; Secluded Temple ; Sprawling Jungle
+S|172|127.0|1.36|Elephant Tortoise|MeleeAtAnimationSpeed|Beast|life 3.50|cd nil spd 0.47|Azmerian Ranges (Map) ; Shoreline Hideout (Act 4) ; Found in Maps ; Whakapanu Island (Act 4)
+S|46|42.0|1.11|Faridun Neophyte|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 0.80|cd nil spd 0.76|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|40|36.0|1.11|Unearthed Urchin|MeleeAtAnimationSpeedComboTEMP|Undead|life 0.65|cd nil spd 0.75|Deserted Post (Act 4) ; Mystic Refuge (Act 3) ; Runic Catacombs ; Secluded Temple ; Sprawling Jungle
+S|81|50.0|1.62|Sandscoured Dead|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Found in Maps ; Vastiri Outskirts (Act 2)
+S|134|62.0|2.16|Black Scythe Arbalest|MPWExpeditionArbalestProjectile|Undead|life 1.35|cd nil spd 0.67|Mournful Cliffside ; Runic Catacombs ; Skull of the Titan (Act 2)
+S|52|38.0|1.36|Swarming Wasp|MeleeAtAnimationSpeed|Beast|life 0.70|cd nil spd 1.00|Arastas (Act 4) ; Mournful Cliffside ; Found in Maps ; Trenches (Map)
+S|182|84.0|2.17|Rotting Soulcatcher|MeleeAtAnimationSpeed|Undead|life 2.00|cd nil spd 0.67|Castaway (Map) ; Flotsam (Map) ; Journey's End (Act 4) ; Found in Maps
+S|156|99.0|1.58|Clawcrunch|MeleeAtAnimationSpeed|Beast|life 2.50|cd nil spd 0.67|
+S|41|42.0|0.97|Faridun Fledgling|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 0.80|cd nil spd 0.67|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|140|84.0|1.67|Knight of the Sun|MeleeAtAnimationSpeed|Undead|life 2.00|cd nil spd 0.44|Deserted Post (Act 4) ; Obscure Island ; Runic Catacombs
+S|87|57.0|1.53|Faridun Spearman|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.20|cd nil spd 0.72|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|83|60.0|1.38|Foul Blacksmith|MeleeAtAnimationSpeed|Humanoid|life 1.30|cd nil spd 0.60|Apex of Filth (Act 3) ; Backwash (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|87|57.0|1.53|Faridun Swordsman|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.20|cd nil spd 0.72|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|218|91.0|2.39|Spiked Scuttler|MeleeAtAnimationSpeed|Beast|life 2.25|cd nil spd 0.67|Ice Cave (Map) ; Shoreline Hideout (Act 4) ; Found in Maps ; Whakapanu Island (Act 4)
+S|662|60.0|11.04|Zealous Excavator|GSExcavatorOrbExplosion|Humanoid|life 1.30|cd nil spd 1.00|Digsite (Map) ; Enslavement Quarry (Act 5) ; The Excavation (Act 4) ; Found in Maps
+S|65|51.0|1.27|Faridun Wind-slicer|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.05|cd nil spd 0.67|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|140|76.0|1.85|Foul Mauler|MeleeAtAnimationSpeed|Humanoid|life 1.75|cd nil spd 0.63|Apex of Filth (Act 3) ; Backwash (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|70|53.0|1.32|Faridun Bladedancer|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.10|cd nil spd 0.67|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|68|55.0|1.23|Filthy Lobber|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.60|Apex of Filth (Act 3) ; Backwash (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|117|67.0|1.74|Rotting Demolitionist|MeleeAtAnimationSpeed|Undead|life 1.50|cd nil spd 0.67|Castaway (Map) ; Flotsam (Map) ; Journey's End (Act 4) ; Oriath Harbour (Act 5) ; Found in Maps
+S|92|60.0|1.54|Captive Stoneback Rhoa|MeleeAtAnimationSpeed|Beast|life 1.30|cd nil spd 0.67|
+S|43|38.0|1.12|Skulltop Kin|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 0.70|cd nil spd 0.80|Caldera (Map) ; Isle of Kin (Act 4) ; Kinfolk Bestiary (Act 4) ; Found in Maps ; Volcanic Warrens (Act 4)
+S|65|51.0|1.27|Faridun Javelineer|MeleeAtAnimationSpeed|Humanoid|life 1.05|cd nil spd 0.67|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|127|84.0|1.51|Goliath Shrike|MeleeAtAnimationSpeed|Beast|life 2.00|cd nil spd 0.55|Colony (Map) ; Secluded Temple ; Shrike Island (Act 4) ; Found in Maps
+S|70|50.0|1.40|Searot Skeleton|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Castaway (Map) ; Kedge Bay (Act 4) ; Found in Maps
+S|73|50.0|1.45|Blood Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.80|Aggorat (Act 3) ; Frigid Bluffs ; Lost Towers (Map) ; Sealed Vault (Map) ; Found in Maps
+S|43|38.0|1.12|Feral Kin|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 0.70|cd nil spd 0.80|Caldera (Map) ; Isle of Kin (Act 4) ; Kinfolk Bestiary (Act 4) ; Found in Maps ; Volcanic Warrens (Act 4)
+S|258|67.0|3.85|Faridun Impaler|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.50|cd nil spd 0.67|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrable Fortress (Map) ; Laz
+S|88|50.0|1.76|Searot Ensnarer|MASKelpDregCrossbowPhys|Undead|life 1.00|cd nil spd 0.67|
+S|135|50.0|2.70|Searot Sniper|MPWKelpDregPunctureIce|Undead|life 1.00|cd nil spd 0.67|Castaway (Map) ; Kedge Bay (Act 4) ; Found in Maps
+S|73|50.0|1.45|Gelid Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.80|Aggorat (Act 3) ; Frigid Bluffs ; Found in Maps ; Utzaal (Act 3)
+S|82|53.0|1.56|Manshrike|MeleeAtAnimationSpeed|Beast|life 1.10|cd nil spd 0.78|Colony (Map) ; Secluded Temple ; Shrike Island (Act 4) ; Found in Maps
+S|73|50.0|1.45|Fiery Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.80|Aggorat (Act 3) ; Found in Maps
+S|49|38.0|1.29|Carrion Gull|MeleeAtAnimationSpeed|Beast|life 0.70|cd nil spd 0.94|Shrike Island (Act 4)
+S|255|55.0|4.64|Powered Zealot|GTVaalZealotSpearLightningBlast|Humanoid|life 1.15|cd nil spd 1.00|Found in Maps
+S|69|42.0|1.64|Vilespit Gull|MPSCrawGullSpit|Beast|life 0.80|cd nil spd 0.57|Kinfolk Bestiary (Act 4) ; Secluded Temple ; Shrike Island (Act 4) ; Found in Maps
+S|70|53.0|1.32|Faridun Spearwoman|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.10|cd nil spd 0.67|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|73|50.0|1.45|Powered Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.80|Found in Maps
+S|73|50.0|1.45|Bannerbearing Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.80|Aggorat (Act 3)
+S|77|51.0|1.50|Vaal Excoriator|MeleeAtAnimationSpeed|Humanoid|life 1.05|cd nil spd 0.67|Library of Kamasa (Act 3) ; Found in Maps ; Utzaal (Act 3)
+S|79|59.0|1.33|Gull Shrike|MeleeAtAnimationSpeed|Demon|life 1.25|cd nil spd 0.60|Castaway (Map) ; Kedge Bay (Act 4) ; Shrike Island (Act 4) ; Found in Maps
+S|224|84.0|2.67|Rattling Gibbet|MeleeAtAnimationSpeedComboTEMP|Undead|life 2.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Stronghold (Map) ; Found in Maps
+S|70|53.0|1.32|Faridun Infantry|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.10|cd nil spd 0.67|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|75|55.0|1.37|Blood-fevered Spearman|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.15|cd nil spd 0.67|Heart of the Tribe (Act 4) ; Raider Village (Act 4) ; The Jade Isles (Map) ; Found in Maps
+S|779|99.0|7.87|Filthy First-born|GSCenobiteBloaterOnDeath|Humanoid|life 2.50|cd nil spd 1.00|Apex of Filth (Act 3) ; Backwash (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|65|51.0|1.27|Blood-fevered Axeman|MeleeAtAnimationSpeed|Humanoid|life 1.05|cd nil spd 0.67|Heart of the Tribe (Act 4) ; Ngakanu (Act 4) ; Raider Village (Act 4) ; The Jade Isles (Map) ; Found in Maps
+S|254|99.0|2.57|Vaal Goliath|MeleeAtAnimationSpeed|Humanoid|life 2.50|cd nil spd 0.67|Aggorat (Act 3) ; Bazaar (Map) ; Found in Maps ; Utzaal (Act 3) ; Vaal Village (Map)
+S|75|55.0|1.37|Blood-fevered Warrior|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.67|Heart of the Tribe (Act 4) ; Ngakanu (Act 4) ; Raider Village (Act 4) ; The Jade Isles (Map) ; Found in Maps
+S|143|77.0|1.86|Iron Enforcer|MeleeAtAnimationSpeed|Demon|life 1.80|cd nil spd 0.67|Ogham Manor (Act 1)
+S|99|59.0|1.68|Prowling Skeleton|MeleeAtAnimationSpeed|Undead|life 1.25|cd nil spd 0.76|Abandoned Prison (Act 4) ; Solitary Confinement (Act 4)
+S|70|46.0|1.53|Eaten Rat|MeleeAtAnimationSpeed|Undead|life 0.90|cd nil spd 0.94|Abandoned Prison (Act 4)
+S|90|50.0|1.80|Eternal Prisoner|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.74|Abandoned Prison (Act 4) ; Found in Maps
+S|182|84.0|2.17|Surgical Experimentalist|MeleeAtAnimationSpeed|Humanoid|life 2.00|cd nil spd 0.67|Eastern Enigma Chamber (Map) ; Mortuary (Map) ; The Black Chambers (Act 3) ; The Stone Citadel (Map) ; Found in Maps
+S|81|57.0|1.42|Pale Tidecrasher|MeleeAtAnimationSpeed|Undead|life 1.20|cd nil spd 0.67|Frozen Falls (Map) ; Solitary Confinement (Act 4) ; Found in Maps
+S|104|64.0|1.63|Iron Sharpshooter|MPACountsGuardSpike|Demon|life 1.40|cd nil spd 0.67|Ogham Manor (Act 1) ; The Iron Citadel (Map) ; Found in Maps ; Western Enigma Chamber (Map)
+S|81|57.0|1.42|Pale Brinesplitter|MeleeAtAnimationSpeed|Undead|life 1.20|cd nil spd 0.67|Frozen Falls (Map) ; Solitary Confinement (Act 4) ; Found in Maps
+S|182|84.0|2.17|Blood-fevered Wisewoman|MeleeAtAnimationSpeed|Humanoid|life 2.20|cd nil spd 0.67|Heart of the Tribe (Act 4) ; Ngakanu (Act 4) ; Raider Village (Act 4) ; The Jade Isles (Map) ; Found in Maps
+S|81|57.0|1.42|Pale Waterwalker|MeleeAtAnimationSpeed|Undead|life 1.20|cd nil spd 0.67|Frozen Falls (Map) ; Solitary Confinement (Act 4) ; Found in Maps
+S|117|67.0|1.74|Vaal Formshifter|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.67|Aggorat (Act 3) ; Lost Towers (Map) ; Sealed Vault (Map) ; Found in Maps
+S|135|72.0|1.88|Ancestral Hornbearer|MeleeAtAnimationSpeed|Humanoid|life 1.65|cd nil spd 0.67|Frenzied Village (Map) ; Halls of the Dead (Act 4) ; Morukoa Castle ; Sinkhole (Map) ; Found in Maps
+S|203|88.0|2.31|Pale Abductor|MeleeAtAnimationSpeed|Undead|life 2.15|cd nil spd 0.67|Frozen Falls (Map) ; Solitary Confinement (Act 4) ; Found in Maps
+S|98|62.0|1.58|Ghoul Commander|MeleeAtAnimationSpeed|Demon|life 1.35|cd nil spd 0.67|Mausoleum of the Praetor (Act 1)
+S|154|74.0|2.08|Vaal Enforcer|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.70|cd nil spd 0.72|Library of Kamasa (Act 3)
+S|90|53.0|1.69|Vaal Researcher|MeleeAtAnimationSpeed|Humanoid|life 1.10|cd nil spd 0.85|Library of Kamasa (Act 3)
+S|48|42.0|1.14|Skulking Ghoul|MeleeAtAnimationSpeed|Demon|life 0.80|cd nil spd 0.78|Crimson Cemetery (Act 1) ; Mausoleum of the Praetor (Act 1) ; Noble Necropolis (Map)
+S|75|55.0|1.37|Righteous Axewielder|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.67|Arastas (Act 4) ; Archives (Map) ; Cliffside (Map) ; Cradle of the Nine (Act 5) ; Square of the Saviour (Act 5) ; The Excavation (
+S|75|55.0|1.37|Faithful Warrior|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.67|Arastas (Act 4) ; Cliffside (Map) ; Cradle of the Nine (Act 5) ; Mezzanine (Map) ; Noble Terraces (Act 5) ; Square of the Saviour 
+S|77|53.0|1.46|Faithful Archer|MPWTwilightStigmataArcherBasicArrow|Humanoid|life 1.10|cd nil spd 0.67|Arastas (Act 4) ; Cliffside (Map) ; Neglected Lighthouse (Map) ; Noble Terraces (Act 5) ; Square of the Saviour (Act 5) ; The Exca
+S|70|53.0|1.32|Vaal Embalmed Axeman|MeleeAtAnimationSpeed|Undead|life 1.21|cd nil spd 0.67|The Molten Vault (Act 3) ; Found in Maps
+S|231|57.0|4.05|Twilight Order Oathsworn|MPSTwilightSorcerorFireball|Humanoid|life 1.20|cd nil spd 1.00|Arastas (Act 4) ; Cliffside (Map) ; Cradle of the Nine (Act 5) ; Square of the Saviour (Act 5) ; The Excavation (Act 4) ; Found in
+S|74|53.0|1.39|Vaal Embalmed Rogue|MeleeAtAnimationSpeed|Undead|life 1.10|cd nil spd 0.67|The Molten Vault (Act 3) ; Found in Maps
+S|251|67.0|3.74|Twilight Order Priest|EDSTwilightClericDelayedBlast|Humanoid|life 1.50|cd nil spd 1.00|Arastas (Act 4) ; Archives (Map) ; Cliffside (Map) ; Cradle of the Nine (Act 5) ; Neglected Lighthouse (Map) ; The Procession Hall
+S|75|50.0|1.50|Tawhoa's Boar|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.83|
+S|236|57.0|4.15|Vaal Embalmed Bearer|ABTTProcessionBannerInactive|Undead|life 1.20|cd nil spd 1.00|The Molten Vault (Act 3) ; Found in Maps
+S|90|50.0|1.80|Tawhoa's Tuatara|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 1.00|
+S|65|50.0|1.29|Tawhoa Mystic|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.72|
+S|51|50.0|1.03|Drowned Spectre|MeleeAtAnimationSpeed|Undead|life 0.30|cd nil spd 0.57|
+S|70|53.0|1.32|Vaal Embalmed Warrior|MeleeAtAnimationSpeed|Undead|life 1.21|cd nil spd 0.67|
+S|119|64.0|1.86|Cannon Transcendent|MPSVaalHumanoidCannonNapalm|Construct|life 1.40|cd nil spd 1.00|
+S|63|64.0|0.99|Blasting Transcendent|EASVaalHumanoidSkitterMine|Construct|life 1.40|cd 9.009 spd 0.11|
+S|48|36.0|1.32|Experimental Primate|MeleeAtAnimationSpeedComboTEMP|Beast|life 0.65|cd nil spd 1.00|
+S|55|51.0|1.08|Voracious Werewolf|MeleeAtAnimationSpeed|Beast|life 1.05|cd nil spd 0.57|Ogham Farmlands (Act 1) ; Ogham Village (Act 1)
+S|368|74.0|4.98|Experimental Boar|MeleeAtAnimationSpeed|Beast|life 1.70|cd nil spd 0.94|
+S|391|67.0|5.83|Blood Elemental|MeleeAtAnimationSpeed|Construct|life 3.38|cd nil spd 0.67|
+S|84|53.0|1.59|Experimental Cobra|MeleeAtAnimationSpeed|Beast|life 1.10|cd nil spd 0.80|
+S|82|53.0|1.55|Bloodrite Guard|MeleeAtAnimationSpeed|Humanoid|life 1.10|cd nil spd 0.67|Sun Temple (Map) ; Temple of Kopec (Act 3) ; Found in Maps
+S|81|64.0|1.26|Tendril Prowler|MeleeAtAnimationSpeed|Beast|life 1.40|cd nil spd 0.44|Ogham Manor (Act 1) ; Found in Maps
+S|45|44.0|1.03|Precursor Driller|MeleeAtAnimationSpeed|Construct|life 1.02|cd nil spd 0.67|Ancient Gateway (Map) ; Eastern Gateway (Map) ; The Matriarch Halls (Map) ; The Patriarch Halls (Map) ; Western Gateway (Map)
+S|40|50.0|0.80|Hungry Wolf|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.44|Design (Lite) (Act 3)
+S|48|36.0|1.32|Feral Primate|MeleeAtAnimationSpeedComboTEMP|Beast|life 0.65|cd nil spd 1.00|Jungle Ruins (Act 3) ; Found in Maps
+S|65|51.0|1.27|Precursor Refractor|TBPrecursorCannisterMoverSingleShock|Construct|life 1.26|cd nil spd 0.67|Ancient Gateway (Map) ; Eastern Gateway (Map) ; The Matriarch Halls (Map) ; The Patriarch Halls (Map) ; Western Gateway (Map)
+S|373|74.0|5.04|Bloodrite Priest|EGBloodMageExplodeSacrifice|Humanoid|life 1.70|cd 0.528 spd 0.60|Sun Temple (Map) ; Temple of Kopec (Act 3) ; Found in Maps
+S|203|88.0|2.31|Precursor Spherator|GPSCorruptionProcessorRockThrow|Construct|life 2.58|cd nil spd 0.67|Ancient Gateway (Map) ; Eastern Gateway (Map) ; The Matriarch Halls (Map) ; The Patriarch Halls (Map) ; Western Gateway (Map)
+S|117|76.0|1.54|Alpha Primate|MeleeAtAnimationSpeed|Beast|life 1.75|cd nil spd 0.52|Jungle Ruins (Act 3) ; Found in Maps
+S|60|50.0|1.20|Feral Bat|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|
+S|47|76.0|0.62|Precursor Fabricator|GSRaptorDefenderExplosiveShotImpact|Construct|life 2.10|cd 8.019 spd 0.12|Ancient Gateway (Map) ; Eastern Gateway (Map) ; The Matriarch Halls (Map) ; The Patriarch Halls (Map) ; Western Gateway (Map)
+S|81|57.0|1.42|Vaal Axeman|MeleeAtAnimationSpeed|Humanoid|life 1.20|cd nil spd 0.67|Aggorat (Act 3) ; Found in Maps
+S|60|50.0|1.20|Precursor Relocater|GACentipedeTrainImpact|Construct|life 1.20|cd nil spd 0.67|
+S|224|93.0|2.41|Filthy Crone|MeleeAtAnimationSpeed|Humanoid|life 2.30|cd nil spd 0.67|Apex of Filth (Act 3) ; Backwash (Map) ; Sinking Spire (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|218|91.0|2.39|Dezzic Soldier|MeleeAtAnimationSpeed|Beast|life 2.25|cd nil spd 0.67|
+S|297|90.0|3.30|Lightless Abomination|GSAbyssCocoon3BallSpitImpact|Demon|life 2.20|cd nil spd 1.00|Abyssal Depths (Act 2) ; Lightless Void
+S|149|64.0|2.32|Porcupine Goliath|MeleeAtAnimationSpeed|Beast|life 1.40|cd nil spd 0.95|Deshar (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 3)
+S|254|99.0|2.57|Bramble Burrower|MeleeAtAnimationSpeed|Beast|life 2.50|cd nil spd 0.67|Hunting Grounds (Act 1) ; Found in Maps ; Untainted Paradise (Map)
+S|79|60.0|1.31|Dezzic Bombardier|GSExpeditionBaneSaplingImpactMidair|Beast|life 1.30|cd nil spd 0.57|
+S|117|84.0|1.39|Goliath Transcendent|MeleeAtAnimationSpeed|Construct|life 2.00|cd nil spd 0.67|The Black Chambers (Act 3) ; Found in Maps
+S|159|99.0|1.61|Brutal Transcendent|EDSPyramidHandLightningLance|Construct|life 2.50|cd nil spd 1.00|Eastern Enigma Chamber (Map) ; Mortuary (Map) ; The Black Chambers (Act 3) ; The Stone Citadel (Map) ; Found in Maps
+S|92|60.0|1.54|Bramble Rhoa|MeleeAtAnimationSpeed|Beast|life 1.30|cd nil spd 0.67|Hunting Grounds (Act 1) ; Steaming Springs (Map) ; Found in Maps ; Untainted Paradise (Map)
+S|90|67.0|1.35|Shielded Transcendent|MeleeAtAnimationSpeed|Construct|life 1.50|cd nil spd 0.67|The Black Chambers (Act 3) ; Found in Maps
+S|239|59.0|4.04|Frost Wraith|SpookyWraithProjectileCold|Undead|life 1.25|cd nil spd 1.00|Cemetery of the Eternals (Act 1) ; Lofty Summit (Map) ; Found in Maps ; Trial of the Sekhemas (Floor 4)
+S|98|62.0|1.58|Fused Swordsman|MeleeAtAnimationSpeed|Construct|life 1.35|cd nil spd 0.67|The Black Chambers (Act 3) ; Found in Maps
+S|119|64.0|1.86|Doryani's Elite|MPSVaalHumanoidCannonNapalm|Construct|life 1.40|cd nil spd 1.00|The Black Chambers (Act 3) ; Found in Maps
+S|281|71.0|3.96|Lightning Wraith|SpookyGhostLightningBounce|Undead|life 1.60|cd nil spd 0.67|Mausoleum of the Praetor (Act 1) ; Found in Maps ; Willow (Map)
+S|581|99.0|5.87|Thraeven, Wing of Winter|MeleeAtAnimationSpeedBoss|Beast|life 2.50|cd nil spd 0.67|
+S|524|99.0|5.29|Ashar, the Sand Mother|MeleeAtAnimationSpeedUnique|Beast|life 2.50|cd nil spd 0.67|
+S|69|55.0|1.25|Fungal Zombie|FungusZombieCausticOnDeathMedium|Undead|life 1.15|cd nil spd 0.61|Decay (Map) ; Lost Catacombs (Act 1) ; The Grelwood (Act 1) ; The Grim Tangle (Act 1) ; Found in Maps
+S|63|64.0|0.99|Doryani's Elite|EASVaalHumanoidSkitterMine|Construct|life 1.40|cd 9.009 spd 0.11|The Black Chambers (Act 3) ; Found in Maps
+S|119|67.0|1.77|Warrior Transcendent|MeleeAtAnimationSpeedComboTEMP|Construct|life 1.50|cd nil spd 0.67|Eastern Enigma Chamber (Map) ; Mortuary (Map) ; The Black Chambers (Act 3) ; The Stone Citadel (Map) ; Found in Maps
+S|122|84.0|1.45|Fungal Proliferator|MeleeAtAnimationSpeed|Undead|life 2.00|cd nil spd 0.44|Decay (Map) ; Lost Catacombs (Act 1) ; Seepage (Map) ; The Grelwood (Act 1) ; The Grim Tangle (Act 1) ; Found in Maps
+S|92|60.0|1.54|Bladelash Transcendent|MeleeAtAnimationSpeedComboTEMP|Construct|life 1.30|cd nil spd 0.67|Eastern Enigma Chamber (Map) ; Mortuary (Map) ; The Black Chambers (Act 3) ; The Stone Citadel (Map) ; Found in Maps
+S|49|42.0|1.17|Serpentine Familiar|MeleeAtAnimationSpeed|Beast|life 0.80|cd nil spd 0.80|
+S|68|72.0|0.94|Mud Simulacrum|MudGolemSlam|Construct|life 1.65|cd nil spd 0.33|Mud Burrow (Act 1) ; Found in Maps
+S|61|42.0|1.45|Primal Familiar|MeleeAtAnimationSpeed|Beast|life 0.80|cd nil spd 1.00|
+S|600|99.0|6.06|Morvak, the Infernal|MeleeAtAnimationSpeedFire|Beast|life 3.13|cd nil spd 0.67|
+S|24|29.0|0.84|Snake|EASSnakeSuitUp|Beast|life 0.50|cd nil spd 0.67|
+S|92|60.0|1.54|Living Sand|MeleeAtAnimationSpeed|Construct|life 1.30|cd nil spd 0.67|Deserted (Map) ; Keth (Act 2) ; Found in Maps
+S|35|60.0|0.59|Rage|MeleeAtAnimationSpeed|Demon|life 1.30|cd nil spd 0.60|
+S|49|50.0|0.97|Drowned|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.40|The Riverbank (Act 1) ; Found in Maps
+S|49|50.0|0.97|Lumbering Dead|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.40|Clearfell (Act 1)
+S|36|36.0|1.01|Vile Imp|MeleeAtAnimationSpeedComboTEMP|Undead|life 0.65|cd nil spd 0.76|Clearfell (Act 1) ; The Ezomyte Megaliths (Map) ; The Grelwood (Act 1) ; Found in Maps
+S|82|84.0|0.97|Vile Hag|MeleeAtAnimationSpeed|Humanoid|life 2.00|cd nil spd 0.59|Clearfell (Act 1) ; The Ezomyte Megaliths (Map) ; The Grelwood (Act 1) ; Found in Maps
+S|161|84.0|1.92|River Hag|MeleeAtAnimationSpeed|Humanoid|life 2.00|cd nil spd 0.59|The Drowned City (Act 3) ; Found in Maps
+S|277|99.0|2.79|Chetza, the Feathered Plague|MeleeAtAnimationSpeedUnique|Beast|life 2.50|cd nil spd 0.50|
+S|51|42.0|1.21|Malice|MeleeAtAnimationSpeed|Demon|life 0.80|cd nil spd 1.48|
+S|524|99.0|5.29|Akthi, the Final Sting|MeleeAtAnimationSpeedUnique|Beast|life 2.00|cd nil spd 0.67|
+S|29|34.0|0.86|Flesh Larva|MeleeAtAnimationSpeed|Beast|life 0.60|cd nil spd 0.67|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2) ; Lightless Void ; Mud Burrow (Act 1) ; Found in Maps
+S|165|71.0|2.32|Fury|MeleeAtAnimationSpeed|Demon|life 1.60|cd nil spd 0.85|
+S|61|42.0|1.45|Hungering Stalker|MeleeAtAnimationSpeedComboTEMP|Demon|life 0.80|cd nil spd 1.00|Cemetery of the Eternals (Act 1) ; Oriath Harbour (Act 5)
+S|315|44.0|7.16|Venomous Crab Matriarch|QuillCrabSpikeShrapnelAudioPoison|Beast|life 0.85|cd nil spd 1.00|Hunting Grounds (Act 1) ; Sandspit (Map) ; Found in Maps
+S|102|50.0|2.04|Flesh Larva|HuhuGrubLarvaeMortar|Beast|life 1.00|cd 2.508 spd 0.40|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2) ; Lightless Void ; Mud Burrow (Act 1) ; Found in Maps
+S|182|84.0|2.17|Black Strider|MeleeAtAnimationSpeedComboTEMP|Beast|life 2.00|cd nil spd 0.67|Ancient Gateway (Map) ; Deshar (Act 2) ; Eastern Gateway (Map) ; Spider Woods (Map) ; The Matriarch Halls (Map) ; The Patriarch Ha
+S|122|84.0|1.45|Courtesan|LivingBloodGroundSmall|Undead|life 2.00|cd nil spd 0.44|Bloodwood (Map) ; Mausoleum of the Praetor (Act 1) ; Ogham Manor (Act 1) ; The Manor Ramparts (Act 1) ; Found in Maps
+S|90|50.0|1.80|Manifested Demon|DeliriumDemonColdSpear|Construct|life 1.00|cd nil spd 1.00|
+S|352|99.0|3.55|Caedron, the Hyena Lord|RathbreakerCharge|Beast|life 2.50|cd 5.016 spd 0.20|
+S|117|67.0|1.74|Adorned Scarab|MeleeAtAnimationSpeed|Beast|life 1.50|cd nil spd 0.67|Spring (Map) ; The Lost City (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 2) ; Trial of the Sekhemas (Floor 3)
+S|1906|99.0|19.26|Mighty Silverfist|EAAQuadrillaBossCleaveLeft|Beast|life 2.50|cd nil spd 0.50|
+S|45|44.0|1.03|Adorned Beetle|MeleeAtAnimationSpeed|Beast|life 0.85|cd nil spd 0.67|Spring (Map) ; The Lost City (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 2) ; Trial of the Sekhemas (Floor 3)
+S|60|50.0|1.20|Hyena Demon|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|Mesa (Map) ; Precursor Tower (Map) ; Savannah (Map) ; The Bone Pits (Act 2) ; Found in Maps ; Vastiri Outskirts (Act 2) ; Wetlands
+S|447|84.0|5.32|Sun Clan Scavenger|EGHyenaDogpile|Beast|life 2.00|cd nil spd 0.90|Mesa (Map) ; Precursor Tower (Map) ; Savannah (Map) ; The Bone Pits (Act 2) ; Found in Maps ; Vastiri Outskirts (Act 2) ; Wetlands
+S|60|50.0|1.20|Abyssal Strangler|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.67|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2) ; Lightless Void
+S|75|53.0|1.42|Blood Carrier|LivingBloodGroundLarger|Demon|life 1.10|cd nil spd 0.72|Ogham Manor (Act 1) ; The Manor Ramparts (Act 1) ; Found in Maps
+S|60|50.0|1.20|Skeletal Cobra|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Necromancer's Gathering (Map) ; Serpent Clan Stronghold (Act 2)
+S|207|57.0|3.64|Rasp Scavenger|GPAPorcupineAntSpikeNovaSanctum|Beast|life 1.20|cd nil spd 1.00|Confluence (Map) ; Deshar (Act 2) ; The Dreadnought's Wake (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 1) ; Trial of th
+S|48|42.0|1.15|Blood Cretin|LivingBloodGroundSmall|Demon|life 0.80|cd nil spd 0.67|Bloodwood (Map) ; Mausoleum of the Praetor (Act 1) ; Ogham Manor (Act 1) ; Ogham Village (Act 1) ; The Manor Ramparts (Act 1) ; Fo
+S|265|59.0|4.50|Plague Nymph|MPSPlagueNymphRailGun|Beast|life 1.25|cd nil spd 1.00|Hive (Map) ; Mawdun Mine (Act 2) ; The Cisterns (Act 5) ; The Dreadnought's Wake (Act 2) ; Found in Maps
+S|1339|99.0|13.52|The Frostborn Fiend|EAAQuadrillaBossCleaveLeft|Beast|life 2.50|cd nil spd 0.50|
+S|61|62.0|0.99|Blood Collector|MeleeAtAnimationSpeed|Demon|life 1.35|cd nil spd 0.42|Bloodwood (Map) ; Ogham Manor (Act 1) ; Ogham Village (Act 1) ; The Manor Ramparts (Act 1) ; Found in Maps
+S|41|42.0|0.97|Armoured Parasite|MeleeAtAnimationSpeed|Beast|life 0.80|cd nil spd 0.67|Isle of Decay (Act 4)
+S|1116|99.0|11.27|Great White One|MeleeAtAnimationSpeedBoss|Beast|life 2.88|cd nil spd 0.67|
+S|126|84.0|1.50|Death Knight|MeleeAtAnimationSpeed|Construct|life 2.00|cd nil spd 0.40|Cemetery of the Eternals (Act 1) ; Necropolis (Map) ; The Manor Ramparts (Act 1) ; Found in Maps
+S|35|38.0|0.91|Kreth Parasite|MeleeAtAnimationSpeed|Beast|life 0.70|cd nil spd 0.67|Isle of Decay (Act 4)
+S|60|50.0|1.20|Malice|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.67|
+S|223|84.0|2.66|Death Knight|GADeathKnightOverheadslamforward|Construct|life 2.00|cd nil spd 0.32|Cemetery of the Eternals (Act 1) ; Necropolis (Map) ; The Manor Ramparts (Act 1) ; Found in Maps
+S|60|50.0|1.20|Rage|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.67|
+S|284|84.0|3.38|Gargoyle Demon|MeleeAtAnimationSpeed|Construct|life 2.00|cd nil spd 0.67|Crimson Cemetery (Act 1) ; Noble Necropolis (Map) ; The Manor Ramparts (Act 1) ; Found in Maps
+S|117|55.0|2.12|Rabid Dog|MeleeAtAnimationSpeed|Beast|life 1.15|cd nil spd 0.67|Riverhold (Map) ; Found in Maps
+S|60|50.0|1.20|Spite|MDTangmazuSpiteMinionSpell|Demon|life 1.00|cd nil spd 0.67|
+S|474|59.0|8.03|Nymph Wasp|GSTwilightOrderPlagueNymphLaser|Beast|life 1.25|cd nil spd 1.00|Arastas (Act 4) ; Enslavement Quarry (Act 5) ; Mournful Cliffside
+S|69|57.0|1.21|Decrepit Mercenary|MeleeAtAnimationSpeed|Undead|life 1.20|cd nil spd 0.57|Bastille (Map) ; Corrupted Hamlet (Act 1) ; Defiled Village (Map) ; Farmlands Hideout (Map) ; Grimhaven (Map) ; Ogham Farmlands (A
+S|306|99.0|3.10|Anundr, the Sandworm|MeleeMudBurrowerLeftCleave|Beast|life 2.00|cd nil spd 0.50|
+S|155|84.0|1.84|Pakteni, Flesh Surgeon|MeleeAtAnimationSpeed|Construct|life 1.80|cd nil spd 0.67|
+S|45|36.0|1.25|Rotting Crow|MeleeAtAnimationSpeed|Beast|life 0.65|cd nil spd 0.94|Ogham Farmlands (Act 1) ; Found in Maps
+S|182|84.0|2.17|Bramble Hulk|MeleeAtAnimationSpeed|Beast|life 2.00|cd nil spd 0.67|Hunting Grounds (Act 1) ; Found in Maps ; Untainted Paradise (Map)
+S|77|51.0|1.50|Vaal Excoriator|MeleeAtAnimationSpeed|Humanoid|life 1.05|cd nil spd 0.67|Library of Kamasa (Act 3) ; Found in Maps ; Utzaal (Act 3)
+S|82|53.0|1.55|Vaal Guard|MeleeAtAnimationSpeed|Humanoid|life 1.10|cd nil spd 0.67|Library of Kamasa (Act 3) ; Found in Maps ; Utzaal (Act 3)
+S|112|59.0|1.89|Undead Vaal Guard|MeleeAtAnimationSpeed|Undead|life 1.25|cd nil spd 0.85|Jiquani's Sanctum (Act 3) ; Slick (Map) ; Found in Maps
+S|103|77.0|1.34|Temoc, Drill Overseer|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.80|cd nil spd 0.44|
+S|119|67.0|1.77|Warrior Transcendent|MeleeAtAnimationSpeedComboTEMP|Construct|life 1.50|cd nil spd 0.67|Eastern Enigma Chamber (Map) ; Mortuary (Map) ; The Black Chambers (Act 3) ; The Stone Citadel (Map) ; Found in Maps
+S|92|60.0|1.54|Bladelash Transcendent|MeleeAtAnimationSpeedComboTEMP|Construct|life 1.30|cd nil spd 0.67|Eastern Enigma Chamber (Map) ; Mortuary (Map) ; The Black Chambers (Act 3) ; The Stone Citadel (Map) ; Found in Maps
+S|128|71.0|1.81|Viper Legionnaire|MeleeAtAnimationSpeed|Humanoid|life 1.60|cd nil spd 0.67|Found in Maps ; Utzaal (Act 3) ; Vaal City (Map)
+S|187|53.0|3.53|Reconstructor|VaalConstructPyramidReviveConstructs|Construct|life 1.10|cd nil spd 1.00|
+S|388|42.0|9.24|Crawler Sentinel|GPSVaalSkitterbot|Construct|life 0.80|cd nil spd 1.00|Jiquani's Machinarium (Act 3)
+S|115|62.0|1.85|Vaal Guard|MeleeAtAnimationSpeed|Humanoid|life 1.35|cd nil spd 0.67|Library of Kamasa (Act 3) ; Found in Maps ; Utzaal (Act 3)
+S|507|84.0|6.03|Quadrilla Sergeant|MeleeAtAnimationSpeedBoss|Beast|life 2.50|cd nil spd 0.50|
+S|62|57.0|1.09|Iron Spearman|MeleeAtAnimationSpeed|Demon|life 1.20|cd nil spd 0.67|Ogham Manor (Act 1) ; The Iron Citadel (Map) ; The Manor Ramparts (Act 1) ; Found in Maps ; Western Enigma Chamber (Map)
+S|604|99.0|6.10|Bahlak, the Sky Seer|MeleeAtAnimationSpeedBoss|Beast|life 2.50|cd nil spd 0.67|
+S|258|67.0|3.85|Iron Guard|MeleeAtAnimationSpeed|Demon|life 1.50|cd nil spd 0.67|Bastille (Map) ; Ogham Farmlands (Act 1) ; Ogham Manor (Act 1) ; The Manor Ramparts (Act 1) ; Found in Maps
+S|380|84.0|4.52|Unchained Beast|MeleeAtAnimationSpeedBoss|Beast|life 2.50|cd nil spd 0.67|
+S|117|67.0|1.74|Iron Thaumaturgist|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.67|Fortified Penitentiary (Map) ; Grimhaven (Map) ; Ogham Farmlands (Act 1) ; Ogham Manor (Act 1) ; Ogham Prison (Act 1) ; Rathmire C
+S|70|53.0|1.32|Gold-Melted Shambler|MeleeAtAnimationSpeed|Undead|life 1.10|cd nil spd 0.67|Molten Vault (Map) ; The Molten Vault (Act 3) ; Found in Maps
+S|254|99.0|2.57|Goliath|MeleeAtAnimationSpeed|Humanoid|life 2.50|cd nil spd 0.67|Forge (Map) ; The Titan Grotto (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 4)
+S|277|99.0|2.80|The Crowbell|CrowbellMeleeSwipe|Beast|life 2.50|cd nil spd 0.41|
+S|110|66.0|1.67|Infested Octopus|MeleeAtAnimationSpeed|Beast|life 1.45|cd nil spd 0.67|Isle of Decay (Act 4)
+S|60|50.0|1.20|Infested Turtle|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|Isle of Decay (Act 4)
+S|60|50.0|1.20|Infested Anglerfish|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|Isle of Decay (Act 4)
+S|60|50.0|1.20|Infested Manta|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|Isle of Decay (Act 4)
+S|230|57.0|4.03|Lost Men Necromancer|MPSBoneCultistNecromancerLightning|Humanoid|life 1.20|cd nil spd 0.75|Lost Men Ritual Site (Act 4) ; Mastodon Badlands (Act 2) ; The Bone Pits (Act 2) ; Found in Maps ; Wayward Isle (Map)
+S|281|62.0|4.53|Lost Men Zealot|BoneCultistZealotLightningstorm|Humanoid|life 1.35|cd nil spd 0.67|Lightless Passage (Act 2) ; Lost Men Ritual Site (Act 4) ; Mastodon Badlands (Act 2) ; Penitentiary (Map) ; The Bone Pits (Act 2) 
+S|202|62.0|3.25|Lost Men Zealot|MPSBoneCultistZealotFire|Humanoid|life 1.35|cd nil spd 0.75|Lightless Passage (Act 2) ; Lost Men Ritual Site (Act 4) ; Mastodon Badlands (Act 2) ; Penitentiary (Map) ; The Bone Pits (Act 2) 
+S|213|67.0|3.18|Faridun Plaguebringer|FarudinWarlockBugRend|Humanoid|life 1.50|cd nil spd 1.00|Dreadnought (Act 2) ; Fortified Gate (Act 2) ; Lazarin Castle ; Found in Maps
+S|316|99.0|3.19|Drudge Osseodon|CultistBeastSunder|Beast|life 2.50|cd nil spd 0.45|The Bone Pits (Act 2) ; Found in Maps
+S|98|62.0|1.58|Lost Men Subjugator|MeleeAtAnimationSpeed|Humanoid|life 1.35|cd nil spd 0.67|Lightless Passage (Act 2) ; The Bone Pits (Act 2) ; Found in Maps
+S|277|99.0|2.80|The Black Crow|CrowbellMeleeSwipe|Beast|life 2.50|cd nil spd 0.41|
+S|306|99.0|3.10|The Devourer|MeleeMudBurrowerLeftCleave|Beast|life 2.50|cd nil spd 0.50|
+S|155|77.0|2.01|Lost Men Brute|MeleeAtAnimationSpeed|Humanoid|life 1.80|cd nil spd 0.67|Lightless Passage (Act 2) ; Lost Men Ritual Site (Act 4) ; Mastodon Badlands (Act 2) ; The Bone Pits (Act 2) ; Found in Maps
+S|137|84.0|1.63|Quadrilla|GAQuadrillaSunder|Beast|life 2.00|cd nil spd 0.50|Commune of the Lost (Map) ; Foreboding Village (Act 3) ; Jungle Ruins (Act 3) ; Menacing Ritual Site (Act 3) ; Ominous Altar (Map)
+S|42|42.0|0.99|Dezzic Burstbug|MeleeAtAnimationSpeed|Beast|life 0.80|cd nil spd 0.67|
+S|306|99.0|3.10|Gorian, the Moving Earth|MeleeMudBurrowerLeftCleave|Beast|life 2.50|cd nil spd 0.50|
+S|254|99.0|2.57|Xyclucian, the Chimera|MeleeAtAnimationSpeedUnique|Beast|life 2.50|cd nil spd 0.67|
+S|91|42.0|2.16|Dezzic Nettler|MeleeAtAnimationSpeed|Beast|life 0.80|cd nil spd 1.45|
+S|244|99.0|2.46|Krell Fleshgouger|MAASExpedition2ShakariBasicMelee|Beast|life 2.50|cd nil spd 0.80|
+S|3243|53.0|61.19|Krell Throatgnasher|MeleeAtAnimationSpeed|Demon|life 1.10|cd nil spd 30.30|
+S|53|40.0|1.33|Rotted Rat|MeleeAtAnimationSpeed|Undead|life 0.75|cd nil spd 0.94|Jiquani's Machinarium (Act 3) ; Mystic Refuge (Act 3) ; The Venom Crypts (Act 3) ; Found in Maps
+S|50|57.0|0.88|Cecaelian Angler|MeleeAtAnimationSpeed|Beast|life 1.20|cd nil spd 0.67|
+S|121|57.0|2.12|Cecaelian Crab|MeleeAtAnimationSpeedLightningCombo70|Beast|life 1.20|cd nil spd 1.00|
+S|58|42.0|1.37|Rotted Rat|MeleeAtAnimationSpeed|Undead|life 0.80|cd nil spd 0.94|Jiquani's Machinarium (Act 3) ; Mystic Refuge (Act 3) ; The Venom Crypts (Act 3) ; Found in Maps
+S|70|50.0|1.40|Unearthed Skeletal Archer|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Lost Catacombs (Act 1) ; Obscure Island ; Runic Catacombs ; Skull of the Titan (Act 2)
+S|75|55.0|1.37|Starmad Caller|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.67|
+S|70|50.0|1.40|Unearthed Skeletal Swordsman|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Lost Catacombs (Act 1) ; Obscure Island ; Runic Catacombs ; Skull of the Titan (Act 2)
+S|70|50.0|1.40|Unearthed Skeletal Warrior|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Lost Catacombs (Act 1) ; Obscure Island ; Runic Catacombs ; Skull of the Titan (Act 2)
+S|254|99.0|2.57|Xilozoma, the Maw-Beast|MeleeAtAnimationSpeedUnique|Beast|life 2.50|cd nil spd 0.67|
+S|131|57.0|2.29|Gold-melted Bonemass|MeleeAtAnimationSpeed|Undead|life 1.80|cd nil spd 0.67|
+S|254|99.0|2.57|Uxmal, the Beastlord|MeleeAtAnimationSpeedUnique|Beast|life 2.50|cd nil spd 0.67|
+S|92|60.0|1.54|Ylth Eater|MeleeAtAnimationSpeed|Beast|life 1.30|cd nil spd 0.67|
+S|81|57.0|1.42|Ylth Grabber|MeleeAtAnimationSpeedComboTEMP|Beast|life 1.20|cd nil spd 0.67|
+S|254|99.0|2.57|Gressor-Kul, the Apex|MeleeAtAnimationSpeedUnique|Beast|life 2.50|cd nil spd 0.67|
+S|196|113.0|1.73|Ylth Spewer|MeleeAtAnimationSpeedUnique|Beast|life 3.00|cd nil spd 0.67|
+S|60|50.0|1.20|Vaal Skeletal Warrior|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Jiquani's Machinarium (Act 3) ; Jiquani's Sanctum (Act 3) ; Found in Maps
+S|296|50.0|5.91|Vaal Skeletal Priest|MMSBoneRabbleMortar|Undead|life 1.00|cd nil spd 1.00|Fortress (Map) ; Greenhouse (Map) ; Jiquani's Machinarium (Act 3) ; Jiquani's Sanctum (Act 3) ; Found in Maps
+S|60|50.0|1.20|Vaal Skeletal Squire|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Fortress (Map) ; Greenhouse (Map) ; Jiquani's Machinarium (Act 3) ; Jiquani's Sanctum (Act 3) ; Found in Maps
+S|70|50.0|1.40|Fungal Rattler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Lost Catacombs (Act 1) ; Seepage (Map) ; The Grelwood (Act 1) ; The Grim Tangle (Act 1) ; Found in Maps
+S|156|84.0|1.85|Starlit Harvester|MASExtraAttackDistance6|Beast|life 2.00|cd nil spd 0.57|
+S|54|50.0|1.08|Starlit Bladeflesh|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.44|
+S|70|50.0|1.40|Wretched Rattler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Mud Burrow (Act 1) ; Found in Maps
+S|54|50.0|1.08|Starlit Pincerflesh|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.44|
+S|60|50.0|1.20|Risen Maraketh|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Buried Shrines (Act 2) ; Keth (Act 2) ; Marrow (Map) ; Path of Mourning (Act 2) ; Serpent Clan Stronghold (Act 2) ; The Lost City 
+S|54|50.0|1.08|Starlit Reaperflesh|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.44|
+S|54|50.0|1.08|Starlit Faceless|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.44|
+S|130|59.0|2.21|Starlit Nymph|MeleeAtAnimationSpeed|Beast|life 1.25|cd nil spd 1.00|
+S|70|50.0|1.40|Rust Skeleton|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|
+S|60|50.0|1.20|Ancient Ezomyte|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Rustbowl (Map) ; The Ezomyte Megaliths (Map) ; The Red Vale (Act 1) ; Found in Maps
+S|128|71.0|1.81|Starlit Statuesque|MeleeAtAnimationSpeed|Demon|life 1.60|cd nil spd 0.67|
+S|210|44.0|4.77|Fungoid of the Pit|GSAbyssPitArtilleryMortarImpact|Demon|life 0.85|cd nil spd 1.00|Abyssal Depths (Act 2) ; Lightless Passage (Act 2)
+S|75|55.0|1.37|Blackblooded Proboscite|MeleeAtAnimationSpeed|Demon|life 1.15|cd nil spd 0.67|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2)
+S|117|50.0|2.34|The Punished|CorpseWheelCharge|Undead|life 1.00|cd nil spd 0.67|The Dreadnought's Wake (Act 2)
+S|87|50.0|1.74|Sea-tribe Trapper|MeleeAtAnimationSpeed|Humanoid|life 1.20|cd nil spd 0.67|
+S|41|42.0|0.97|Blackblooded Cretin|MeleeAtAnimationSpeed|Demon|life 0.80|cd nil spd 0.67|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2)
+S|212|71.0|2.99|Blackblooded Elite|TeleportHellscapePaleElite|Demon|life 1.44|cd nil spd 1.00|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2)
+S|60|50.0|1.20|Sea-tribe Caster|MeleeAtAnimationSpeed|Humanoid|life 1.35|cd nil spd 0.67|
+S|70|53.0|1.32|Blackblooded Blisterboil|MeleeAtAnimationSpeed|Demon|life 1.10|cd nil spd 0.67|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2)
+S|98|50.0|1.96|Sea-tribe Vaulter|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.67|
+S|210|90.0|2.33|Blackblooded Tarhulk|MeleeAtAnimationSpeed|Demon|life 2.20|cd nil spd 0.67|Abyssal Depths (Act 2) ; Dark Domain
+S|74|46.0|1.60|Sea-tribe Pouchbearer|MPWBloodClanKina|Humanoid|life 0.90|cd nil spd 0.67|
+S|128|53.0|2.42|Sea-tribe Harpooner|MeleeAtAnimationSpeed|Humanoid|life 1.10|cd nil spd 0.67|
+S|253|44.0|5.75|Adorned Beetle|GSBeetleLightningNova|Beast|life 0.85|cd nil spd 1.00|Spring (Map) ; The Lost City (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 2) ; Trial of the Sekhemas (Floor 3)
+S|115|53.0|2.16|Sea-tribe Spearfisher|MeleeAtAnimationSpeed|Humanoid|life 1.10|cd nil spd 0.67|
+S|87|50.0|1.74|Sea-tribe Avian|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.67|
+S|253|44.0|5.75|Tarnished Beetle|MeleeBeetleFast|Beast|life 0.85|cd nil spd 1.00|Keth (Act 2) ; Serpent Clan Stronghold (Act 2) ; The Lost City (Act 2) ; Found in Maps
+S|70|50.0|1.40|Constructed Monkey|MonsterWaitShort|Construct|life 1.00|cd nil spd 0.67|
+S|70|50.0|1.40|Constructed Monkey Head|GSMonkeyConstructFire|Construct|life 1.00|cd nil spd 0.67|
+S|117|67.0|1.74|Tarnished Scarab|MeleeAtAnimationSpeed|Beast|life 1.50|cd nil spd 0.67|Keth (Act 2) ; Serpent Clan Stronghold (Act 2) ; Found in Maps
+S|117|67.0|1.74|Adorned Scarab|MeleeAtAnimationSpeed|Beast|life 1.50|cd nil spd 0.67|Spring (Map) ; The Lost City (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 2) ; Trial of the Sekhemas (Floor 3)
+S|152|55.0|2.77|Demon Imp|MPSHellscapeDemonFodderProj|Demon|life 1.15|cd nil spd 0.80|
+S|109|55.0|1.98|Jaguar Familiar|MeleeAtAnimationSpeed|Beast|life 1.44|cd nil spd 0.67|
+S|66|55.0|1.21|Demon Beast|MeleeAtAnimationSpeedFire|Demon|life 1.15|cd nil spd 0.67|
+S|91|53.0|1.72|Demon Ghast|MeleeAtAnimationSpeedFire|Demon|life 1.10|cd nil spd 0.67|
+S|141|84.0|1.68|Demon Harpy|MeleeAtAnimationSpeedFire|Demon|life 2.00|cd nil spd 0.67|
+S|109|87.0|1.26|Demon Herder|GSHellscapeDemonEliteBeamNuke|Demon|life 2.10|cd 7.029 spd 0.14|
+S|70|60.0|1.17|Ravenous Homunculus|MeleeAtAnimationSpeedFireCombo35|Demon|life 1.30|cd nil spd 0.44|
+S|181|74.0|2.45|Ravenous Brute|MeleeAtAnimationSpeed|Demon|life 1.70|cd nil spd 0.85|
+S|159|53.0|3.00|Ravenous Digester|MeleeAtAnimationSpeedComboTEMP|Demon|life 1.10|cd nil spd 1.52|
+S|122|55.0|2.22|Ravenous Misshapen|MeleeAtAnimationSpeedLightning|Demon|life 1.15|cd nil spd 0.85|
+S|103|84.0|1.22|Ravenous Bloodshaper|MPSHellscapeFleshEliteBasicProj|Demon|life 2.00|cd nil spd 0.86|
+S|218|91.0|2.39|Ravenous Macerator|MeleeAtAnimationSpeed|Demon|life 2.25|cd nil spd 0.67|
+S|187|57.0|3.28|Pale Cherubim|MPSHellscapePaleHammerhead|Demon|life 1.20|cd nil spd 0.86|
+S|75|55.0|1.37|Pale Servitor|MeleeAtAnimationSpeedComboTEMP|Demon|life 1.15|cd nil spd 0.67|
+S|46|55.0|0.83|Pale Virtue|MeleeAtAnimationSpeed|Demon|life 1.15|cd nil spd 0.67|
+S|251|94.0|2.67|Pale Angel|TBHellscapePaleLightningBoltSpammableRight|Demon|life 2.12|cd nil spd 1.00|
+S|247|91.0|2.72|Pale Seraphim|DTTHellscapeStabWeb|Demon|life 2.25|cd nil spd 0.67|
+S|368|74.0|4.98|Diretusk Boar|MeleeAtAnimationSpeed|Beast|life 1.70|cd nil spd 0.94|Chimeral Wetlands (Act 3) ; Infested Barrens (Act 3) ; Steppe (Map) ; Sump (Map) ; Found in Maps
+S|207|113.0|1.83|Bloodbilge|MeleeAtAnimationSpeed|Demon|life 3.00|cd nil spd 0.67|
+S|413|84.0|4.91|Harano, the Meat Carver|MeleeAtAnimationSpeed|Humanoid|life 2.00|cd nil spd 0.67|
+S|30|38.0|0.79|Porcupine Crab|QuillCrabSpikeBurstEmptyAction|Beast|life 0.70|cd nil spd 0.50|The Riverbank (Act 1) ; Found in Maps
+S|26|38.0|0.68|Quill Crab|QuillCrabSpikeBurstEmptyAction|Beast|life 0.70|cd nil spd 0.50|Ice Cave (Map) ; Shoreline Hideout (Act 4) ; Found in Maps ; Untainted Paradise (Map) ; Whakapanu Island (Act 4)
+S|31|44.0|0.71|Quill Crab|QuillCrabSpikeBurstEmptyAction|Beast|life 0.85|cd nil spd 0.50|Ice Cave (Map) ; Shoreline Hideout (Act 4) ; Found in Maps ; Untainted Paradise (Map) ; Whakapanu Island (Act 4)
+S|32|36.0|0.89|Coconut Crab|MeleeAtAnimationSpeed|Beast|life 0.65|cd nil spd 0.67|Shoreline Hideout (Act 4) ; Whakapanu Island (Act 4)
+S|37|44.0|0.83|Porcupine Crab|QuillCrabSpikeBurstEmptyAction|Beast|life 0.85|cd nil spd 0.50|The Riverbank (Act 1) ; Found in Maps
+S|49|38.0|1.28|Venomous Crab|QuillCrabSpikeBurstEmptyAction|Beast|life 0.70|cd nil spd 0.50|Hunting Grounds (Act 1) ; Sandspit (Map) ; Found in Maps
+S|60|44.0|1.35|Venomous Crab Matriarch|QuillCrabSpikeBurstEmptyAction|Beast|life 0.85|cd nil spd 0.50|Hunting Grounds (Act 1) ; Sandspit (Map) ; Found in Maps
+S|128|71.0|1.81|Lightless Moray|MeleeAtAnimationSpeed|Demon|life 1.60|cd nil spd 0.67|Abyssal Depths (Act 2) ; Lightless Passage (Act 2) ; Lightless Void
+S|112|55.0|2.05|Brimstone Crab|MeleeAtAnimationSpeedComboTEMP|Beast|life 1.15|cd nil spd 1.00|Crimson Shores (Map) ; Found in Maps ; Trial of the Sekhemas (Floor 1) ; Trial of the Sekhemas (Floor 3) ; Vastiri Outskirts (Act 
+S|54|50.0|1.08|Corrupted Corpse|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.44|Mawdun Mine (Act 2) ; Mawdun Quarry (Act 2) ; The Dreadnought's Wake (Act 2) ; Found in Maps
+S|111|60.0|1.84|Lightless Vengewing|GSAbyssCarrionWingBeamImpact|Demon|life 1.30|cd nil spd 1.00|Abyssal Depths (Act 2) ; Lightless Passage (Act 2) ; Lightless Void
+S|52|38.0|1.36|Plague Swarm|MeleeAtAnimationSpeed|Beast|life 0.70|cd nil spd 1.00|Dreadnought (Act 2) ; Mawdun Quarry (Act 2) ; The Dreadnought's Wake (Act 2) ; Found in Maps
+S|104|64.0|1.63|Lightless Serpent|MeleeAtAnimationSpeed|Demon|life 1.40|cd nil spd 0.67|Abyssal Depths (Act 2) ; Lightless Passage (Act 2) ; Lightless Void
+S|156|84.0|1.85|Plague Harvester|MASExtraAttackDistance6|Beast|life 2.00|cd nil spd 0.57|Dreadnought (Act 2) ; Mawdun Quarry (Act 2) ; The Dreadnought's Wake (Act 2) ; Found in Maps
+S|29|34.0|0.86|Hound of the Pit|MeleeAtAnimationSpeed|Demon|life 0.60|cd nil spd 0.67|Abyssal Depths (Act 2)
+S|202|72.0|2.80|Dune Lurker|MeleeAtAnimationSpeed|Beast|life 1.65|cd nil spd 1.00|Found in Maps ; Trial of the Sekhemas (Floor 3) ; Valley of the Titans (Act 2)
+S|81|57.0|1.42|Hound of the Pit|MeleeAtAnimationSpeed|Demon|life 1.20|cd nil spd 0.67|Abyssal Depths (Act 2)
+S|161|36.0|4.46|Primordium of the Pit|GSAbyssPrimordialMonsterScreech|Demon|life 0.65|cd nil spd 1.00|Abyssal Depths (Act 2)
+S|210|90.0|2.33|Strider of the Pit|MeleeAtAnimationSpeed|Demon|life 2.20|cd nil spd 0.67|Abyssal Depths (Act 2) ; Lightless Passage (Act 2)
+S|482|84.0|5.74|Cultist Witch|MPSAzmeriPictStaffProj|Humanoid|life 2.00|cd nil spd 1.00|Crux of Nothingness (Map) ; Deforestation (Map) ; Freythorn (Act 1) ; The Viridian Wildwood (Map) ; Found in Maps
+S|146|62.0|2.36|Winged Horror|MeleeAtAnimationSpeed|Beast|life 1.35|cd nil spd 1.00|The Titan Grotto (Act 2) ; The Undercroft (Act 5) ; Found in Maps ; Trial of the Sekhemas (Floor 4)
+S|60|50.0|1.21|Fettered Hook|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.67|
+S|87|50.0|1.74|Mantis Rat|GAMantisRatDualStrike|Beast|life 1.00|cd nil spd 0.75|Mawdun Mine (Act 2) ; The Cisterns (Act 5) ; The Undercroft (Act 5) ; Found in Maps ; Valley of the Titans (Act 2)
+S|160|50.0|3.20|Abyssal Shambler|MPSAbyssPaleWalker2Fireball|Demon|life 1.00|cd nil spd 1.00|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2) ; Lightless Void
+S|155|57.0|2.71|Swamp Golem|MeleeAtAnimationSpeed|Construct|life 1.44|cd nil spd 0.67|Cenotes (Map) ; Found in Maps
+S|40|50.0|0.80|Bogfelled Slave|BogCorpseVolatileExplosion|Undead|life 1.00|cd nil spd 0.44|Burial Bog (Map) ; Cenotes (Map) ; Sandswept Marsh (Act 3) ; Found in Maps
+S|50|50.0|1.00|Bogfelled Commoner|BogCorpseVolatileExplosion|Undead|life 1.00|cd nil spd 0.44|Burial Bog (Map) ; Cenotes (Map) ; Sandswept Marsh (Act 3) ; Found in Maps
+S|60|50.0|1.20|Abyssal Strangler|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.67|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2) ; Lightless Void
+S|218|91.0|2.39|Dredge Fiend|MeleeAtAnimationSpeed|Construct|life 2.25|cd nil spd 0.67|Burial Bog (Map) ; Sandswept Marsh (Act 3) ; Found in Maps
+S|102|50.0|2.04|Gargantuan Larva|HuhuGrubLarvaeMortar|Demon|life 1.00|cd 2.508 spd 0.40|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2) ; Lightless Void
+S|93|50.0|1.85|Orok Hunter|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.00|cd nil spd 1.03|Sandswept Marsh (Act 3) ; Sulphuric Caverns (Map) ; The Venom Crypts (Act 3) ; Found in Maps
+S|73|50.0|1.45|Orok Fleshstabber|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.00|cd nil spd 0.80|Sandswept Marsh (Act 3) ; Sulphuric Caverns (Map) ; The Venom Crypts (Act 3) ; Found in Maps
+S|110|50.0|2.19|Orok Throatcutter|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.00|cd nil spd 1.15|Sandswept Marsh (Act 3) ; Sulphuric Caverns (Map) ; The Venom Crypts (Act 3) ; Found in Maps
+S|166|84.0|1.97|Orok Shaman|MeleeAtAnimationSpeed|Humanoid|life 2.00|cd nil spd 0.61|Sandswept Marsh (Act 3) ; Sulphuric Caverns (Map) ; The Venom Crypts (Act 3) ; Found in Maps
+S|104|64.0|1.63|Azak Stalker|MeleeAtAnimationSpeed|Humanoid|life 1.40|cd nil spd 0.67|Reservoir (Map) ; The Azak Bog (Act 3) ; The Matlan Waterways (Act 3) ; Found in Maps
+S|110|53.0|2.07|Azak Spearthrower|MMAVaalSavageSpearThrow|Humanoid|life 1.10|cd nil spd 1.03|Azak Village (Act 3) ; Merciless Tribe (Map) ; Reservoir (Map) ; The Azak Bog (Act 3) ; The Matlan Waterways (Act 3) ; Found in Ma
+S|84|53.0|1.59|Azak Fleshstabber|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.10|cd nil spd 0.80|Reservoir (Map) ; The Azak Bog (Act 3) ; The Matlan Waterways (Act 3) ; Found in Maps
+S|119|67.0|1.77|Azak Mongrelmaster|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.67|The Matlan Waterways (Act 3)
+S|114|51.0|2.23|Azak Throatcutter|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.05|cd nil spd 1.15|Azak Village (Act 3) ; Merciless Tribe (Map) ; Reservoir (Map) ; The Azak Bog (Act 3) ; The Matlan Waterways (Act 3) ; Found in Ma
+S|159|84.0|1.89|Azak Shaman|MeleeAtAnimationSpeed|Humanoid|life 2.00|cd nil spd 0.58|Azak Village (Act 3) ; Merciless Tribe (Map) ; The Azak Bog (Act 3) ; The Matlan Waterways (Act 3) ; Found in Maps
+S|119|67.0|1.77|Azak Brute|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.67|The Azak Bog (Act 3) ; The Matlan Waterways (Act 3) ; Found in Maps
+S|76|50.0|1.52|Azak Fledgling|MPWVaalSavageBlowDart|Humanoid|life 1.00|cd nil spd 0.50|The Azak Bog (Act 3) ; Found in Maps
+S|70|50.0|1.40|Azak Torchbearer|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.67|The Azak Bog (Act 3)
+S|218|91.0|2.39|Azak Mauler|MeleeAtAnimationSpeed|Humanoid|life 2.25|cd nil spd 0.67|Reservoir (Map) ; The Azak Bog (Act 3) ; Found in Maps
+S|36|29.0|1.25|Bloodthief Wasp|MeleeAtAnimationSpeed|Beast|life 0.50|cd nil spd 1.00|Sandswept Marsh (Act 3) ; Found in Maps
+S|128|71.0|1.81|Pale-stitched Stalker|MeleeAtAnimationSpeed3|Humanoid|life 1.60|cd nil spd 0.67|Headland (Map) ; Jiquani's Machinarium (Act 3) ; Jiquani's Sanctum (Act 3) ; Found in Maps
+S|225|64.0|3.51|Tendril Prowler|MAASBaronEndgameBasic|Beast|life 1.40|cd nil spd 0.44|Ogham Manor (Act 1) ; Found in Maps
+S|85|50.0|1.70|Moray Clan|GSSerpentClanAcidSpit|Beast|life 1.00|cd 1.518 spd 0.66|Isle of Decay (Act 4)
+S|128|71.0|1.81|Adorned Miscreation|MeleeAtAnimationSpeed3|Humanoid|life 1.60|cd nil spd 0.67|Temple of Kopec (Act 3) ; Found in Maps
+S|516|99.0|5.21|The Ravenous Fang|GAGoblinArenaBeastGroundSlash|Beast|life 3.00|cd nil spd 0.67|
+S|91|50.0|1.82|Chaw Mongrel|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 1.01|The Azak Bog (Act 3) ; The Matlan Waterways (Act 3) ; Found in Maps
+S|52|46.0|1.13|Hunchback Clubber|MeleeAtAnimationSpeed|Humanoid|life 0.90|cd nil spd 0.69|Apex of Filth (Act 3) ; Sinking Spire (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|659|62.0|10.63|Tombshrieker|GSCaveDwellerSuperProjectile|Beast|life 1.35|cd nil spd 1.00|Ancient Gateway (Map) ; Eastern Gateway (Map) ; Skull of the Titan (Act 2) ; The Matriarch Halls (Map) ; The Patriarch Halls (Map)
+S|162|50.0|3.24|Rasp Scavenger|GPAPorcupineAntSpikeNovaSanctum|Beast|life 1.00|cd nil spd 1.00|Confluence (Map) ; Deshar (Act 2) ; The Dreadnought's Wake (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 1) ; Trial of th
+S|253|44.0|5.75|Tarnished Beetle|GSBeetleLightningNova|Beast|life 0.85|cd nil spd 1.00|Keth (Act 2) ; Serpent Clan Stronghold (Act 2) ; The Lost City (Act 2) ; Found in Maps
+S|182|84.0|2.17|Black Strider|MeleeAtAnimationSpeedComboTEMP|Beast|life 2.00|cd nil spd 0.67|Ancient Gateway (Map) ; Deshar (Act 2) ; Eastern Gateway (Map) ; Spider Woods (Map) ; The Matriarch Halls (Map) ; The Patriarch Ha
+S|221|44.0|5.01|Porcupine Crab|QuillCrabSpikeShrapnelAudio|Beast|life 0.85|cd 1.023 spd 0.98|The Riverbank (Act 1) ; Found in Maps
+S|48|36.0|1.32|Feral Primate|MeleeAtAnimationSpeedComboTEMP|Beast|life 0.65|cd nil spd 1.00|Jungle Ruins (Act 3) ; Found in Maps
+S|524|99.0|5.29|Karash, The Dune Dweller|MeleeAtAnimationSpeedUnique|Beast|life 2.50|cd nil spd 0.67|
+S|51|48.0|1.06|Flathead Clubber|WalkEmergeAnchoriteFlathead|Humanoid|life 0.95|cd nil spd 0.62|Apex of Filth (Act 3) ; Backwash (Map) ; Sinking Spire (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|581|99.0|5.87|Thraeven, Wing of Winter|MeleeAtAnimationSpeedBoss|Beast|life 2.50|cd nil spd 0.67|
+S|516|99.0|5.21|The Ravenous Fang|GAGoblinArenaBeastGroundSlash|Beast|life 3.00|cd nil spd 0.67|
+S|1116|99.0|11.27|The Sandstrider|MeleeAtAnimationSpeedBoss|Beast|life 2.88|cd nil spd 0.67|
+S|1906|99.0|19.26|Zekoa, the Headcrusher|EAAQuadrillaBossCleaveLeft|Beast|life 2.50|cd nil spd 0.50|
+S|92|60.0|1.54|Pyromushroom Cultivator|MeleeAtAnimationSpeed|Humanoid|life 1.30|cd nil spd 0.67|Apex of Filth (Act 3) ; Backwash (Map) ; Found in Maps
+S|352|99.0|3.55|Rathbreaker|RathbreakerCharge|Beast|life 2.50|cd 5.016 spd 0.20|
+S|277|99.0|2.79|Scourge of the Skies|MeleeAtAnimationSpeedUnique|Beast|life 2.50|cd nil spd 0.50|
+S|155|77.0|2.01|Gold-melted Blacksmith|MeleeAtAnimationSpeed|Construct|life 1.80|cd nil spd 0.67|Molten Vault (Map) ; The Molten Vault (Act 3) ; Found in Maps
+S|470|84.0|5.60|Serpent Shaman|MeleeAtAnimationSpeed|Humanoid|life 2.00|cd nil spd 1.00|Keth (Act 2) ; Ornate Chambers (Map) ; Serpent Clan Stronghold (Act 2) ; The Lost City (Act 2) ; Found in Maps ; Trial of the Sekh
+S|155|77.0|2.01|Coztic, the Forgehand|MeleeAtAnimationSpeed|Construct|life 1.80|cd nil spd 0.67|
+S|60|50.0|1.20|Fury|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.67|
+S|60|50.0|1.20|Disgust|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.67|
+S|48|40.0|1.21|Turmoil|MeleeAtAnimationSpeed|Demon|life 0.75|cd nil spd 0.85|
+S|247|91.0|2.72|Prowling Shade|MeleeAtAnimationSpeedComboTEMP|Undead|life 2.25|cd nil spd 0.76|Jiquani's Sanctum (Act 3) ; Found in Maps
+S|128|71.0|1.81|Disgust|MeleeAtAnimationSpeed|Demon|life 1.60|cd nil spd 0.67|
+S|43|40.0|1.07|Spite|DeliriumMinionDemonProjectile|Demon|life 0.75|cd nil spd 0.76|
+S|40|50.0|0.80|Viper Servant|MeleeAtAnimationSpeedChaos|Beast|life 1.00|cd nil spd 0.80|
+S|98|50.0|1.96|Sea-tribe Villager|MeleeAtAnimationSpeed|Humanoid|life 1.20|cd nil spd 0.67|
+S|114|53.0|2.15|Terracotta Soldier|MeleeAtAnimationSpeed|Construct|life 1.54|cd nil spd 0.85|
+S|75|55.0|1.37|Starlit Grotesque|MeleeAtAnimationSpeedComboTEMP|Demon|life 1.15|cd nil spd 0.67|
+S|130|59.0|2.21|Plague Nymph|MeleeAtAnimationSpeed|Beast|life 1.25|cd nil spd 1.00|Hive (Map) ; Mawdun Mine (Act 2) ; The Cisterns (Act 5) ; The Dreadnought's Wake (Act 2) ; Found in Maps
+S|81|57.0|1.42|Blood-fevered Hookman|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.20|cd nil spd 0.67|Heart of the Tribe (Act 4) ; Ngakanu (Act 4) ; Raider Village (Act 4) ; The Jade Isles (Map) ; Found in Maps
+S|182|84.0|2.17|It That Hates|MeleeAtAnimationSpeedComboBrequel|Demon|life 2.00|cd nil spd 0.67|Hive Colony ; Hive Fortress ; Twisted Domain
+S|62|16.0|3.88|Terracotta Soldier|MeleeAtAnimationSpeed|Construct|life 0.99|cd nil spd 0.85|
+S|131|53.0|2.47|Twilight Order Soldier|TCTwilghtOrderSoldierCharge|Humanoid|life 1.10|cd nil spd 0.57|Arastas (Act 4) ; Cliffside (Map) ; Enslavement Quarry (Act 5) ; Neglected Lighthouse (Map) ; Oriath Harbour (Act 5) ; Snowfall (M
+S|71|50.0|1.42|Ill-fated Explorer|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.57|Chimeral Wetlands (Act 3) ; Infested Barrens (Act 3) ; Sump (Map) ; Found in Maps ; Woodland (Map)
+S|46|60.0|0.77|Zealous Shockwarden|TBExcavatorSceptreErraticBeam|Humanoid|life 1.30|cd nil spd 1.00|Digsite (Map) ; Enslavement Quarry (Act 5) ; The Excavation (Act 4) ; Found in Maps
+S|27|84.0|0.33|Zealous Pillarcrusher|MeleeAtAnimationSpeedLightning|Humanoid|life 1.50|cd nil spd 0.14|Digsite (Map) ; Enslavement Quarry (Act 5) ; The Excavation (Act 4) ; Found in Maps
+S|75|38.0|1.99|Nettle Ant|MeleeAtAnimationSpeed|Beast|life 0.70|cd nil spd 1.45|
+S|382|77.0|4.96|Bearer of Penitence|BurdenedWretchSlamUnique|Undead|life 1.80|cd nil spd 0.35|Cemetery of the Eternals (Act 1) ; Found in Maps
+S|169|99.0|1.71|Entwined Hulk|MeleeAtAnimationSpeed|Undead|life 2.50|cd nil spd 0.62|Commune of the Lost (Map) ; Foreboding Village (Act 3) ; Jungle Ruins (Act 3) ; Mystic Refuge (Act 3) ; Overgrown (Map) ; The Veno
+S|236|59.0|4.01|Burdened Wretch|BurdenedWretchSlam|Undead|life 1.25|cd nil spd 0.35|Cemetery of the Eternals (Act 1) ; Found in Maps
+S|109|50.0|2.18|Vaal Skeletal Archer|MASFireConvertAltArtFireArrow|Undead|life 1.00|cd nil spd 0.67|Jiquani's Machinarium (Act 3) ; Jiquani's Sanctum (Act 3) ; Found in Maps
+S|81|64.0|1.26|Werewolf Prowler|MeleeAtAnimationSpeed|Beast|life 1.40|cd nil spd 0.44|Ogham Farmlands (Act 1) ; Ogham Village (Act 1) ; The Ezomyte Megaliths (Map) ; The Grelwood (Act 1) ; Found in Maps
+S|103|50.0|2.05|Snakethroat Shambler|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.44|Jungle Ruins (Act 3) ; Mystic Refuge (Act 3) ; Overgrown (Map) ; Ravine (Map) ; Rockpools (Map) ; The Venom Crypts (Act 3) ; Found
+S|292|59.0|4.95|Undertaker|CoffinWretchBabySoulrend1|Undead|life 1.25|cd nil spd 0.43|Cemetery of the Eternals (Act 1) ; Found in Maps
+S|82|53.0|1.55|Armoured Rhex|MeleeAtAnimationSpeed|Beast|life 1.10|cd nil spd 0.67|Mawdun Quarry (Act 2) ; Found in Maps
+S|110|71.0|1.55|Twilight Order Officer|MeleeAtAnimationSpeed|Humanoid|life 1.60|cd nil spd 0.57|Arastas (Act 4) ; Cliffside (Map) ; Enslavement Quarry (Act 5) ; Neglected Lighthouse (Map) ; Oriath Harbour (Act 5) ; Snowfall (M
+S|138|60.0|2.31|Cultist Archer|AzmeriPictBowRainOfSpores|Humanoid|life 1.30|cd 7.524 spd 0.13|Crux of Nothingness (Map) ; Deforestation (Map) ; Freythorn (Act 1) ; Mire (Map) ; The Viridian Wildwood (Map) ; Found in Maps
+S|73|50.0|1.45|Entrailhome Shambler|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.80|Bluff (Map) ; Mystic Refuge (Act 3) ; The Venom Crypts (Act 3) ; Found in Maps
+S|104|55.0|1.88|Flame Sentry|MPSVaalConstructCannon|Construct|life 1.15|cd nil spd 1.00|
+S|210|84.0|2.50|Order Ostiary|MeleeAtAnimationSpeed|Undead|life 2.00|cd nil spd 0.67|Deserted Post (Act 4) ; Obscure Island ; Runic Catacombs
+S|84|53.0|1.59|Slitherspitter|MeleeAtAnimationSpeed|Beast|life 1.10|cd nil spd 0.80|Augury (Map) ; Bluff (Map) ; The Venom Crypts (Act 3) ; Found in Maps
+S|117|67.0|1.74|Angler Maw|MeleeAtAnimationSpeed|Undead|life 1.50|cd nil spd 0.67|Solitary Confinement (Act 4) ; Found in Maps
+S|403|50.0|8.05|Vaal Guard|MMSVaalGuardGrenade|Humanoid|life 1.00|cd 2.013 spd 0.50|Library of Kamasa (Act 3) ; Found in Maps ; Utzaal (Act 3)
+S|252|127.0|1.99|Fettered Monstrosity|CGESanctifiedMonstrosityPusGround|Demon|life 3.50|cd nil spd 1.00|
+S|60|50.0|1.20|Abyssal Walker|MeleeAtAnimationSpeed|Demon|life 1.00|cd nil spd 0.67|Abyssal Depths (Act 2) ; Dark Domain ; Lightless Passage (Act 2) ; Lightless Void
+S|104|71.0|1.47|Viper Legionnaire|MeleeAtAnimationSpeedBow|Humanoid|life 1.60|cd nil spd 0.67|Found in Maps ; Utzaal (Act 3) ; Vaal City (Map)
+S|67|76.0|0.89|Spined Necromancer|MeleeAtAnimationSpeed|Undead|life 1.49|cd nil spd 0.30|Abandoned Prison (Act 4) ; Crimson Cemetery (Act 1) ; Fortified Penitentiary (Map) ; Noble Necropolis (Map) ; Ogham Prison (Act 1)
+S|232|67.0|3.46|Constricted Shambler|MeleeAtAnimationSpeed|Undead|life 1.50|cd nil spd 0.72|Jungle Ruins (Act 3) ; Mystic Refuge (Act 3) ; Overgrown (Map) ; Rockpools (Map) ; The Venom Crypts (Act 3) ; Found in Maps
+S|378|84.0|4.50|Blood Priest|EGBloodPriestSacrifice|Humanoid|life 2.00|cd nil spd 1.00|Aggorat (Act 3) ; Lost Towers (Map) ; Sealed Vault (Map) ; Found in Maps
+S|232|67.0|3.46|Constricted Spitter|MeleeAtAnimationSpeed|Undead|life 1.50|cd nil spd 0.72|Augury (Map) ; Bluff (Map) ; Commune of the Lost (Map) ; Foreboding Village (Act 3) ; Jungle Ruins (Act 3) ; Mystic Refuge (Act 3)
+S|253|67.0|3.77|Eternal Torturer|MeleeAtAnimationSpeed|Undead|life 1.50|cd nil spd 0.67|Abandoned Prison (Act 4) ; Ogham Prison (Act 1) ; Prison Hideout (Map) ; Found in Maps
+S|60|50.0|1.20|Scavenged Skeleton|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Shrike Island (Act 4) ; Found in Maps
+S|49|42.0|1.17|Scorpion Monkey|MeleeAtAnimationSpeedComboTEMP|Beast|life 0.80|cd nil spd 0.80|Commune of the Lost (Map) ; Foreboding Village (Act 3) ; Menacing Ritual Site (Act 3) ; Ominous Altar (Map) ; Overgrown (Map) ; Ri
+S|65|51.0|1.27|Pack Werewolf|MeleeAtAnimationSpeed|Beast|life 1.05|cd nil spd 0.67|Ogham Farmlands (Act 1) ; The Ezomyte Megaliths (Map) ; The Grelwood (Act 1) ; Found in Maps
+S|149|76.0|1.96|Man o' War|MeleeAtAnimationSpeed|Undead|life 1.75|cd nil spd 0.67|Castaway (Map) ; Journey's End (Act 4) ; Found in Maps
+S|124|77.0|1.61|Drowned Bearer|GAFigureheadSlamGhostFlame|Undead|life 1.80|cd nil spd 0.21|Castaway (Map) ; Flotsam (Map) ; Kedge Bay (Act 4) ; Found in Maps
+S|81|57.0|1.42|Vesper Bat|MeleeAtAnimationSpeed|Beast|life 1.20|cd nil spd 0.67|Buried Shrines (Act 2) ; Trial of the Sekhemas (Floor 3)
+S|255|55.0|4.64|Chaos Zealot|GTVaalZealotSpearLightningBlast|Humanoid|life 1.15|cd nil spd 1.00|Necromancer's Gathering (Map)
+S|131|67.0|1.95|Risen Tale-woman|MeleeAtAnimationSpeedFire|Undead|life 1.50|cd nil spd 0.67|Canyon (Map) ; Path of Mourning (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 2) ; Trial of the Sekhemas (Floor 4)
+S|70|53.0|1.32|Cultist Warrior|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.10|cd nil spd 0.67|Crux of Nothingness (Map) ; Deforestation (Map) ; Freythorn (Act 1) ; The Viridian Wildwood (Map) ; Found in Maps
+S|198|71.0|2.79|Runed Knight|MPSArmourCasterBasic|Undead|life 1.60|cd nil spd 0.85|Lost Catacombs (Act 1) ; Runic Catacombs ; Secluded Temple
+S|79|55.0|1.44|Chaos Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.70|Necromancer's Gathering (Map)
+S|117|67.0|1.74|Cultist Brute|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.67|Crux of Nothingness (Map) ; Deforestation (Map) ; Freythorn (Act 1) ; The Viridian Wildwood (Map) ; Found in Maps
+S|121|57.0|2.12|Rasp Scavenger|MeleeAtAnimationSpeed|Beast|life 1.20|cd nil spd 1.00|Confluence (Map) ; Deshar (Act 2) ; The Dreadnought's Wake (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 1) ; Trial of th
+S|79|55.0|1.44|Chaos Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.70|Necromancer's Gathering (Map)
+S|141|74.0|1.91|Urnwalker|MeleeAtAnimationSpeed|Construct|life 1.70|cd nil spd 0.67|Found in Maps ; Trial of the Sekhemas (Floor 2) ; Trial of the Sekhemas (Floor 3) ; Trial of the Sekhemas (Floor 4)
+S|95|72.0|1.32|Prowling Chimeral|MeleeAtAnimationSpeed|Beast|life 1.65|cd nil spd 0.67|Chimeral Wetlands (Act 3) ; Found in Maps
+S|73|50.0|1.45|Chaos Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.80|Necromancer's Gathering (Map)
+S|187|50.0|3.74|Sandflesh Mage|MPSRedSkeletonCaster|Undead|life 1.00|cd nil spd 0.67|Ashlands (Map) ; The Titan Grotto (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 4)
+S|182|84.0|2.17|Nameless Hulk|MeleeAtAnimationSpeed|Beast|life 2.00|cd nil spd 0.67|The Viridian Wildwood (Map)
+S|182|84.0|2.17|Knight-Gaunt|MeleeAtAnimationSpeed|Undead|life 2.00|cd nil spd 0.67|Crypt (Map) ; Found in Maps ; Tomb of the Consort (Act 1)
+S|87|59.0|1.48|River Drake|MeleeAtAnimationSpeedComboTEMP|Beast|life 1.25|cd nil spd 0.67|Chimeral Wetlands (Act 3) ; Creek (Map) ; The Drowned City (Act 3) ; The Matlan Waterways (Act 3) ; Found in Maps
+S|155|77.0|2.01|Quake Golem|GASaltGolemMelee|Construct|life 1.80|cd nil spd 0.67|Hidden Grotto (Map) ; Sinter Rift (Map) ; Skull of the Titan (Act 2) ; Found in Maps ; Traitor's Passage (Act 2) ; Trial of the Se
+S|254|99.0|2.57|Nameless Burrower|MeleeAtAnimationSpeed|Beast|life 2.50|cd nil spd 0.67|The Viridian Wildwood (Map)
+S|81|57.0|1.42|Faridun Heavy Infantry|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.20|cd nil spd 0.67|Arid Reservoir (Act 2) ; Bandit Caravan (Act 2) ; Dreadnought (Act 2) ; Dried Cistern (Map) ; Fortified Gate (Act 2) ; Impenetrabl
+S|104|60.0|1.73|Treant Spriggan|MeleeAtAnimationSpeed|Construct|life 1.30|cd nil spd 0.75|The Viridian Wildwood (Map)
+S|254|99.0|2.57|Stone Sentinel|MeleeAtAnimationSpeed|Construct|life 2.50|cd nil spd 0.67|
+S|254|99.0|2.57|Bog Hulk|MeleeAtAnimationSpeed|Undead|life 2.50|cd nil spd 0.67|
+S|60|50.0|1.20|Hyena Demon|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|Mesa (Map) ; Precursor Tower (Map) ; Savannah (Map) ; The Bone Pits (Act 2) ; Found in Maps ; Vastiri Outskirts (Act 2) ; Wetlands
+S|218|91.0|2.39|Eternal Knight|MeleeAtAnimationSpeed|Undead|life 2.25|cd nil spd 0.67|Epitaph (Map) ; Mausoleum of the Praetor (Act 1) ; Found in Maps ; Tomb of the Consort (Act 1)
+S|419|55.0|7.63|Zealous Courser|GSExcavatorRaptorTriangleSlam|Humanoid|life 1.15|cd nil spd 1.00|Digsite (Map) ; Enslavement Quarry (Act 5) ; The Excavation (Act 4) ; Found in Maps
+S|254|99.0|2.57|Gold-Melted Sentinel|MeleeAtAnimationSpeed|Construct|life 2.50|cd nil spd 0.67|Molten Vault (Map) ; The Molten Vault (Act 3) ; Found in Maps
+S|121|64.0|1.89|Cultivated Grove|MeleeAtAnimationSpeed|Beast|life 1.40|cd nil spd 0.67|Slash (Map) ; Found in Maps
+S|52|42.0|1.23|Skullslinger|MPWAzmeriPitifulFabricationSkullThrow|Undead|life 0.80|cd nil spd 0.67|Freythorn (Act 1) ; Lost Men Ritual Site (Act 4) ; Mastodon Badlands (Act 2) ; Serpent Clan Stronghold (Act 2) ; The Bone Pits (Ac
+S|158|51.0|3.09|Court Werewolf|GSBaronWolfSummonDeathExplode|Beast|life 1.05|cd nil spd 0.57|
+S|187|53.0|3.53|Rusted Reconstructor|VaalConstructPyramidReviveConstructs|Construct|life 1.10|cd nil spd 1.00|Jiquani's Machinarium (Act 3)
+S|92|60.0|1.54|Stoneback Rhoa|MeleeAtAnimationSpeed|Beast|life 1.30|cd nil spd 0.67|Azmerian Ranges (Map) ; Shoreline Hideout (Act 4) ; Sprawling Jungle ; Found in Maps ; Whakapanu Island (Act 4)
+S|164|91.0|1.80|Scarecrow Beast|MeleeAtAnimationSpeed|Beast|life 2.25|cd nil spd 0.50|Farmlands Hideout (Map) ; Ogham Farmlands (Act 1) ; Plantation (Map) ; Found in Maps
+S|344|84.0|4.09|Sun Clan Scavenger|HyenaCentaurMeleeStab|Beast|life 2.00|cd nil spd 0.90|Mesa (Map) ; Precursor Tower (Map) ; Savannah (Map) ; The Bone Pits (Act 2) ; Found in Maps ; Vastiri Outskirts (Act 2) ; Wetlands
+S|40|50.0|0.80|Rotten Wolf|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.44|Clearfell (Act 1) ; Found in Maps
+S|70|53.0|1.32|It That Grasps|MeleeAtAnimationSpeedComboTEMP|Demon|life 1.10|cd nil spd 0.67|Twisted Domain
+S|85|62.0|1.37|Regurgitating Vulture|MeleeAtAnimationSpeed|Beast|life 1.35|cd nil spd 0.58|Deshar (Act 2)
+S|40|50.0|0.80|Fungal Wolf|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.44|Lost Catacombs (Act 1) ; The Grim Tangle (Act 1) ; Found in Maps
+S|70|50.0|1.40|Risen Rattler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Abandoned Prison (Act 4) ; Cemetery of the Eternals (Act 1) ; Crypt (Map) ; Epitaph (Map) ; Lofty Summit (Map) ; Mausoleum of the 
+S|170|55.0|3.10|Caustic Crab|ShellMonsterDeathMortarPoison|Beast|life 1.15|cd nil spd 0.67|Shoreline Hideout (Act 4) ; Sprawling Jungle ; Found in Maps ; Untainted Paradise (Map) ; Whakapanu Island (Act 4)
+S|187|53.0|3.53|Reconstructor|VaalConstructPyramidReviveConstructs|Construct|life 1.10|cd nil spd 1.00|
+S|70|53.0|1.32|Forgotten Stalker|MeleeAtAnimationSpeedComboTEMP|Demon|life 1.10|cd nil spd 0.67|Cloister (Map) ; Eternal Pantheon (Act 5) ; Mawdun Mine (Act 2) ; Found in Maps
+S|261|67.0|3.89|Priest of the Chalice|EDSGolemancerReapLeft|Undead|life 1.50|cd nil spd 0.67|Lost Catacombs (Act 1) ; Runic Catacombs ; Secluded Temple
+S|117|93.0|1.26|Vile Vulture|MeleeAtAnimationSpeed|Beast|life 2.30|cd nil spd 0.54|Confluence (Map) ; Deshar (Act 2) ; Secluded Temple ; Shrike Island (Act 4) ; Found in Maps
+S|49|50.0|0.97|Rotting Guard|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.40|
+S|234|84.0|2.78|Antlion Charger|MeleeAtAnimationSpeed|Beast|life 2.00|cd nil spd 0.85|Infested Barrens (Act 3) ; Jungle Ruins (Act 3) ; Found in Maps ; Woodland (Map)
+S|91|50.0|1.82|Chaw Mongrel|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 1.01|The Azak Bog (Act 3) ; The Matlan Waterways (Act 3) ; Found in Maps
+S|239|84.0|2.85|Priest of the Sun|MPSVaalSunApparitionBasicProj|Undead|life 2.00|cd nil spd 1.00|Sun Temple (Map) ; Temple of Kopec (Act 3) ; Found in Maps
+S|50|46.0|1.09|Forgotten Crawler|MeleeAtAnimationSpeed|Demon|life 0.90|cd nil spd 0.67|Eternal Pantheon (Act 5) ; Mawdun Mine (Act 2) ; Found in Maps
+S|102|34.0|3.01|Crag Leaper|MeleeAtAnimationSpeed|Beast|life 0.60|cd nil spd 1.01|Found in Maps ; Vastiri Outskirts (Act 2)
+S|112|66.0|1.70|Vaal Embalmed Archer|MeleeAtAnimationSpeed|Undead|life 1.45|cd nil spd 0.67|The Molten Vault (Act 3) ; Found in Maps
+S|82|53.0|1.55|Vaal Embalmed Spearman|MeleeAtAnimationSpeed|Undead|life 1.10|cd nil spd 0.67|The Molten Vault (Act 3) ; Found in Maps
+S|75|55.0|1.37|Forgotten Satyr|MeleeAtAnimationSpeed|Demon|life 1.15|cd nil spd 0.67|Eternal Pantheon (Act 5) ; Mawdun Mine (Act 2) ; Found in Maps
+S|97|55.0|1.76|Shockblade Construct|MeleeAtAnimationSpeed|Construct|life 1.15|cd nil spd 0.85|
+S|84|57.0|1.47|Flathead Warrior|MeleeAtAnimationSpeed|Humanoid|life 1.20|cd nil spd 0.69|Apex of Filth (Act 3) ; Backwash (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|388|42.0|9.24|Crawler Sentinel|GPSVaalSkitterbot|Construct|life 0.80|cd nil spd 1.00|Jiquani's Machinarium (Act 3)
+S|218|91.0|2.39|Forgotten Stag|MeleeAtAnimationSpeed|Demon|life 2.25|cd nil spd 0.67|Eternal Pantheon (Act 5) ; The Viridian Wildwood (Map) ; Found in Maps
+S|171|67.0|2.55|Dread Servant|GSSkeletonTornadoWave|Undead|life 1.50|cd nil spd 1.00|Epitaph (Map) ; Found in Maps ; Tomb of the Consort (Act 1)
+S|75|55.0|1.37|Undead Vaal Bladedancer|MeleeAtAnimationSpeedComboTEMP|Undead|life 1.15|cd nil spd 0.67|Jiquani's Sanctum (Act 3) ; Found in Maps
+S|112|59.0|1.89|Undead Vaal Guard|MeleeAtAnimationSpeed|Undead|life 1.25|cd nil spd 0.85|Jiquani's Sanctum (Act 3) ; Slick (Map) ; Found in Maps
+S|95|67.0|1.42|Foul Sage|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.70|Apex of Filth (Act 3) ; Backwash (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|117|67.0|1.74|Wheelbound Hag|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.67|Mausoleum of the Praetor (Act 1)
+S|53|38.0|1.38|Flathead Youngling|MeleeAtAnimationSpeed|Humanoid|life 0.70|cd nil spd 1.01|Apex of Filth (Act 3) ; Found in Maps
+S|92|50.0|1.84|Mangy Dog|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|Ogham Farmlands (Act 1) ; Riverhold (Map) ; Slums of Theopolis (Act 5) ; Found in Maps
+S|73|50.0|1.45|Chaotic Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.80|Aggorat (Act 3) ; Bazaar (Map) ; Found in Maps ; Utzaal (Act 3)
+S|103|77.0|1.34|Vaal Overseer|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.80|cd nil spd 0.44|Bazaar (Map) ; Library of Kamasa (Act 3) ; Found in Maps ; Utzaal (Act 3)
+S|58|67.0|0.87|Desiccated Lich|MeleeAtAnimationSpeed|Undead|life 1.50|cd nil spd 0.33|Deserted (Map) ; Keth (Act 2) ; Serpent Clan Stronghold (Act 2) ; Found in Maps ; Traitor's Passage (Act 2) ; Trial of the Sekhema
+S|70|53.0|1.32|Volatile Boar|MeleeAtAnimationSpeed|Beast|life 1.10|cd nil spd 0.67|
+S|75|50.0|1.51|Gold-Melted Shambler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Molten Vault (Map) ; The Molten Vault (Act 3) ; Found in Maps
+S|168|67.0|2.50|Mar Acolyte|MeleeAtAnimationSpeedFire|Humanoid|life 1.50|cd nil spd 0.85|Arid Plains (Map) ; Buried Shrines (Act 2) ; Channel (Map) ; Marrow (Map) ; Found in Maps ; Trial of the Sekhemas (Floor 2)
+S|87|59.0|1.48|Loyal Jaguar|MeleeAtAnimationSpeed|Beast|life 1.25|cd nil spd 0.67|Utzaal (Act 3)
+S|97|55.0|1.76|Rusted Dyna Golem|MeleeAtAnimationSpeed|Construct|life 1.15|cd nil spd 0.85|Jiquani's Machinarium (Act 3) ; The Assembly (Map) ; Found in Maps
+S|60|50.0|1.20|Faridun Crawler|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Dreadnought (Act 2) ; Mawdun Mine (Act 2) ; Mawdun Quarry (Act 2) ; Pit (Map) ; Found in Maps
+S|51|46.0|1.11|Tallwalker Kin|MeleeAtAnimationSpeed|Humanoid|life 0.90|cd nil spd 0.67|Caldera (Map) ; Isle of Kin (Act 4) ; Kinfolk Bestiary (Act 4) ; Found in Maps ; Volcanic Warrens (Act 4)
+S|81|57.0|1.42|It That Watches|MeleeAtAnimationSpeedComboBrequel|Demon|life 1.20|cd nil spd 0.67|Twisted Domain
+S|104|64.0|1.63|Wardrum Kin|MeleeAtAnimationSpeed|Humanoid|life 1.40|cd nil spd 0.67|Caldera (Map) ; Isle of Kin (Act 4) ; Kinfolk Bestiary (Act 4) ; Found in Maps ; Volcanic Warrens (Act 4)
+S|58|42.0|1.37|Winged Fiend|MeleeAtAnimationSpeed|Beast|life 0.80|cd nil spd 0.94|Alpine Ridge (Map) ; The Spires of Deshar (Act 2) ; Found in Maps
+S|60|50.0|1.20|Forsaken Miner|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Mawdun Mine (Act 2) ; Mawdun Quarry (Act 2) ; Mineshaft (Map) ; Found in Maps
+S|81|57.0|1.42|Tasalio Trawler|MeleeAtAnimationSpeed|Humanoid|life 1.20|cd nil spd 0.67|Morukoa Castle
+S|163|127.0|1.29|Crested Behemoth|MeleeAtAnimationSpeed|Beast|life 3.50|cd nil spd 0.33|
+S|51|46.0|1.11|Tuskbearer Kin|MeleeAtAnimationSpeed|Humanoid|life 0.90|cd nil spd 0.67|Caldera (Map) ; Isle of Kin (Act 4) ; Kinfolk Bestiary (Act 4) ; Found in Maps ; Volcanic Warrens (Act 4)
+S|68|50.0|1.37|Gilded Cobra|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.76|Lost Men Ritual Site (Act 4) ; Mastodon Badlands (Act 2) ; Penitentiary (Map) ; The Bone Pits (Act 2) ; Found in Maps ; Wayward Is
+S|157|84.0|1.87|Shaman Kin|MPSGoblinShamanBasicProj|Humanoid|life 2.00|cd nil spd 1.00|Caldera (Map) ; Isle of Kin (Act 4) ; Kinfolk Bestiary (Act 4) ; Found in Maps ; Volcanic Warrens (Act 4)
+S|60|50.0|1.20|It That Crawls|MeleeAtAnimationSpeedComboTEMP|Demon|life 1.00|cd nil spd 0.67|Twisted Domain
+S|234|88.0|2.66|Walking Goliath|MASExtraAttackDistance20|Undead|life 2.15|cd nil spd 0.67|Lost Men Ritual Site (Act 4) ; Necromancer's Gathering (Map) ; Found in Maps ; Trial of the Sekhemas (Floor 3) ; Trial of the Sekh
+S|75|55.0|1.37|It That Creeps|MeleeAtAnimationSpeedComboTEMP|Demon|life 1.15|cd nil spd 0.67|Hive Colony ; Hive Fortress ; Twisted Domain
+S|3731|72.0|51.81|Blackbark Demolisher|GABlackbarkDemolisherFireSlam|Humanoid|life 1.65|cd nil spd 30.30|Morukoa Castle
+S|39|42.0|0.92|Ribrattle|PitifulFabricationBuff|Undead|life 0.80|cd nil spd 0.63|Freythorn (Act 1) ; Lost Men Ritual Site (Act 4) ; Mastodon Badlands (Act 2) ; Serpent Clan Stronghold (Act 2) ; The Bone Pits (Ac
+S|87|59.0|1.48|Molten Imp|MPSMagmaHarpyFireToss|Demon|life 1.25|cd nil spd 0.67|Raucous Menagerie (Map) ; Found in Maps ; Volcanic Warrens (Act 4)
+S|174|67.0|2.60|Serpent Clan|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 1.00|Keth (Act 2) ; Lazarin Castle ; Ornate Chambers (Map) ; Serpent Clan Stronghold (Act 2) ; Serpent Territory (Map) ; The Lost City 
+S|64|50.0|1.27|Cultist Daggerdancer|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 1.00|cd nil spd 0.67|Crux of Nothingness (Map) ; Freythorn (Act 1) ; Mire (Map) ; The Viridian Wildwood (Map) ; Found in Maps
+S|49|42.0|1.17|Spinesnatcher|MeleeAtAnimationSpeed|Undead|life 0.80|cd nil spd 0.63|Freythorn (Act 1) ; Lost Men Ritual Site (Act 4) ; Mastodon Badlands (Act 2) ; Serpent Clan Stronghold (Act 2) ; The Bone Pits (Ac
+S|92|60.0|1.54|Nameless Lurker|MeleeAtAnimationSpeed|Beast|life 1.30|cd nil spd 0.67|The Viridian Wildwood (Map)
+S|60|50.0|1.20|Sandflesh Skeleton|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Ashlands (Map) ; The Titan Grotto (Act 2) ; Found in Maps
+S|54|36.0|1.49|Prospector Kin|MPSGoblinMinerRockThrow|Humanoid|life 0.65|cd nil spd 0.67|
+S|70|50.0|1.40|Sandflesh Warrior|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Ashlands (Map) ; The Titan Grotto (Act 2) ; Found in Maps
+S|54|36.0|1.49|Torchbearer Kin|MeleeAtAnimationSpeedFire|Humanoid|life 0.65|cd nil spd 0.67|Caldera (Map) ; Found in Maps ; Volcanic Warrens (Act 4)
+S|61|42.0|1.45|Rasp Scavenger|MeleeAtAnimationSpeed|Beast|life 0.80|cd nil spd 1.00|Confluence (Map) ; Deshar (Act 2) ; The Dreadnought's Wake (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 1) ; Trial of th
+S|227|71.0|3.20|Spiked Ray|MPSElectricStingRayProjectile|Beast|life 1.60|cd nil spd 0.68|Singing Caverns (Act 4) ; Found in Maps
+S|90|50.0|1.80|Rasp Scavenger|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 1.00|Confluence (Map) ; Deshar (Act 2) ; The Dreadnought's Wake (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 1) ; Trial of th
+S|57|38.0|1.51|Skittering Jellycrab|MeleeAtAnimationSpeedLightning|Beast|life 0.70|cd nil spd 0.67|Obscure Island ; Rugosa (Map) ; Singing Caverns (Act 4) ; Found in Maps
+S|659|62.0|10.63|Tombshrieker|GPSCaveDwellerSuperProjectile|Beast|life 1.35|cd nil spd 1.00|Ancient Gateway (Map) ; Eastern Gateway (Map) ; Skull of the Titan (Act 2) ; The Matriarch Halls (Map) ; The Patriarch Halls (Map)
+S|79|55.0|1.44|Chaos Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.70|Necromancer's Gathering (Map)
+S|131|67.0|1.95|Skittering Jellycrab|MeleeAtAnimationSpeedLightning|Beast|life 1.50|cd nil spd 0.67|Obscure Island ; Rugosa (Map) ; Singing Caverns (Act 4) ; Found in Maps
+S|79|55.0|1.44|Chaos Zealot|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.70|Necromancer's Gathering (Map)
+S|91|55.0|1.65|Chaos Zealot|MMSVaalZealotBloodMortar|Humanoid|life 1.15|cd nil spd 0.80|Necromancer's Gathering (Map)
+S|62|57.0|1.09|Ghastly Siren|MeleeAtAnimationSpeed|Humanoid|life 1.20|cd nil spd 0.67|Singing Caverns (Act 4) ; Found in Maps
+S|239|113.0|2.11|Guardian Turtle|EDSSpiritTurtleFireSprayRight|Beast|life 3.00|cd nil spd 0.67|Eye of Hinekora (Act 4) ; Sinkhole (Map) ; Found in Maps
+S|60|50.0|1.20|Drowned Explorer|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.57|Castaway (Map) ; Flotsam (Map) ; Journey's End (Act 4) ; Kedge Bay (Act 4) ; Port (Map) ; The Drowned City (Act 3) ; Found in Maps
+S|331|99.0|3.34|Giant Maw|MeleeGiantStarfishTentacle1|Beast|life 2.50|cd nil spd 0.67|Rugosa (Map) ; Singing Caverns (Act 4) ; Found in Maps
+S|60|50.0|1.20|Petulant Stonemaw|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|
+S|199|67.0|2.97|Drowned Crawler|GADrownedCrawlerSwipe|Undead|life 1.50|cd nil spd 0.85|Castaway (Map) ; Kedge Bay (Act 4) ; The Drowned City (Act 3) ; Found in Maps
+S|60|53.0|1.13|Sand Spirit|MeleeAtAnimationSpeed|Undead|life 1.32|cd nil spd 0.57|Arid Plains (Map) ; Buried Shrines (Act 2) ; Channel (Map) ; The Lost City (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 
+S|117|67.0|1.74|Rotting Cannoneer|MeleeAtAnimationSpeed|Undead|life 1.50|cd nil spd 0.67|Castaway (Map) ; Flotsam (Map) ; Journey's End (Act 4) ; Oriath Harbour (Act 5) ; Port (Map) ; Found in Maps
+S|119|67.0|1.77|Scute Lizard|MeleeAtAnimationSpeed|Beast|life 1.50|cd nil spd 0.67|
+S|79|59.0|1.33|Raven Shrike|GSShrikeScreech|Demon|life 1.25|cd nil spd 0.60|Shrike Island (Act 4)
+S|125|57.0|2.20|Kinarha|KinahraShuriken|Construct|life 1.20|cd nil spd 1.00|
+S|185|84.0|2.20|Cerberic Bat|MeleeAtAnimationSpeed|Beast|life 2.00|cd nil spd 0.67|
+S|106|55.0|1.93|Eternal Guard|EASStalkerTeleportStrike|Undead|life 1.15|cd nil spd 1.01|Abandoned Prison (Act 4) ; Fortified Penitentiary (Map) ; Ogham Prison (Act 1) ; Solitary Confinement (Act 4) ; Found in Maps
+S|60|50.0|1.20|Coral-crowned Skeleton|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.67|Singing Caverns (Act 4) ; Solitary Confinement (Act 4)
+S|75|55.0|1.37|Bulbous Maw|MeleeAtAnimationSpeed|Undead|life 1.15|cd nil spd 0.67|Frozen Falls (Map) ; Solitary Confinement (Act 4) ; Found in Maps
+S|49|50.0|0.97|Maraketh Undead|MeleeAtAnimationSpeed|Undead|life 1.00|cd nil spd 0.40|Canyon (Map) ; Deshar (Act 2) ; Path of Mourning (Act 2) ; The Spires of Deshar (Act 2) ; Found in Maps
+S|164|77.0|2.13|It That Stalks|GABreachEliteHellscapeStabWeb|Demon|life 1.80|cd nil spd 0.67|Hive Colony ; Hive Fortress ; Twisted Domain
+S|48|40.0|1.20|Spearbearer Kin|MeleeAtAnimationSpeedComboTEMP|Humanoid|life 0.75|cd nil spd 0.83|Caldera (Map) ; Isle of Kin (Act 4) ; Kinfolk Bestiary (Act 4) ; Found in Maps ; Volcanic Warrens (Act 4)
+S|149|64.0|2.32|Porcupine Goliath|MeleeAtAnimationSpeed|Beast|life 1.40|cd nil spd 0.95|Deshar (Act 2) ; Found in Maps ; Trial of the Sekhemas (Floor 3)
+S|87|59.0|1.48|Luminous Spinefish|MeleeAtAnimationSpeed|Beast|life 1.25|cd nil spd 0.67|Singing Caverns (Act 4) ; Found in Maps
+S|252|57.0|4.41|Fungal Artillery|FungalArtilleryMortar|Beast|life 1.20|cd nil spd 0.75|Decay (Map) ; Lost Catacombs (Act 1) ; Seepage (Map) ; The Grim Tangle (Act 1) ; Found in Maps
+S|75|55.0|1.37|Zealous Guard|MeleeAtAnimationSpeed|Humanoid|life 1.15|cd nil spd 0.67|Digsite (Map) ; Enslavement Quarry (Act 5) ; The Excavation (Act 4) ; Found in Maps
+S|135|50.0|2.70|Searot Harpooner|MPWKelpDregPuncture|Undead|life 1.00|cd nil spd 0.67|Castaway (Map) ; Kedge Bay (Act 4) ; Found in Maps
+S|236|99.0|2.39|Stoneclad Gorilla|MeleeAtAnimationSpeed|Beast|life 2.50|cd nil spd 0.67|
+S|251|59.0|4.25|Brine Maiden|GTBrineMaidenScreech|Beast|life 1.25|cd nil spd 1.00|Singing Caverns (Act 4) ; Found in Maps
+S|160|71.0|2.25|Ancestral Warrior|MeleeAtAnimationSpeed|Humanoid|life 1.60|cd nil spd 0.67|Frenzied Village (Map) ; Halls of the Dead (Act 4) ; Morukoa Castle ; Sinkhole (Map) ; Found in Maps
+S|358|113.0|3.17|Saurian Servant|MPSChaosGodTriHeadLizardBasicProjectile|Demon|life 3.00|cd nil spd 1.00|
+S|155|77.0|2.01|Gold-melted Blacksmith|MeleeAtAnimationSpeed|Construct|life 1.80|cd nil spd 0.67|Molten Vault (Map) ; The Molten Vault (Act 3) ; Found in Maps
+S|4528|57.0|79.44|Riptide|MeleeAtAnimationSpeedCold|Humanoid|life 1.20|cd nil spd 30.30|
+S|155|84.0|1.84|Amphibious Prowler|MeleeAtAnimationSpeed|Beast|life 2.00|cd nil spd 0.67|Obscure Island ; Singing Caverns (Act 4) ; Found in Maps
+S|74|50.0|1.47|Treant Foulspawn|FungusZombieCausticOnDeathMedium|Undead|life 1.00|cd nil spd 0.61|The Viridian Wildwood (Map)
+S|88|64.0|1.37|Guardian Lizard|MeleeAtAnimationSpeed|Beast|life 1.40|cd nil spd 0.67|Eye of Hinekora (Act 4) ; Frenzied Village (Map) ; Morukoa Castle ; Sinkhole (Map) ; Tavakai's Dream (Act 6) ; Found in Maps
+S|107|67.0|1.60|Treant Splitbeast|MeleeAtAnimationSpeed|Demon|life 1.50|cd nil spd 0.67|
+S|378|113.0|3.35|Blood Priestess|VaalBloodPriestSoulrend|Humanoid|life 1.98|cd nil spd 0.27|Aggorat (Act 3) ; Lost Towers (Map) ; Sealed Vault (Map) ; Found in Maps
+S|75|55.0|1.37|Treant Hookhorror|MeleeAtAnimationSpeed|Demon|life 1.15|cd nil spd 0.67|The Viridian Wildwood (Map)
+S|254|99.0|2.57|Bloated Anchorman|MeleeAtAnimationSpeed|Undead|life 2.50|cd nil spd 0.67|Castaway (Map) ; Flotsam (Map) ; Kedge Bay (Act 4) ; Found in Maps
+S|159|59.0|2.70|Ancestral Channeler|SSMKaruiSpiritSummon|Humanoid|life 1.25|cd nil spd 1.00|Frenzied Village (Map) ; Halls of the Dead (Act 4) ; Morukoa Castle ; Sinkhole (Map) ; Found in Maps
+S|254|99.0|2.57|Treant Fungalreaver|MeleeAtAnimationSpeed|Beast|life 2.50|cd nil spd 0.67|The Viridian Wildwood (Map)
+S|128|71.0|1.81|Blood-fevered Brew-breather|MeleeAtAnimationSpeed|Humanoid|life 1.60|cd nil spd 0.67|Heart of the Tribe (Act 4) ; Ngakanu (Act 4) ; Raider Village (Act 4) ; The Jade Isles (Map) ; Found in Maps
+S|51|46.0|1.12|Maw Demon|MeleeAtAnimationSpeed|Beast|life 0.90|cd nil spd 0.69|The Red Vale (Act 1)
+S|60|50.0|1.20|Blood-fevered Maceman|MeleeAtAnimationSpeed|Humanoid|life 1.00|cd nil spd 0.67|Heart of the Tribe (Act 4) ; Ngakanu (Act 4) ; Raider Village (Act 4) ; The Jade Isles (Map) ; Found in Maps
+S|60|50.0|1.20|Blood-fevered Tuskbeast|MeleeAtAnimationSpeed|Beast|life 1.00|cd nil spd 0.67|Ngakanu (Act 4) ; Raider Village (Act 4) ; The Jade Isles (Map) ; Found in Maps
+S|218|99.0|2.20|Blood-fevered Plaguespreader|MeleeAtAnimationSpeed|Humanoid|life 2.50|cd nil spd 0.67|Heart of the Tribe (Act 4) ; Raider Village (Act 4) ; The Jade Isles (Map) ; Found in Maps
+S|167|67.0|2.49|Bone Stalker|MeleeAtAnimationSpeed|Construct|life 1.50|cd nil spd 0.95|Serpent Clan Stronghold (Act 2) ; Found in Maps ; Tomb of the Consort (Act 1)
+S|127|67.0|1.89|Ancestral Archer|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.67|Halls of the Dead (Act 4) ; Morukoa Castle ; Sinkhole (Map) ; Tavakai's Dream (Act 6) ; Found in Maps
+S|135|67.0|2.02|Ancestral Guardian|MeleeAtAnimationSpeed|Humanoid|life 1.50|cd nil spd 0.67|Frenzied Village (Map) ; Halls of the Dead (Act 4) ; Morukoa Castle ; Sinkhole (Map) ; Found in Maps
+n	606

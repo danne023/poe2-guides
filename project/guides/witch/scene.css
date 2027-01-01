@@ -1,0 +1,5 @@
+#pl,#en,#army{transition:transform .45s cubic-bezier(.3,1.3,.6,1),opacity .35s}#wd{transform-origin:182px 230px;transition:transform .35s}.sk0{transition:opacity .4s,transform .4s}
+.fx{opacity:0;transition:opacity .3s}#mk{opacity:0;transition:opacity .35s}
+[data-a=U] #wd,[data-a=F] #wd,[data-a=O] #wd,[data-a=V] #wd,[data-a=P] #wd,[data-a=C] #wd{transform:rotate(16deg)}
+[data-a=F] #fxF,[data-a=U] #fxU,[data-a=C] #fxC,[data-a=O] #fxO,[data-a=P] #fxP,[data-a=Q] #fxQ{opacity:1}
+[data-a=A] #army{transform:translateX(74px)}[data-a=A] #en,[data-a=C] #en,[data-a=U] #en{transform:translateX(12px)}

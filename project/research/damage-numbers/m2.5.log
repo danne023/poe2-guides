@@ -1,0 +1,24 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+start                                        pts 64 | DPS 212415 | life 2367 armour 11057 res 75/75/75/20 EHP 10892 | str 231 dex 16 frenzy 3 crit 6 hit% 85
+w=2.5                                        pts 108 | DPS 331341 | life 2514 armour 23995 res 75/75/75/20 EHP 20022 | str 281 dex 26 frenzy 3 crit 7 hit% 91
+  	Backup Plan(2), Curved Weapon(1), Brutal(2), Shockproof(4), Smash(2), Voracious(3), Defiance(3), Leather Bound Gauntlets(7), Saqawal's Hide(4), Saqawal's Talon(2), Heavy Weaponry(3), Afterimage(5), Goring(3), Fortifying Blood(3)
+cost	0	leech	0	cycle s	2.1212297355756	burst s	1.6454489077144
+IDS	37190 23797 46060 24748 6529 62237 26520 64471 35855 32448 9583 47316 34433 5710 16744 4716 17686 43575 41512 1221 35743 58528 59281 41147 58109 51446 28175 24009 54099 46475 6626 32354 45363 31370 21716 8493 44419 13708 36170 23888 53853 14394 29788 29399

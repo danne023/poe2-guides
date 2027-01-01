@@ -1,0 +1,85 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+R	Vaal Guard	base	per 27177 army 253656	spd	0.5941770647653	cd	1.683	hit	45655	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Brutality II -> Rapid Attacks II	per 21943 army 204803	spd	0.5941770647653	cd	1.683	hit	36595	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Rapid Attacks II	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Concentrated Area -> Rapid Attacks II	per 20813 army 194251	spd	0.5941770647653	cd	1.683	hit	34978	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Rapid Attacks II	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Brutality II -> Minion Mastery	per 24590 army 229505	spd	0.5941770647653	cd	1.683	hit	40966	spirit	36	336	ES	8348	EHP	23106	mlife	15305	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Minion Mastery	per 26213 army 244655	spd	0.5941770647653	cd	1.683	hit	44011	spirit	36	336	ES	8348	EHP	23106	mlife	15305	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Concentrated Area -> Minion Mastery	per 23305 army 217511	spd	0.5941770647653	cd	1.683	hit	39159	spirit	36	336	ES	8348	EHP	23106	mlife	15305	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Minion Mastery	per 26213 army 244655	spd	0.5941770647653	cd	1.683	hit	44011	spirit	36	336	ES	8348	EHP	23106	mlife	15305	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Brutality II -> Impale	per 21943 army 204803	spd	0.5941770647653	cd	1.683	hit	36595	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Impale	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Concentrated Area -> Impale	per 20813 army 194251	spd	0.5941770647653	cd	1.683	hit	34978	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Impale	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Brutality II -> Heavy Swing	per 21943 army 204803	spd	0.5941770647653	cd	1.683	hit	36595	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Heavy Swing	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Concentrated Area -> Heavy Swing	per 20813 army 194251	spd	0.5941770647653	cd	1.683	hit	34978	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Heavy Swing	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Brutality II -> Multishot II	per 16416 army 153218	spd	0.5941770647653	cd	1.683	hit	27438	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Multishot II	per 17549 army 163794	spd	0.5941770647653	cd	1.683	hit	29487	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Concentrated Area -> Multishot II	per 15514 army 144799	spd	0.5941770647653	cd	1.683	hit	26082	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Multishot II	per 17549 army 163794	spd	0.5941770647653	cd	1.683	hit	29487	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Brutality II -> Bleed III	per 35548 army 331782	spd	0.5941770647653	cd	1.683	hit	36595	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Bleed III	per 38220 army 356719	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Concentrated Area -> Bleed III	per 35202 army 328554	spd	0.5941770647653	cd	1.683	hit	34978	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Bleed III	per 38220 army 356719	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Brutality II -> Magnified Area II	per 21943 army 204803	spd	0.5941770647653	cd	1.683	hit	36595	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Magnified Area II	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Concentrated Area -> Magnified Area II	per 20813 army 194251	spd	0.5941770647653	cd	1.683	hit	34978	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Magnified Area II	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Brutality II -> Close Combat II	per 21943 army 204803	spd	0.5941770647653	cd	1.683	hit	36595	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Close Combat II	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Concentrated Area -> Close Combat II	per 20813 army 194251	spd	0.5941770647653	cd	1.683	hit	34978	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	Heft -> Close Combat II	per 23410 army 218492	spd	0.5941770647653	cd	1.683	hit	39314	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Plague Harvester	base	per 12621 army 69517	spd	0.62678062678063	cd	nil	hit	20135	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Rapid Attacks II	per 12168 army 67026	spd	0.80911680911681	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Rapid Attacks II	per 12168 army 67026	spd	0.80911680911681	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Feeding Frenzy II -> Rapid Attacks II	per 10764 army 59292	spd	0.72934472934473	cd	nil	hit	14758	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Muster -> Rapid Attacks II	per 13698 army 75453	spd	0.72934472934473	cd	nil	hit	18781	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Minion Mastery	per 11730 army 64611	spd	0.6951566951567	cd	nil	hit	16873	spirit	61	336	ES	8348	EHP	23106	mlife	30610	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Minion Mastery	per 11730 army 64611	spd	0.6951566951567	cd	nil	hit	16873	spirit	61	336	ES	8348	EHP	23106	mlife	30610	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Feeding Frenzy II -> Minion Mastery	per 10374 army 57144	spd	0.62678062678063	cd	nil	hit	16551	spirit	61	336	ES	8348	EHP	23106	mlife	30610	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Muster -> Minion Mastery	per 13193 army 72667	spd	0.62678062678063	cd	nil	hit	21048	spirit	61	336	ES	8348	EHP	23106	mlife	30610	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Impale	per 10455 army 57585	spd	0.6951566951567	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Impale	per 10455 army 57585	spd	0.6951566951567	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Feeding Frenzy II -> Impale	per 9251 army 50954	spd	0.62678062678063	cd	nil	hit	14758	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Muster -> Impale	per 11772 army 64842	spd	0.62678062678063	cd	nil	hit	18781	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Heft	per 12278 army 67631	spd	0.6951566951567	cd	nil	hit	17662	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Heft	per 12278 army 67631	spd	0.6951566951567	cd	nil	hit	17662	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Feeding Frenzy II -> Heft	per 10895 army 60009	spd	0.62678062678063	cd	nil	hit	17381	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Muster -> Heft	per 13848 army 76279	spd	0.62678062678063	cd	nil	hit	22094	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Multishot II	per 6218 army 34250	spd	0.55840455840456	cd	nil	hit	11135	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Multishot II	per 6218 army 34250	spd	0.55840455840456	cd	nil	hit	11135	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Feeding Frenzy II -> Multishot II	per 5478 army 30176	spd	0.5014245014245	cd	nil	hit	10925	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Muster -> Multishot II	per 6990 army 38501	spd	0.5014245014245	cd	nil	hit	13939	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Bleed III	per 16864 army 92888	spd	0.6951566951567	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Bleed III	per 16864 army 92888	spd	0.6951566951567	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Feeding Frenzy II -> Bleed III	per 15474 army 85234	spd	0.62678062678063	cd	nil	hit	14758	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Muster -> Bleed III	per 19627 army 108108	spd	0.62678062678063	cd	nil	hit	18781	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Magnified Area II	per 10455 army 57585	spd	0.6951566951567	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Magnified Area II	per 10455 army 57585	spd	0.6951566951567	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Feeding Frenzy II -> Magnified Area II	per 9251 army 50954	spd	0.62678062678063	cd	nil	hit	14758	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Muster -> Magnified Area II	per 11772 army 64842	spd	0.62678062678063	cd	nil	hit	18781	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Close Combat II	per 10455 army 57585	spd	0.6951566951567	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Heavy Swing -> Close Combat II	per 10455 army 57585	spd	0.6951566951567	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Feeding Frenzy II -> Close Combat II	per 9251 army 50954	spd	0.62678062678063	cd	nil	hit	14758	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	Muster -> Close Combat II	per 11772 army 64842	spd	0.62678062678063	cd	nil	hit	18781	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack

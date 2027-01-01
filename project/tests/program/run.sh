@@ -1,0 +1,2 @@
+# all kinds of trouble, or only the ones you name: run.sh upok find
+cd "$(dirname "$0")/../.."; rm -rf /tmp/sim; for s in ${@:-upok upbad upheal upstuck upauto upcert mini search home upgrade file broken sizes points smart levels find class4 net ipc log burst big missing folder brokenset evilset screen crash keys restore badprog save soak}; do echo "== $s"; SC=$s timeout 400 env -u NODE_OPTIONS xvfb-run -a -s "-screen 0 1366x768x24" overlay/node_modules/electron/dist/electron --no-sandbox tests/program/trouble.js 2>&1 | grep "^PASS\|^FAIL\|TypeError\|ReferenceError"; done

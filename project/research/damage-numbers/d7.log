@@ -1,0 +1,66 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+Z	start	avg	13289	spd	1.59	dps	42281	crit	21.4	cm	2.55	life	1924	es	983	ev	1771	sp	107	ehp	5316
+F	Nimble Hands	5	5
+F	From the Shadows	6	11
+F	Mindful Awareness	2	13
+F	Weak Points	2	15
+F	Concussive Attack	4	19
+F	Distracted Target	6	25
+F	Conservative Casting	3	28
+F	A Debt to Darkness	7	35
+F	Dissimulation	5	40
+F	Deceptive Coin	7	47
+F	Honed Blade	7	54
+F	Spectral Ward	4	58
+Z	forced	avg	45051	spd	1.70	dps	153264	crit	22.4	cm	2.55	life	2124	es	1808	ev	3843	sp	107	ehp	8988
+G	Killer Instinct(3), Pocket Sand(3), First Principle of the Hollow(4), Stylebender(3), Careful Planning(2), Assassinate(2), Material Solidification(4), Chakra of Thought(6), Proficiency(2), Tenfold Attacks(2), Staggering Palm(4), Shatter Palm(1), Immaterial(4), Reaching Strike(6), Rapid Strike(2), First Teachings of the Keeper(2), Beastial Skin(3), Enhanced Reflexes(2)
+Z	tree	avg	104590	spd	2.35	dps	490894	crit	24.8	cm	3.2	life	2204	es	2775	ev	7179	sp	107	ehp	19566
+V	  0.0% dmg   0.0% all	Proficiency
+V	  0.0% dmg   0.0% all	Weak Points
+V	  9.6% dmg   9.6% all	Honed Blade
+V	  2.7% dmg   2.9% all	Tenfold Attacks
+V	  0.0% dmg   0.0% all	Deceptive Coin
+V	  0.0% dmg   0.0% all	Dissimulation
+V	  0.0% dmg   2.3% all	Enhanced Reflexes
+V	  0.0% dmg   4.2% all	Beastial Skin
+V	  5.4% dmg   5.4% all	Rapid Strike
+V	  0.0% dmg   4.7% all	Mindful Awareness
+V	  4.8% dmg   4.8% all	Reaching Strike
+V	  0.0% dmg   0.0% all	Immaterial
+V	  7.6% dmg   7.6% all	Killer Instinct
+V	  4.8% dmg   4.8% all	Staggering Palm
+V	  9.4% dmg  11.6% all	Chakra of Thought
+V	  3.2% dmg   3.2% all	Assassinate
+V	  5.8% dmg   5.8% all	Material Solidification
+V	  0.0% dmg   2.8% all	From the Shadows
+V	  0.0% dmg   0.0% all	Conservative Casting
+V	  3.4% dmg   3.4% all	Careful Planning
+V	  0.0% dmg   5.4% all	Pocket Sand
+V	  0.0% dmg   4.1% all	First Principle of the Hollow
+V	  0.0% dmg   2.7% all	First Teachings of the Keeper
+V	  4.8% dmg   4.8% all	Concussive Attack
+V	  5.4% dmg   5.4% all	Nimble Hands
+V	  3.8% dmg   3.8% all	Distracted Target
+V	  4.9% dmg   4.9% all	Shatter Palm
+V	  4.8% dmg   5.0% all	Stylebender
+V	  0.0% dmg   0.0% all	A Debt to Darkness
+V	  0.0% dmg   1.1% all	Spectral Ward
+IDS	8975 58397 63084 53960 21336 2802 57821 27910 58593 33463 32183 16140 38676 36479 26034 53150 57230 25971 12253 11836 56045 19206 7207 29408 50635 2334 65091 5207 37691 12761 31840 53065 51707 3209 19338 35696 59720 16013 42805 56838 35985 7604 2408 11871 56761 8560 31273 62984 17372 19156 30634 12249 17367 45012 64462 56453 31286 26556 12925 39881 41017 18314 4552 52695 32545 17668 29306 7294 39307 60184 34168 24958 37026 27513 55088 53938 63064 34300 17215 55342 34233 17088 61196 17248 42379 34814 10364 9050 11604 1801 49996 60 58426 49356 31888 16705 53471 59657 16387 36931 49220 32721 41811 162 51741 60138 47569 41877 24647 46442 34324 31765 60239

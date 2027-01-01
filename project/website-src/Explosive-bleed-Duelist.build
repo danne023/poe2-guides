@@ -1,0 +1,1499 @@
+{
+ "name": "Explosive bleed Duelist",
+ "author": "PoE2 guides",
+ "link": "https://danne023.github.io/poe2-guides/duelist.html",
+ "description": "Explosive Bleed. Keep what you have. Cheapest. Calculated, not play-tested. The link has the full guide with pictures.",
+ "ascendancy": "Duelist1",
+ "passives": [
+  {
+   "id": "projectiles18",
+   "level_interval": [
+    2,
+    100
+   ],
+   "additional_text": "Point 1"
+  },
+  {
+   "id": "dexterity26",
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "Point 2: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "dexterity27",
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "Point 3: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "dexterity28",
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "Point 4: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "duelist_mercenary_notable2",
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "Point 5: More attack damage"
+  },
+  {
+   "id": "projectiles7",
+   "level_interval": [
+    7,
+    100
+   ],
+   "additional_text": "Point 6"
+  },
+  {
+   "id": "projectiles6__",
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Point 7"
+  },
+  {
+   "id": "projectiles28_",
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "Point 8: More damage, bigger hits"
+  },
+  {
+   "id": "dexterity29",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 9: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "dexterity30_",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 10: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength37",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 11: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength36",
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "Point 12: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "two_handed7",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 13"
+  },
+  {
+   "id": "two_handed5_",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 14"
+  },
+  {
+   "id": "two_handed6",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 15"
+  },
+  {
+   "id": "two_handed20",
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Point 16"
+  },
+  {
+   "id": "two_handed17",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Point 17"
+  },
+  {
+   "id": "two_handed18",
+   "level_interval": [
+    15,
+    100
+   ],
+   "additional_text": "Point 18: Big two-hander damage"
+  },
+  {
+   "id": "two_handed14",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Point 19: Bigger hits, +10 Strength"
+  },
+  {
+   "id": "strength38",
+   "level_interval": [
+    17,
+    100
+   ],
+   "additional_text": "Point 20: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength39_",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 21: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength40_",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 22: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength41",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 23: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "rage8",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 24: 3 Rage every melee hit"
+  },
+  {
+   "id": "rage7",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 25: 3 Rage every melee hit"
+  },
+  {
+   "id": "rage9",
+   "level_interval": [
+    19,
+    100
+   ],
+   "additional_text": "Point 26: 3 Rage every melee hit"
+  },
+  {
+   "id": "attributes64",
+   "level_interval": [
+    20,
+    100
+   ],
+   "additional_text": "Point 27: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength86",
+   "level_interval": [
+    21,
+    100
+   ],
+   "additional_text": "Point 28: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength27",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Point 29: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "area_attacks22",
+   "level_interval": [
+    23,
+    100
+   ],
+   "additional_text": "Point 30"
+  },
+  {
+   "id": "area_attacks28",
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "Point 31: Bigger area, more damage"
+  },
+  {
+   "id": "bleed21_",
+   "level_interval": [
+    25,
+    100
+   ],
+   "additional_text": "Point 32"
+  },
+  {
+   "id": "bleed15",
+   "level_interval": [
+    26,
+    100
+   ],
+   "additional_text": "Point 33"
+  },
+  {
+   "id": "bleed6",
+   "level_interval": [
+    27,
+    100
+   ],
+   "additional_text": "Point 34: Bleed deals its damage faster"
+  },
+  {
+   "id": "strength42",
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "Point 35: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength22",
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "Point 36: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength21",
+   "level_interval": [
+    30,
+    100
+   ],
+   "additional_text": "Point 37: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "two_handed1",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 38"
+  },
+  {
+   "id": "two_handed2",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 39"
+  },
+  {
+   "id": "two_handed3",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 40"
+  },
+  {
+   "id": "two_handed4",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 41"
+  },
+  {
+   "id": "two_handed8",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 42: Huge two-hander damage"
+  },
+  {
+   "id": "strength50",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Point 43: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength79",
+   "level_interval": [
+    33,
+    100
+   ],
+   "additional_text": "Point 44: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength76",
+   "level_interval": [
+    34,
+    100
+   ],
+   "additional_text": "Point 45: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "attributes18",
+   "level_interval": [
+    35,
+    100
+   ],
+   "additional_text": "Point 46: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "attributes17_",
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Point 47: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "rage3",
+   "level_interval": [
+    37,
+    100
+   ],
+   "additional_text": "Point 48"
+  },
+  {
+   "id": "rage2",
+   "level_interval": [
+    38,
+    100
+   ],
+   "additional_text": "Point 49"
+  },
+  {
+   "id": "rage1",
+   "level_interval": [
+    39,
+    100
+   ],
+   "additional_text": "Point 50"
+  },
+  {
+   "id": "rage6",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "Point 51: +14 maximum Rage on the way"
+  },
+  {
+   "id": "attributes85",
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "Point 52: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "strength71",
+   "level_interval": [
+    42,
+    100
+   ],
+   "additional_text": "Point 53: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "attributes6",
+   "level_interval": [
+    43,
+    100
+   ],
+   "additional_text": "Point 54: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "armour47",
+   "level_interval": [
+    44,
+    100
+   ],
+   "additional_text": "Point 55"
+  },
+  {
+   "id": "armour46",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 56"
+  },
+  {
+   "id": "armour48",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 57"
+  },
+  {
+   "id": "armour49",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 58: Armour also cuts elemental damage"
+  },
+  {
+   "id": "attributes30_",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 59: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "dexterity13",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 60: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "attributes42",
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Point 61: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "attributes45",
+   "level_interval": [
+    47,
+    100
+   ],
+   "additional_text": "Point 62: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "bleed10",
+   "level_interval": [
+    48,
+    100
+   ],
+   "additional_text": "Point 63"
+  },
+  {
+   "id": "bleed25",
+   "level_interval": [
+    49,
+    100
+   ],
+   "additional_text": "Point 64"
+  },
+  {
+   "id": "bleed19_",
+   "level_interval": [
+    50,
+    100
+   ],
+   "additional_text": "Point 65"
+  },
+  {
+   "id": "bleed5",
+   "level_interval": [
+    51,
+    100
+   ],
+   "additional_text": "Point 66: Stronger bleed after Ready Stance"
+  },
+  {
+   "id": "strength24_",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Point 67: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "marauder_brute_notable2",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 68: Constant life regeneration"
+  },
+  {
+   "id": "armour14",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 69"
+  },
+  {
+   "id": "armour35",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 70: Body armour counts for far more"
+  },
+  {
+   "id": "armour19",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 71"
+  },
+  {
+   "id": "armour8",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 72"
+  },
+  {
+   "id": "armour11",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Point 73"
+  },
+  {
+   "id": "armour12",
+   "level_interval": [
+    55,
+    100
+   ],
+   "additional_text": "Point 74: More armour, harder to stun"
+  },
+  {
+   "id": "dexterity69",
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "Point 75: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "dexterity70",
+   "level_interval": [
+    57,
+    100
+   ],
+   "additional_text": "Point 76: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "dexterity66",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Point 77: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "dexterity68",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 78: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "bleed36",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 79"
+  },
+  {
+   "id": "bleed38",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 80"
+  },
+  {
+   "id": "bleed30",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 81: Bleed lasts longer"
+  },
+  {
+   "id": "strength85",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 82: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "life_leech25",
+   "level_interval": [
+    60,
+    100
+   ],
+   "additional_text": "Point 83"
+  },
+  {
+   "id": "life_leech28_",
+   "level_interval": [
+    61,
+    100
+   ],
+   "additional_text": "Point 84"
+  },
+  {
+   "id": "life_leech16",
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Point 85: More life and leech"
+  },
+  {
+   "id": "armour20",
+   "level_interval": [
+    63,
+    100
+   ],
+   "additional_text": "Point 86"
+  },
+  {
+   "id": "armour22",
+   "level_interval": [
+    64,
+    100
+   ],
+   "additional_text": "Point 87"
+  },
+  {
+   "id": "armour32",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "Point 88: Protects you from critical hits"
+  },
+  {
+   "id": "armour_break28",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Point 89"
+  },
+  {
+   "id": "armour_break29",
+   "level_interval": [
+    67,
+    100
+   ],
+   "additional_text": "Point 90"
+  },
+  {
+   "id": "armour_break37",
+   "level_interval": [
+    68,
+    100
+   ],
+   "additional_text": "Point 91: More physical damage"
+  },
+  {
+   "id": "strength106",
+   "level_interval": [
+    69,
+    100
+   ],
+   "additional_text": "Point 92"
+  },
+  {
+   "id": "strength102",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Point 93: +25 Strength"
+  },
+  {
+   "id": "strength70",
+   "level_interval": [
+    71,
+    100
+   ],
+   "additional_text": "Point 94: Choose Strength. Take Dexterity only if a gem or sword needs it"
+  },
+  {
+   "id": "passive_keystone_giants_blood",
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "Point 95: Hold a two-hander in each hand"
+  },
+  {
+   "id": "duelist105",
+   "level_interval": [
+    73,
+    100
+   ],
+   "additional_text": "Point 96"
+  },
+  {
+   "id": "duelist93",
+   "level_interval": [
+    74,
+    100
+   ],
+   "additional_text": "Point 97"
+  },
+  {
+   "id": "duelist74",
+   "level_interval": [
+    75,
+    100
+   ],
+   "additional_text": "Point 98"
+  },
+  {
+   "id": "duelist77",
+   "level_interval": [
+    76,
+    100
+   ],
+   "additional_text": "Point 99"
+  },
+  {
+   "id": "duelist76",
+   "level_interval": [
+    77,
+    100
+   ],
+   "additional_text": "Point 100"
+  },
+  {
+   "id": "duelist52",
+   "level_interval": [
+    78,
+    100
+   ],
+   "additional_text": "Point 101: Longer reach"
+  },
+  {
+   "id": "AscendancyDuelist1Style1Choice1Small2",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Armour and Evasion"
+  },
+  {
+   "id": "AscendancyDuelist1StyleSelection1",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Choose Pit Fighter. It gives Blood of the Arena"
+  },
+  {
+   "id": "AscendancyDuelist1Style1Choice1Small3",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Passive Points"
+  },
+  {
+   "id": "AscendancyDuelist1ThreeWeaponSetsNode_",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Three weapon sets"
+  },
+  {
+   "id": "AscendancyDuelist1Style1Choice2Small2",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Armour and Evasion"
+  },
+  {
+   "id": "AscendancyDuelist1Style3Choice2Notable3",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Choose Abundance"
+  },
+  {
+   "id": "AscendancyDuelist1Style1Choice2Small1",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Attack Damage"
+  },
+  {
+   "id": "AscendancyDuelist1StyleSelection3",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Traditions of Combat"
+  },
+  {
+   "id": "AscendancyDuelist1Style3Choice1Notable1",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Choose this one"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemEngage",
+   "level_interval": [
+    1,
+    13
+   ],
+   "additional_text": "A quick stab. On an enemy you blocked with Parry, it explodes and gives a Frenzy Charge.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      1,
+      13
+     ],
+     "additional_text": "35% bigger area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemImpalingBlade",
+     "level_interval": [
+      1,
+      13
+     ],
+     "additional_text": "A giant sword bursts from the ground when you hit"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemBloodiedBlade",
+   "level_interval": [
+    1,
+    84
+   ],
+   "additional_text": "Two spinning cuts. Hold it to enter Ready Stance, or Blood Stance if you have a Frenzy Charge.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemRage",
+     "level_interval": [
+      1,
+      21
+     ],
+     "additional_text": "3 Rage per melee hit"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+     "level_interval": [
+      14,
+      40
+     ],
+     "additional_text": "15% faster attacks"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      22,
+      84
+     ],
+     "additional_text": "25% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDeepCutsTwo",
+     "level_interval": [
+      55,
+      84
+     ],
+     "additional_text": "Bleed is twice as strong, the hit is 30% weaker"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemParry",
+   "level_interval": [
+    1,
+    13
+   ],
+   "additional_text": "Block a hit with it. It comes free with some one-handed swords."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemIntimidate",
+   "level_interval": [
+    6,
+    21
+   ],
+   "additional_text": "A shout. Your next melee hits send out a shockwave."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemPerforate",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Three quick stabs. The last one drills in and makes enemies bleed. From a stance you skip straight to the last stab.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemCrescendo",
+     "level_interval": [
+      14,
+      30
+     ],
+     "additional_text": "The last stab happens twice"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+     "level_interval": [
+      14,
+      40
+     ],
+     "additional_text": "15% faster attacks"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemDeepCuts",
+     "level_interval": [
+      33,
+      65
+     ],
+     "additional_text": "Bleed is 75% stronger, the hit is 25% weaker"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+     "level_interval": [
+      45,
+      65
+     ],
+     "additional_text": "20% faster attacks"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemRageTwo",
+     "level_interval": [
+      45,
+      65
+     ],
+     "additional_text": "5 Rage per melee hit"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemCrescendoThree",
+     "level_interval": [
+      55,
+      100
+     ],
+     "additional_text": "The last stab gets an Ancestral Boost"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% more damage over time, a little shorter"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemRageThree",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "5 Rage per melee hit, and faster attacks until Rage is full"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHeft",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% higher maximum physical hit"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemRendingDash",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Dash through enemies. Kills give Frenzy Charges, and it finishes off enemies that are almost dead.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "level_interval": [
+      14,
+      100
+     ],
+     "additional_text": "30% more area damage, half the area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      14,
+      65
+     ],
+     "additional_text": "25% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPin",
+     "level_interval": [
+      31,
+      100
+     ],
+     "additional_text": "Hits can pin enemies in place, but not stun them"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% extra physical damage, but half elemental damage"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemHeraldOfBlood",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Always on. Your bleeds hurt more, and enemies you made lose blood explode when they die.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      14,
+      100
+     ],
+     "additional_text": "35% bigger area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutality",
+     "level_interval": [
+      14,
+      100
+     ],
+     "additional_text": "25% extra physical damage, but half elemental damage"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSkewer",
+   "level_interval": [
+    22,
+    65
+   ],
+   "additional_text": "Dash in and stab one target to weaken it. Best right after a Heavy Stun.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemImpalingBlade",
+     "level_interval": [
+      22,
+      65
+     ],
+     "additional_text": "A giant sword bursts from the ground when you hit"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemBloodRage",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Turns all your Rage into Frenzy Charges.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemProfusion",
+     "level_interval": [
+      22,
+      100
+     ],
+     "additional_text": "30% chance for one more charge"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Ready again 40% faster"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemCombatFrenzy",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "Always on. Gives a Frenzy Charge when you pin an enemy, once every few seconds."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemBerserk",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Always on. Rage is stronger, but you slowly lose life."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemSandblast",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Needs full Glory. A spinning disc of sand stays around you and hurts everything close.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemHaemocrystals",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Hitting a bleeding enemy makes crystals that explode. This skill cannot cause bleeding"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Lasts 35% longer"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemErodingSands",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "The sand breaks enemy armour"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPin",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Hits can pin enemies in place, but not stun them"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemGladiatorsProwess",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Spin and hit with both swords. Hold it for Ready Stance. It can give Blood and Sand Stance.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPerpetualCharge",
+     "level_interval": [
+      85,
+      100
+     ],
+     "additional_text": "25% chance to keep each charge you spend"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemOpenWoundTwo",
+     "level_interval": [
+      85,
+      100
+     ],
+     "additional_text": "Bleed lasts longer, and bleeding enemies take 15% more physical damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+     "level_interval": [
+      85,
+      100
+     ],
+     "additional_text": "20% faster attacks"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHaemocrystals",
+     "level_interval": [
+      85,
+      100
+     ],
+     "additional_text": "Hitting a bleeding enemy makes crystals that explode. This skill cannot cause bleeding"
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    4
+   ],
+   "additional_text": "Corroded Longsword. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    5,
+    8
+   ],
+   "additional_text": "Bastard Sword. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    9,
+    15
+   ],
+   "additional_text": "Vampiric Longsword. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    16,
+    22
+   ],
+   "additional_text": "Rippled Longsword. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    23,
+    26
+   ],
+   "additional_text": "Ritual Sword. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    27,
+    32
+   ],
+   "additional_text": "Arced Blade. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    33,
+    36
+   ],
+   "additional_text": "Flourished Longsword. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    37,
+    44
+   ],
+   "additional_text": "Saw Blade. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    45,
+    50
+   ],
+   "additional_text": "Arming Longsword. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    51,
+    57
+   ],
+   "additional_text": "Claymore. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    58,
+    66
+   ],
+   "additional_text": "Regalia Longsword. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    67,
+    72
+   ],
+   "additional_text": "Hungering Longsword. Highest physical damage"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    73,
+    100
+   ],
+   "additional_text": "Greatsword. Highest physical damage"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Armour, life, and \"Armour also applies to Elemental Damage\""
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Life, resistances, and \"Armour also applies to Elemental Damage\""
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Life, mana leech, melee skill levels, physical damage to attacks"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Movement speed first, then life, resistances"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Physical damage to attacks, resistances, mana leech"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Physical damage to attacks, resistances, mana leech"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Melee skill levels, life, Strength"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Life, Strength, resistances"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 2,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Thawing, then Staunching, then Antidote"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+gb path	18
+GS dual                    Greatsword                     P560 C0 crit7.5 | DPS 25385 hit 2214 burst 39852 x18 speed 5.73 crit6.2 bleed 0
++supports Brutality II x1.35, Heavy Swing x1.26, Heft x1.23, Rapid Attacks II x1.20, Close Combat II x1.20 Greatsword                     P560 C0 crit7.5 | DPS 75867 hit 6131 burst 110353 x18 speed 6.19 crit6.2 bleed 0
++75 passives               Greatsword                     P560 C0 crit7.5 | DPS 655158 hit 37354 burst 672371 x18 speed 8.77 crit7.5 bleed 0
+Blazing Arms(3), Guts and Glory(4), Armed to the Teeth(3), Greatsword(6), Sanguinic Corruption(4), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Unerring Impact(3), Combat Prowess(3), Mass Hysteria(4), Cruel Methods(4), Curved Weapon(7), Overwhelm(2), Untouchable(1)
++supports Brutality II x1.31, Heavy Swing x1.22, Heft x1.21, Close Combat II x1.18, Heightened Charges x1.14 Greatsword                     P560 C0 crit7.5 | DPS 659136 hit 39253 burst 883184 x22 speed 8.40 crit7.5 bleed 0
+sec	26.513386
+gb path	18
+AGN2 dual                  Runemastered Vampiric Longsword P0 C152 crit14.5 | DPS 17140 hit 1387 burst 24972 x18 speed 6.18 crit12.0 bleed 0
++supports Elemental Penetration x1.43, Cold Attunement x1.25, Elemental Focus x1.25, Elemental Armament II x1.25, Rapid Attacks II x1.20 Runemastered Vampiric Longsword P0 C152 crit14.5 | DPS 57357 hit 3865 burst 69570 x18 speed 7.42 crit12.0 bleed 0
++75 passives               Runemastered Vampiric Longsword P0 C152 crit14.5 | DPS 449985 hit 21428 burst 385701 x18 speed 10.50 crit14.5 bleed 0
+Blazing Arms(3), Guts and Glory(4), Armed to the Teeth(3), Greatsword(6), Curved Weapon(7), Overwhelm(2), Combat Prowess(3), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Unerring Impact(3), Mass Hysteria(4), Stomped(6), Untouchable(1)
++supports Elemental Penetration x1.43, Inexorable Critical x1.25, Cold Attunement x1.25, Elemental Focus x1.25, Elemental Armament II x1.25 Runemastered Vampiric Longsword P0 C152 crit14.5 | DPS 497542 hit 26822 burst 482790 x18 speed 9.28 crit29.0 bleed 0
+sec	30.226658

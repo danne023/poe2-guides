@@ -1,0 +1,3 @@
+const go={s3:[3,2],s2:[2],s4:[3,2],s5:[2],s6:[3,0],s8:[3,2],s7:[3,0],s0:[3,2],s9:[3,2],s10:[3,0],s12:[2],s13:[3,2],s14:[3,0],s15:[3,2],s18:[3,2],s16:[3,0],s19:[3,0],s20:[3,0],t2:[3,0],t3:[3,0],t4:[3,2],t5:[3,2],t6:[3,2],u2:[3,0],u3:[3,2],u4:[3,1],v1:[3,2],v2:[3,0],v3:[2],v4:[3,2],v5:[3,2]};
+const WHEN={s4:5,s8:11,s7:'Freythorn',s11:'Trial of the Sekhemas',s13:26,s15:33,s17:'The Temple of Chaos',s16:'The Azak Bog',s18:48,s19:52,s20:'Blighted Crypt',t1:70,u1:85};
+const ENDS=[['b','Cluster Trapper','The proven way. Normal gear, nothing special to buy.'],['s','Endless Encore','A new idea from my own numbers. Same skill tree, one special helmet. Not play-tested.']];

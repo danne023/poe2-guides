@@ -1,0 +1,25 @@
+<style>
+#now{background:var(--bone);color:var(--ink);border-radius:18px;overflow:hidden;max-width:760px;margin:auto}
+#now>svg{display:block;width:100%;height:clamp(150px,25vw,210px)}
+#now .bd{padding:20px clamp(18px,4vw,34px) 28px;text-align:center}
+#now .tag{display:inline-block;background:var(--red);color:#fff;border-radius:99px;padding:6px 18px;font-weight:800;font-size:18px;line-height:1.2;margin-top:-41px;position:relative;border:4px solid var(--bone)}
+#now h2{font-size:clamp(33px,5.4vw,48px);margin:10px auto 0;max-width:17em;text-wrap:balance}#now p{font-size:21px;line-height:1.35;margin:9px auto 0;max-width:27em;text-wrap:balance}
+#now .go{display:flex;flex-direction:column;gap:10px;align-items:center;margin-top:20px}#now .big{background:var(--red);color:#fff;min-height:62px;width:min(100%,380px);border-radius:12px;font-weight:800;font-size:23px}
+#now .sm{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:center}#now .sm button{min-height:44px;font-weight:800;font-size:18px;text-decoration:underline;text-underline-offset:4px;color:var(--red)}
+.gift{display:inline-block;margin-top:12px;font-weight:800;background:#ffd9a8;color:var(--ink);border-radius:8px;padding:6px 13px;line-height:1.25}
+#then{max-width:760px;margin:14px auto 0;text-align:center;font-size:18px;color:var(--soft)}#then b{color:var(--bone)}
+#hb{max-width:760px;margin:26px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}#hb button{min-height:60px;border-radius:12px;background:var(--mid);font-weight:800;font-size:18px;line-height:1.2;padding:8px}
+#picks{display:grid;gap:10px;margin-top:18px;text-align:left}#picks button{background:#f3d9c9;border-radius:12px;padding:13px 17px;font-size:18px;line-height:1.35;border:3px solid transparent}#picks button[aria-pressed=true]{border-color:var(--red)}#picks strong{display:block;font:700 27px/1.1 "Grenze Gotisch",serif;margin-bottom:3px}
+#rdy{max-width:760px;margin:12px auto 0}#rb{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:4px 0 12px}#rb i{height:14px;border-radius:3px;background:var(--up)}#rb .on{background:var(--red)}#rb.a1 .on{background:#ffc593}#rb.a2 .on{background:var(--ice)}#rdy p{font-size:19px}#rv{display:block;font-size:22px}
+.tl{list-style:none;margin:0;padding:0}.tl label{display:grid;grid-template-columns:28px 1fr;gap:13px;padding:8px 0;cursor:pointer;min-height:44px;line-height:1.3}.tl input{appearance:none;width:28px;height:28px;margin:0;border:3px solid currentColor;border-radius:5px;cursor:pointer;display:grid;place-items:center}
+.tl input:checked{background:var(--red);border-color:var(--red)}.tl input:checked::after{content:"";width:8px;height:14px;border:solid #fff;border-width:0 4px 4px 0;transform:translateY(-2px) rotate(45deg)}.tl input:checked+span{opacity:.6;text-decoration:line-through}
+#plan{width:min(680px,calc(100vw - 24px))}#plan>div{padding:22px}#plan h3{font-size:34px}#plan details{background:#f3d9c9;border-radius:11px;margin-top:8px;padding:0 15px}#plan summary{cursor:pointer;font-weight:800;font-size:20px;min-height:54px;padding:13px 0}#plan summary em{font-style:normal;font-weight:700;font-size:16px;color:var(--red);margin-left:8px}#plan details[open]{padding-bottom:14px}#plan .cur{outline:4px solid var(--red)}
+#plan .lk{min-height:44px;font-weight:800;text-decoration:underline;color:var(--red)}
+.row{display:flex;flex-wrap:wrap;gap:8px}.lnk{min-height:48px;padding:8px 16px;border-radius:7px;background:#f3d9c9;color:var(--ink);font-weight:800}
+@media(max-width:420px){#now .bd{padding-inline:16px}}
+</style>
+<section id="v0"><div id="now" aria-live="polite"></div><p id="then"></p><div id="mh"></div><button id="miss2" hidden></button>
+<div id="hb"><button id="ck">I’m stuck or dying</button><button id="pb2">Practice my combo</button><button id="fb">Where do I farm?</button><button id="pl">See the whole plan</button></div>
+<details class="fold" id="rdy" hidden><summary>Am I ready for harder maps?</summary><div id="rb" aria-hidden="true"></div><p><b id="rv"></b><span id="rn"></span></p><ul id="rl" class="tl"></ul></details>
+</section>
+<dialog id="plan" aria-label="The whole plan"><div><h3>The whole plan</h3><div id="pls"></div><form method="dialog" style="margin-top:16px"><button class="btn" style="background:var(--ink);color:var(--bone)">Close</button></form></div></dialog>

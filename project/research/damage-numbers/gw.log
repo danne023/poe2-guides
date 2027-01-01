@@ -1,0 +1,43 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+Rare Greatsword x1 | Eviscerate | FINAL 333037 Greatsword                     P560 C0 crit7.5 | DPS 233136 hit 32776 burst 294980 x9 speed 7.11 crit7.5 bleed 99901
+   	Bleed III x1.39, Brutality II x1.31, Heavy Swing x1.25, Heft x1.23, Close Combat II x1.18
+   	Guts and Glory(5), Armed to the Teeth(3), Heavy Weaponry(6), Unerring Impact(3), Curved Weapon(7), Overwhelm(2), Cruel Methods(5), Blazing Arms(5), Mass Hysteria(5), Combat Prowess(4), Greatsword(7), Crimson Assault(6), Perfectly Placed Knife(4), The Frenzied Bear(4), Locked On(4), Prolonged Assault(3)
+Makoto x2 | Eviscerate | FINAL 462177 Cursed Blade                   P650 C0 crit5.0 | DPS 462177 hit 21285 burst 478907 x22 speed 10.86 crit5.0 bleed 0
+   	Brutality II x1.32, Heavy Swing x1.23, Heft x1.20, Close Combat II x1.19, Heightened Charges x1.14
+   	Blazing Arms(3), Guts and Glory(4), Armed to the Teeth(3), Sanguinic Corruption(4), Greatsword(6), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Unerring Impact(3), Combat Prowess(3), Mass Hysteria(4), Cruel Methods(4), Curved Weapon(7), Overwhelm(2), Untouchable(1)
+Sable Edge x2 | Eviscerate | FINAL 739396 Covetous Blade                 P522 C0 crit5.0 | DPS 739396 hit 28510 burst 641466 x22 speed 12.97 crit5.0 bleed 0
+   	Brutality II x1.32, Heavy Swing x1.23, Heft x1.19, Close Combat II x1.18, Heightened Charges x1.14
+   	Blazing Arms(3), Vaal Pact(5), Greatsword(6), Sanguinic Corruption(4), Guts and Glory(4), Armed to the Teeth(3), Readied Recovery(4), Voracious(3), Cruel Methods(4), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Combat Prowess(3), Mass Hysteria(4)
+Redbeak runeforged x2 | Eviscerate | FINAL 321633 Runeforged Shortsword          P228 C0 crit10.0 | DPS 321633 hit 13146 burst 236623 x18 speed 12.23 crit11.5 bleed 0
+   	Brutality II x1.34, Execute III x1.33, Heavy Swing x1.24, Heft x1.19, Close Combat II x1.19
+   	Guts and Glory(5), Armed to the Teeth(3), Blade Flurry(7), Cross Strike(2), Heavy Weaponry(4), Unerring Impact(3), Coated Arms(7), Unexpected Finesse(6), Locked On(7), The Frenzied Bear(6), Prolonged Assault(3), Bond of the Wolf(6), Giantslayer(7), Sand in the Eyes(5), Quick Sand(2)
+Hiltless runeforged x2 (no blood bonus) | Eviscerate | FINAL 183556 Runeforged Arced Blade         P267 C0 crit5.0 | DPS 183556 hit 8181 burst 184065 x22 speed 11.22 crit5.0 bleed 0
+   	Brutality II x1.35, Heavy Swing x1.26, Heft x1.21, Close Combat II x1.19, Heightened Charges x1.14
+   	Blazing Arms(3), Sanguinic Corruption(4), Guts and Glory(4), Armed to the Teeth(3), Greatsword(6), Curved Weapon(7), Overwhelm(2), Combat Prowess(3), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Mass Hysteria(4), Unerring Impact(3), Cruel Methods(4), Untouchable(1)
+Rare Messer x2 | Eviscerate | FINAL 570351 Messer                         P436 C0 crit5.0 | DPS 570351 hit 23746 burst 534282 x22 speed 12.01 crit5.8 bleed 0
+   	Brutality II x1.32, Heavy Swing x1.23, Heft x1.19, Close Combat II x1.19, Heightened Charges x1.14
+   	Guts and Glory(5), Armed to the Teeth(3), Heavy Weaponry(6), Unerring Impact(3), Coated Arms(7), Blade Flurry(5), Cross Strike(2), Unexpected Finesse(6), Prolonged Assault(5), The Frenzied Bear(7), Locked On(4), Short Temper(5), Bond of the Wolf(6), Giantslayer(7), Swift Flight(4)
+Oro x2 | Eviscerate | FINAL 501602 Twilight Longsword             P0 C0 crit5.0 | DPS 501602 hit 22685 burst 408331 x18 speed 11.06 crit5.0 bleed 0
+   	Elemental Penetration x1.42, Elemental Armament II x1.25, Elemental Focus x1.23, Close Combat II x1.18, Fire Attunement x1.15
+   	Blazing Arms(3), Guts and Glory(4), Armed to the Teeth(3), Greatsword(6), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Unerring Impact(3), Combat Prowess(3), Mass Hysteria(4), Curved Weapon(7), Overwhelm(2), Prolonged Assault(5), Untouchable(1), Dispatch Foes(3)
+Oro runeforged x2 | Eviscerate | FINAL 501602 Twilight Longsword             P0 C0 crit5.0 | DPS 501602 hit 22685 burst 408331 x18 speed 11.06 crit5.0 bleed 0
+   	Elemental Penetration x1.42, Elemental Armament II x1.25, Elemental Focus x1.23, Close Combat II x1.18, Fire Attunement x1.15
+   	Blazing Arms(3), Guts and Glory(4), Armed to the Teeth(3), Greatsword(6), Cross Strike(7), Blade Flurry(2), Heavy Weaponry(4), Unerring Impact(3), Combat Prowess(3), Mass Hysteria(4), Curved Weapon(7), Overwhelm(2), Prolonged Assault(5), Untouchable(1), Dispatch Foes(3)

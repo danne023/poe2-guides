@@ -1,0 +1,56 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+R	base	dmg  +0.0%  ehp  +0.0%	pts	112	life	2234	es	2522	ev	6287	physmax	4950	mana	430	nil
+O	20677	Notable	Oath of the Brotherhood	Collect all Remnants in your Presence when Stealth breaks / Remnants you create have 20% increased effect
+O	25226	Normal	Mana Regeneration while Stealthed	20% increased Mana Regeneration rate while in Stealth
+O	12080	Normal	Movement Speed while Stealthed	3% increased Movement Speed while in Stealth
+O	10451	Notable	Teachings of the Brotherhood	-1 second to Energy Shield Recharge Delay when you enter Stealth / 40% increased Mana Regeneration rate while in Stealth
+O	40171	Normal	Mana Regeneration while Stealthed	20% increased Mana Regeneration rate while in Stealth
+O	4346	Normal	Ambush Damage	15% increased Damage with Ambushing Skills
+O	20236	Normal	Movement Speed while Stealthed	3% increased Movement Speed while in Stealth
+O	13724	Notable	Silent Steps	40% increased Critical Damage Bonus with Ambushing Skills / 8% increased Movement Speed while in Stealth
+SP	25809	25809	Socket	Jewel Socket	
+SP	32671	32671	Socket	Jewel Socket	
+SP	38296	38296	Socket	Jewel Socket	
+SP	38296	48974	Notable	Altered Brain Chemistry	40% increased Mana Recovery from Flasks / 10% increased Mana Recovery Rate if you've used a Mana Flask in the past 8 seconds
+SP	38296	63517	Normal	Mana Flask Recovery	25% increased Mana Recovery from Flasks
+SP	38296	53958	Normal	Mana Flask Recovery	25% increased Mana Recovery from Flasks
+R	sorrow crit	dmg +11.8%  ehp  +0.0%	pts	112	life	2234	es	2522	ev	6287	physmax	4950	mana	430	nil
+R	blossom	dmg  +7.3%  ehp  +0.0%	pts	112	life	2234	es	2522	ev	6287	physmax	4950	mana	430	nil
+R	yourface	dmg  +7.0%  ehp  +0.0%	pts	112	life	2234	es	2522	ev	6287	physmax	4950	mana	430	nil
+F	Nimble Hands	5	5
+F	Mindful Awareness	2	7
+F	Shadewalk	2	9
+F	From the Shadows	2	11
+F	Killer Instinct	8	19
+F	Tenfold Attacks	2	21
+F	Stylebender	5	26
+F	Conservative Casting	3	29
+F	Oath of the Brotherhood	3	32
+F	Silent Steps	3	35
+F	A Debt to Darkness	6	41
+F	Honed Blade	10	51
+F	Deceptive Coin	4	55
+F	Spectral Ward	4	59
+F	Deep Trance	6	65
+F	The Soul Meridian	3	68
+R	9sky notables only	dmg -59.6%  ehp -46.4%	pts	68	life	2174	es	1934	ev	4321	physmax	4108	mana	440	nil
+G	Distracted Target(4), Chakra of Thought(4), First Principle of the Hollow(4), Concussive Attack(4), Material Solidification(4), Assassinate(2), Pocket Sand(3), Inner Faith(4), Blinding Strike(5), Agile Succession(4), Disorientation(5)
+R	9sky filled	dmg  -3.1%  ehp  +7.1%	pts	111	life	2234	es	2985	ev	6978	physmax	5413	mana	440	nil

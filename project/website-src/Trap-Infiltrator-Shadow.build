@@ -1,0 +1,1555 @@
+{
+ "name": "Trap Infiltrator Shadow",
+ "author": "PoE2 guides",
+ "link": "https://danne023.github.io/poe2-guides/shadow.html",
+ "description": "Cluster Trapper. The proven way. Normal gear, nothing special to buy. Calculated, not play-tested. The link has the full guide with pictures.",
+ "ascendancy": "Shadow2",
+ "passives": [
+  {
+   "id": "attack_speed25",
+   "level_interval": [
+    2,
+    100
+   ],
+   "additional_text": "Point 1"
+  },
+  {
+   "id": "intelligence3",
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "Point 2: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence4",
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "Point 3: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence5",
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "Point 4: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "shadow_monk_notable1",
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "Point 5: Everything you do is faster"
+  },
+  {
+   "id": "evasion_and_energy_shield26",
+   "level_interval": [
+    7,
+    100
+   ],
+   "additional_text": "Point 6"
+  },
+  {
+   "id": "evasion_and_energy_shield35_",
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "Point 7: More evasion and energy shield"
+  },
+  {
+   "id": "intelligence9",
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "Point 8: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence10",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 9: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity6",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 10: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attack41__",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "Point 11"
+  },
+  {
+   "id": "attack42",
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "Point 12"
+  },
+  {
+   "id": "attack43",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 13"
+  },
+  {
+   "id": "attack45",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 14: More damage"
+  },
+  {
+   "id": "attributes28",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "Point 15: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence7",
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "Point 16: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attributes41",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "Point 17: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity44",
+   "level_interval": [
+    15,
+    100
+   ],
+   "additional_text": "Point 18: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "shadow_traps11_",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "Point 19"
+  },
+  {
+   "id": "shadow_traps7",
+   "level_interval": [
+    17,
+    100
+   ],
+   "additional_text": "Point 20"
+  },
+  {
+   "id": "shadow_traps10",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 21"
+  },
+  {
+   "id": "shadow_traps5",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 22: One more use of every trap"
+  },
+  {
+   "id": "shadow_traps9",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 23"
+  },
+  {
+   "id": "shadow_traps1",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 24: Traps can go off again, and one freeze feeds one more shatter"
+  },
+  {
+   "id": "evasion_and_energy_shield17",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "Point 25"
+  },
+  {
+   "id": "evasion_and_energy_shield15",
+   "level_interval": [
+    19,
+    100
+   ],
+   "additional_text": "Point 26: Harder to hit, and you move faster"
+  },
+  {
+   "id": "criticals43_",
+   "level_interval": [
+    20,
+    100
+   ],
+   "additional_text": "Point 27"
+  },
+  {
+   "id": "criticals42",
+   "level_interval": [
+    21,
+    100
+   ],
+   "additional_text": "Point 28"
+  },
+  {
+   "id": "criticals38_",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Point 29: Bigger critical hits"
+  },
+  {
+   "id": "attack25",
+   "level_interval": [
+    23,
+    100
+   ],
+   "additional_text": "Point 30"
+  },
+  {
+   "id": "attack_speed5",
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "Point 31"
+  },
+  {
+   "id": "attack_speed30",
+   "level_interval": [
+    25,
+    100
+   ],
+   "additional_text": "Point 32: You throw faster, +10 Strength"
+  },
+  {
+   "id": "attack24",
+   "level_interval": [
+    26,
+    100
+   ],
+   "additional_text": "Point 33"
+  },
+  {
+   "id": "attack27",
+   "level_interval": [
+    27,
+    100
+   ],
+   "additional_text": "Point 34: A lot more damage at full life"
+  },
+  {
+   "id": "intelligence25",
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "Point 35: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity9",
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "Point 36: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "evasion_and_energy_shield5",
+   "level_interval": [
+    30,
+    100
+   ],
+   "additional_text": "Point 37"
+  },
+  {
+   "id": "evasion_and_energy_shield8",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 38"
+  },
+  {
+   "id": "evasion_and_energy_shield22",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 39"
+  },
+  {
+   "id": "evasion_and_energy_shield11",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 40: Your body armour also gives energy shield"
+  },
+  {
+   "id": "dexterity7",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 41: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "intelligence67",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Point 42: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "trap3_",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "Point 43"
+  },
+  {
+   "id": "trap2",
+   "level_interval": [
+    33,
+    100
+   ],
+   "additional_text": "Point 44"
+  },
+  {
+   "id": "trap1",
+   "level_interval": [
+    34,
+    100
+   ],
+   "additional_text": "Point 45"
+  },
+  {
+   "id": "trap18",
+   "level_interval": [
+    35,
+    100
+   ],
+   "additional_text": "Point 46: Traps go off sooner, bigger critical hits"
+  },
+  {
+   "id": "trap11",
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "Point 47"
+  },
+  {
+   "id": "trap10",
+   "level_interval": [
+    37,
+    100
+   ],
+   "additional_text": "Point 48"
+  },
+  {
+   "id": "trap13",
+   "level_interval": [
+    38,
+    100
+   ],
+   "additional_text": "Point 49: +1 level for all traps, and one more on the ground"
+  },
+  {
+   "id": "dexterity46",
+   "level_interval": [
+    39,
+    100
+   ],
+   "additional_text": "Point 50: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "shadow_traps22__",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "Point 51"
+  },
+  {
+   "id": "shadow_traps21",
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "Point 52"
+  },
+  {
+   "id": "shadow_traps20",
+   "level_interval": [
+    42,
+    100
+   ],
+   "additional_text": "Point 53"
+  },
+  {
+   "id": "shadow_traps3",
+   "level_interval": [
+    43,
+    100
+   ],
+   "additional_text": "Point 54: Traps set off from hiding hit harder"
+  },
+  {
+   "id": "trap5",
+   "level_interval": [
+    44,
+    100
+   ],
+   "additional_text": "Point 55"
+  },
+  {
+   "id": "trap6",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 56"
+  },
+  {
+   "id": "trap17",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 57: Traps set off from hiding can go off again"
+  },
+  {
+   "id": "attributes12",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 58: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "shadow_impale11",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 59"
+  },
+  {
+   "id": "shadow_impale14",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "Point 60"
+  },
+  {
+   "id": "shadow_impale16",
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "Point 61"
+  },
+  {
+   "id": "shadow_impale17_",
+   "level_interval": [
+    47,
+    100
+   ],
+   "additional_text": "Point 62"
+  },
+  {
+   "id": "shadow_impale2",
+   "level_interval": [
+    48,
+    100
+   ],
+   "additional_text": "Point 63: Five more pieces of metal can stick in an enemy"
+  },
+  {
+   "id": "shadow_impale20",
+   "level_interval": [
+    49,
+    100
+   ],
+   "additional_text": "Point 64"
+  },
+  {
+   "id": "shadow_impale21",
+   "level_interval": [
+    50,
+    100
+   ],
+   "additional_text": "Point 65"
+  },
+  {
+   "id": "shadow_impale22",
+   "level_interval": [
+    51,
+    100
+   ],
+   "additional_text": "Point 66"
+  },
+  {
+   "id": "shadow_impale5__",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Point 67: Metal you pull out hurts more"
+  },
+  {
+   "id": "dexterity47",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 68: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attributes11",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 69: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity48",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 70: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attributes34",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 71: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attributes27",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "Point 72: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attributes26",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Point 73: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attack18",
+   "level_interval": [
+    55,
+    100
+   ],
+   "additional_text": "Point 74"
+  },
+  {
+   "id": "mana_leech2",
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "Point 75"
+  },
+  {
+   "id": "accuracy30",
+   "level_interval": [
+    57,
+    100
+   ],
+   "additional_text": "Point 76: Much more damage to rare enemies and bosses"
+  },
+  {
+   "id": "attack8",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Point 77"
+  },
+  {
+   "id": "mana_leech19",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 78"
+  },
+  {
+   "id": "dexterity5",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 79: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "dexterity10",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 80: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "shadow_impale7",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 81"
+  },
+  {
+   "id": "shadow_impale8",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "Point 82"
+  },
+  {
+   "id": "shadow_impale1",
+   "level_interval": [
+    60,
+    100
+   ],
+   "additional_text": "Point 83: Pulls out more metal"
+  },
+  {
+   "id": "chaos8",
+   "level_interval": [
+    61,
+    100
+   ],
+   "additional_text": "Point 84"
+  },
+  {
+   "id": "chaos6",
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "Point 85"
+  },
+  {
+   "id": "chaos35",
+   "level_interval": [
+    63,
+    100
+   ],
+   "additional_text": "Point 86: More physical damage, +10 Strength"
+  },
+  {
+   "id": "physical47",
+   "level_interval": [
+    64,
+    100
+   ],
+   "additional_text": "Point 87"
+  },
+  {
+   "id": "physical46",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "Point 88"
+  },
+  {
+   "id": "physical49",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Point 89"
+  },
+  {
+   "id": "physical40",
+   "level_interval": [
+    67,
+    100
+   ],
+   "additional_text": "Point 90: Extra physical damage"
+  },
+  {
+   "id": "unarmed1",
+   "level_interval": [
+    68,
+    100
+   ],
+   "additional_text": "Point 91"
+  },
+  {
+   "id": "unarmed3",
+   "level_interval": [
+    69,
+    100
+   ],
+   "additional_text": "Point 92"
+  },
+  {
+   "id": "unarmed4_",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Point 93"
+  },
+  {
+   "id": "unarmed5",
+   "level_interval": [
+    71,
+    100
+   ],
+   "additional_text": "Point 94: More damage"
+  },
+  {
+   "id": "evasion_and_energy_shield33",
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "Point 95"
+  },
+  {
+   "id": "evasion_and_energy_shield32",
+   "level_interval": [
+    73,
+    100
+   ],
+   "additional_text": "Point 96"
+  },
+  {
+   "id": "evasion_and_energy_shield31",
+   "level_interval": [
+    74,
+    100
+   ],
+   "additional_text": "Point 97: More evasion, energy shield and resistance"
+  },
+  {
+   "id": "criticals11",
+   "level_interval": [
+    75,
+    100
+   ],
+   "additional_text": "Point 98"
+  },
+  {
+   "id": "criticals3",
+   "level_interval": [
+    76,
+    100
+   ],
+   "additional_text": "Point 99: More critical hits, and kills give mana"
+  },
+  {
+   "id": "dexterity11",
+   "level_interval": [
+    77,
+    100
+   ],
+   "additional_text": "Point 100: Choose Dexterity or Intelligence, whichever is lower"
+  },
+  {
+   "id": "attack13_",
+   "level_interval": [
+    78,
+    100
+   ],
+   "additional_text": "Point 101"
+  },
+  {
+   "id": "attack14",
+   "level_interval": [
+    79,
+    100
+   ],
+   "additional_text": "Point 102"
+  },
+  {
+   "id": "attack16",
+   "level_interval": [
+    80,
+    100
+   ],
+   "additional_text": "Point 103: More damage, and Blind works better"
+  },
+  {
+   "id": "evasion_and_energy_shield16",
+   "level_interval": [
+    81,
+    100
+   ],
+   "additional_text": "Point 104"
+  },
+  {
+   "id": "evasion_and_energy_shield10",
+   "level_interval": [
+    82,
+    100
+   ],
+   "additional_text": "Point 105"
+  },
+  {
+   "id": "evasion_and_energy_shield9_",
+   "level_interval": [
+    83,
+    100
+   ],
+   "additional_text": "Point 106"
+  },
+  {
+   "id": "evasion_and_energy_shield14",
+   "level_interval": [
+    84,
+    100
+   ],
+   "additional_text": "Point 107: A lot more evasion"
+  },
+  {
+   "id": "AscendancyShadow2Small5_",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Cooldown Recovery Rate"
+  },
+  {
+   "id": "AscendancyShadow2Notable6",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "Expert Planning"
+  },
+  {
+   "id": "AscendancyShadow2Small2",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Hazard Damage"
+  },
+  {
+   "id": "AscendancyShadow2Notable2",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Target: The Lord's Labyrinth"
+  },
+  {
+   "id": "AscendancyShadow2Small1",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Impale Effect"
+  },
+  {
+   "id": "AscendancyShadow2Notable1_",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Target: Maligaro's Workshop"
+  },
+  {
+   "id": "AscendancyShadow2Small6",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Blind Effect"
+  },
+  {
+   "id": "AscendancyShadow2Notable5",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "Stolen Sight"
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemShroud",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Dash away and vanish. Enemies lose you, and every trap gets one use back. Leaves a copy of you behind.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemConceal",
+     "level_interval": [
+      1,
+      100
+     ],
+     "additional_text": "10 Darkness each time you vanish. Darkness makes hits from hiding stronger"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Ready again 40% faster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBeguilingShades",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Your copy keeps enemies from finding you a little longer"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemFreezingTrap",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Bursts into ice and freezes enemies. It also pulls out metal stuck in them for more damage.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIceBite",
+     "level_interval": [
+      1,
+      65
+     ],
+     "additional_text": "After a freeze, 25% extra cold damage for 6 seconds"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+     "level_interval": [
+      6,
+      65
+     ],
+     "additional_text": "20% more elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemGlaciation",
+     "level_interval": [
+      16,
+      65
+     ],
+     "additional_text": "Freezes 50% faster"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemRearmTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "35% chance that the trap goes off again"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "20% faster to throw"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemExcision",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Pulls out one more piece of metal"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "25% more elemental damage"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemShrapnelTrap",
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Comes free with every trap weapon. Sticks pieces of metal in enemies.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemRearm",
+     "level_interval": [
+      1,
+      65
+     ],
+     "additional_text": "25% chance that the trap goes off again"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      33,
+      100
+     ],
+     "additional_text": "45% bigger area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      31,
+      100
+     ],
+     "additional_text": "30% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemRearmTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "35% chance that the trap goes off again"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemHeft",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% higher maximum physical hit"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEtherealKnives",
+   "level_interval": [
+    1,
+    15
+   ],
+   "additional_text": "Throw a fan of knives that stick in enemies. From hiding it does not reveal you."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemConcussiveTrap",
+   "level_interval": [
+    6,
+    65
+   ],
+   "additional_text": "Shatters frozen enemies for huge damage. Almost no damage if they are not frozen.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "level_interval": [
+      6,
+      65
+     ],
+     "additional_text": "30% more area damage, half the area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+     "level_interval": [
+      6,
+      65
+     ],
+     "additional_text": "20% more elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      16,
+      65
+     ],
+     "additional_text": "35% bigger area"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemHeraldOfIce",
+   "level_interval": [
+    11,
+    65
+   ],
+   "additional_text": "Always on. Frozen enemies you shatter explode and hit the others.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "level_interval": [
+      11,
+      65
+     ],
+     "additional_text": "35% bigger area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+     "level_interval": [
+      16,
+      65
+     ],
+     "additional_text": "20% more elemental damage"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemFreezingMark",
+   "level_interval": [
+    22,
+    65
+   ],
+   "additional_text": "Marks one enemy so it freezes sooner. When it freezes, you deal extra cold damage."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemAscendancyDartTraps",
+   "level_interval": [
+    38,
+    100
+   ],
+   "additional_text": "By itself: every trap that goes off also shoots poison darts.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemChainTwo",
+     "level_interval": [
+      38,
+      65
+     ],
+     "additional_text": "Darts jump to 2 more enemies"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBurstingPlague",
+     "level_interval": [
+      38,
+      65
+     ],
+     "additional_text": "Poisoned enemies explode when they die"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemCorrosion",
+     "level_interval": [
+      38,
+      100
+     ],
+     "additional_text": "Poison also breaks armour"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "30% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemLivingLightningTwo",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Hits with lightning damage send out small lightning bolts"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemChainThree",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Darts jump to 2 more enemies and lose less damage"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemScrapCollector",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "Always on. Your traps drop scraps. Walk over them for more trap uses.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemDissipateTwo",
+     "level_interval": [
+      40,
+      100
+     ],
+     "additional_text": "Pick up scraps from 60% further away"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemClusterTrap",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "Throws out 15 small bombs that also stick metal in enemies. Your boss killer. Costs a lot of mana.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "level_interval": [
+      52,
+      100
+     ],
+     "additional_text": "45% bigger area"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+     "level_interval": [
+      52,
+      100
+     ],
+     "additional_text": "30% extra physical damage, but half elemental damage"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemRearmTwo",
+     "level_interval": [
+      55,
+      100
+     ],
+     "additional_text": "35% chance that the trap goes off again"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "level_interval": [
+      52,
+      100
+     ],
+     "additional_text": "Costs 40% less mana"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemExpedite",
+     "level_interval": [
+      66,
+      100
+     ],
+     "additional_text": "Bombs go off 40% sooner"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemGhostDance",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "Always on. When you get hit, you get energy shield back.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "level_interval": [
+      58,
+      100
+     ],
+     "additional_text": "Ready again 40% faster"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemDetonate",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "Sets off all your traps, in the order you threw them. From hiding, they hit harder."
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWindDancer",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "Always on. You are harder to hit until something hits you."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemContingencyPlan",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "For 6 seconds you can have more traps on the ground and they refill faster. Long wait before you can use it again.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "level_interval": [
+      85,
+      100
+     ],
+     "additional_text": "Ready again 40% faster"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "level_interval": [
+      85,
+      100
+     ],
+     "additional_text": "Lasts 35% longer"
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    4
+   ],
+   "additional_text": "Basket Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    5,
+    10
+   ],
+   "additional_text": "Clay Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    11,
+    15
+   ],
+   "additional_text": "Clamping Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    16,
+    25
+   ],
+   "additional_text": "Urn Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    26,
+    32
+   ],
+   "additional_text": "Bladed Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    33,
+    47
+   ],
+   "additional_text": "Spike Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    48,
+    56
+   ],
+   "additional_text": "Lead Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    57,
+    71
+   ],
+   "additional_text": "Clockwork Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    72,
+    73
+   ],
+   "additional_text": "Amphora Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    74,
+    76
+   ],
+   "additional_text": "Lethal Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    77,
+    100
+   ],
+   "additional_text": "Heavy Trap. Highest physical damage, then trap skill levels"
+  },
+  {
+   "inventory_id": "Weapon2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "A dagger. Shroud only works with it"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Evasion, energy shield and life"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Evasion, energy shield, life, resistances"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Physical damage to attacks, life, resistances"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Movement speed first, then life, resistances"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Physical damage to attacks, resistances, mana leech"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Physical damage to attacks, resistances, mana leech"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Trap skill levels, life, Dexterity and Intelligence"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Life, Strength for your red gems, resistances"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 2,
+   "slot_y": 0,
+   "level_interval": [
+    1,
+    100
+   ],
+   "additional_text": "Thawing, then Staunching, then Antidote"
+  }
+ ]
+}

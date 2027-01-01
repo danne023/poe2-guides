@@ -1,0 +1,21 @@
+<style>
+#pcard{background:var(--bone);color:var(--ink);border-radius:14px;padding:17px 20px 19px}#pcard small{display:block;font-weight:800;font-size:17px;color:var(--red)}#pcard h3{font-size:clamp(31px,4.4vw,42px);margin:3px 0 4px}#pcard p{font-size:20px;line-height:1.35}#pcard .way{display:flex;gap:14px;align-items:center;margin-top:12px;font-weight:700}#pcard .way svg{flex:0 0 48px;width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;padding:9px}
+#pcard .row{margin-top:16px}#pcard .btn{background:var(--red);color:#fff}#pcard .lnk{min-height:48px;padding:8px 16px;border-radius:7px;background:#f3d9c9;font-weight:800}#pcard .btn[aria-pressed=false]{background:#f3d9c9;color:var(--ink)}
+#pkind{margin-bottom:12px}#pmap{position:relative;margin:16px 0 0;border-radius:14px;overflow:hidden;background:#120508}
+#map{display:block;width:100%;height:clamp(380px,62vh,620px);touch-action:none;cursor:grab;user-select:none}#map:active{cursor:grabbing}
+#pz{position:absolute;right:10px;top:10px;display:grid;gap:8px}#pz button{width:48px;height:48px;border-radius:9px;background:var(--bone);color:var(--ink);font-size:27px;font-weight:800;line-height:1}
+#pb{display:flex;flex-wrap:wrap;gap:8px;padding:10px;background:var(--mid)}#pb button{min-height:44px;padding:6px 15px;border-radius:8px;background:var(--up);font-weight:700}#pb button[aria-pressed=true]{background:var(--ice);color:var(--ink)}
+#pkey{display:flex;flex-wrap:wrap;gap:6px 20px;padding:0 14px 12px;background:var(--mid);font-size:16px}#pkey span{display:flex;align-items:center;gap:7px}#pkey i{width:16px;height:16px;border-radius:50%}
+#pinfo{margin-top:12px;font-size:18px}#ptip{margin-top:16px;background:var(--mid);border-radius:12px;padding:14px 18px}#ptip b{display:block;font-size:20px}#ptip p+b{margin-top:12px}
+#legs{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px}#legs button{width:100%;display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;text-align:left;background:var(--mid);border-radius:10px;padding:10px 14px;line-height:1.25;min-height:54px}#legs b{display:block;font-weight:800;font-size:19px}#legs i{font-style:normal;width:32px;height:32px;border-radius:50%;background:var(--ice);color:var(--ink);font-weight:800;text-align:center;line-height:32px}#legs .dn{opacity:.6}#legs .dn i{background:var(--red);color:#fff}#legs em{font-style:normal;font-weight:800}
+@media(min-width:900px){#pw{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:18px;align-items:start}#pmap{margin-top:0}}
+@keyframes pu{50%{opacity:.25}}.pu{animation:pu 1.3s infinite}
+</style>
+<div id="g1" hidden><h2 id="ph">Your next passive point</h2><div class="seg" id="pkind" style="margin-top:12px"></div>
+<div id="pw"><div id="pcard" aria-live="polite"></div>
+<div id="pmap"><svg id="map" role="img" aria-label="Your part of the passive tree. The next point is flashing."></svg><div id="pz"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">&minus;</button></div>
+<div id="pb"><button id="pgo">Next point</button><button id="pall">Whole route</button><button id="pmk" aria-pressed="false">Mark my points</button></div>
+<div id="pkey"></div></div></div>
+<p id="pinfo"></p>
+<div id="ptip"></div>
+<h2 style="margin-top:30px">Where this is going</h2><ol id="legs"></ol></div>

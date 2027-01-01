@@ -1,0 +1,81 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Uniques loaded
+Rares loaded
+Startup time: 0 ms
+ZG	CLU	Nimble Hands	5	5
+ZG	CLU	Mindful Awareness	2	7
+ZG	CLU	Concussive Attack	7	14
+ZG	CLU	Engineering Enigma	8	22
+ZG	CLU	Specialty Sapper	2	24
+ZG	CLU	Shimmering	2	26
+ZG	CLU	Moment of Truth	3	29
+ZG	CLU	Tenfold Attacks	3	32
+ZG	CLU	Killer Instinct	2	34
+ZG	CLU	Spectral Ward	6	40
+ZG	CLU	Clever Construction	9	49
+ZG	CLU	Explosives Expert	0	49
+ZG	CLU	Prospero's Pact	5	54
+ZG	CLU	Devastating Devices	3	57
+ZG	CLU	Vivisection	6	63
+ZG	CLU	Torturer's Thrill	4	67
+ZG	CLU	Honed Blade	9	76
+ZG	CLU	Shuriken	2	78
+ZG	CLU	Lasting Anguish	5	83
+ZG	CLU	Material Solidification	4	87
+Z	CLU forced	avg	1674	crit	18.9	cm	3.4	hit%	100	life	2030	es	1536	eva	4164	ehp	6772	spd	2.065
+Z	CLU	greedy	Stylebender(3), Chakra of Impact(4), First Principle of the Hollow(3), Assassinate(2), Blinding Strike(4), Immaterial(4)
+Z	CLU final 107	avg	2619	crit	18.9	cm	3.75	hit%	100	life	2060	es	2104	eva	5552	ehp	9362	spd	2.065
+ZIDS	CLU	8975 53960 17548 57821 27910 15343 10364 38676 47976 17101 26034 53150 7294 25971 30808 39307 46782 62841 8644 19156 32443 8246 31288 50635 14262 21746 18357 37691 12761 53698 25362 20916 15775 34168 60239 29474 49356 42805 3640 722 17724 39192 57230 52695 43691 33964 62984 36499 63659 36931 17367 45012 37026 56453 49652 34912 12398 63365 41017 9609 14267 37742 4157 56838 64462 64295 24958 36352 31755 58389 53938 17246 9050 49220 21486 55342 13419 17088 16109 17248 56045 18286 630 20380 62496 4664 43938 37688 53287 27513 27417 61196 30643 16387 53941 34324 15671 11604 51741 60138 50359 12249 24647 59538 21336 31765 55114
+ZG2	CLU	Stylebender	60138	Hits Break 30% increased Armour on targets with Ailments / +10 to Strength / 25% increased Physical Damage
+ZG2	CLU	Chakra of Impact	25362	20% increased Attack Damage / Skills deal 8% increased Damage per Combo consumed, up to 40%
+ZG2	CLU	First Principle of the Hollow	49356	20% increased Evasion Rating / 20% increased maximum Energy Shield / +5% to Cold Resistance / +5% to Lightning Resistance
+ZG2	CLU	Assassinate	34168	10% increased Critical Hit Chance against targets that are on Low Life / 20% increased Critical Damage Bonus / Recover 10 Mana when you Kill an Enemy with a Critical Hit
+ZG2	CLU	Blinding Strike	20916	10% increased Stun Buildup / 20% increased Attack Damage / 10% increased Blind Effect
+ZG2	CLU	Immaterial	19156	50% increased Evasion Rating if Energy Shield Recharge has started in the past 2 seconds / 30% increased Evasion Rating while you have Energy Shield
+Z	CLU trap	avg	9908	crit	18.9	cm	3.75	hit%	100	life	2060	es	2104	eva	5552	ehp	9362	spd	2.065
+ZG	ENC	Nimble Hands	5	5
+ZG	ENC	Mindful Awareness	2	7
+ZG	ENC	Concussive Attack	7	14
+ZG	ENC	Engineering Enigma	8	22
+ZG	ENC	Specialty Sapper	2	24
+ZG	ENC	Shimmering	2	26
+ZG	ENC	Moment of Truth	3	29
+ZG	ENC	Tenfold Attacks	3	32
+ZG	ENC	Killer Instinct	2	34
+ZG	ENC	Spectral Ward	6	40
+ZG	ENC	Clever Construction	9	49
+ZG	ENC	Explosives Expert	0	49
+ZG	ENC	Prospero's Pact	5	54
+ZG	ENC	Devastating Devices	3	57
+ZG	ENC	Vivisection	6	63
+ZG	ENC	Torturer's Thrill	4	67
+ZG	ENC	Honed Blade	9	76
+ZG	ENC	Shuriken	2	78
+ZG	ENC	Lasting Anguish	5	83
+Z	ENC forced	avg	1428	crit	18.9	cm	3.4	hit%	100	life	2030	es	1536	eva	4164	ehp	6772	spd	2.065
+Z	ENC	greedy	Stylebender(3), Material Solidification(4), Chakra of Impact(4), First Principle of the Hollow(3), Assassinate(2), Blinding Strike(4), Immaterial(4)
+Z	ENC final 107	avg	2619	crit	18.9	cm	3.75	hit%	100	life	2060	es	2104	eva	5552	ehp	9362	spd	2.065
+ZIDS	ENC	8975 53960 17548 57821 27910 15343 10364 38676 47976 17101 26034 53150 57230 25971 30808 49652 46782 62841 8644 19156 32443 8246 31288 50635 14262 21746 18357 37691 12761 53698 25362 20916 15775 34168 60239 29474 49356 42805 3640 722 17724 39192 7294 39307 43691 33964 62984 36499 37026 36931 17367 45012 52695 56453 63659 34912 12398 63365 41017 9609 14267 37742 4157 56838 64462 64295 24958 36352 31755 58389 53938 17246 9050 49220 21486 55342 13419 17088 16109 17248 56045 18286 630 20380 62496 4664 43938 37688 53287 27513 27417 61196 30643 16387 53941 34324 15671 11604 51741 60138 50359 12249 24647 59538 21336 31765 55114
+ZG2	ENC	Stylebender	60138	Hits Break 30% increased Armour on targets with Ailments / +10 to Strength / 25% increased Physical Damage
+ZG2	ENC	Material Solidification	27513	Gain 8% of Damage as Extra Physical Damage / 15% increased effect of Fully Broken Armour
+ZG2	ENC	Chakra of Impact	25362	20% increased Attack Damage / Skills deal 8% increased Damage per Combo consumed, up to 40%
+ZG2	ENC	First Principle of the Hollow	49356	20% increased Evasion Rating / 20% increased maximum Energy Shield / +5% to Cold Resistance / +5% to Lightning Resistance
+ZG2	ENC	Assassinate	34168	10% increased Critical Hit Chance against targets that are on Low Life / 20% increased Critical Damage Bonus / Recover 10 Mana when you Kill an Enemy with a Critical Hit
+ZG2	ENC	Blinding Strike	20916	10% increased Stun Buildup / 20% increased Attack Damage / 10% increased Blind Effect
+ZG2	ENC	Immaterial	19156	50% increased Evasion Rating if Energy Shield Recharge has started in the past 2 seconds / 30% increased Evasion Rating while you have Energy Shield
+Z	ENC trap	avg	9908	crit	18.9	cm	3.75	hit%	100	life	2060	es	2104	eva	5552	ehp	9362	spd	2.065

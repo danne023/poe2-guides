@@ -1,0 +1,24 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+start                                        pts 64 | DPS 388465 | life 2507 armour 10361 res 75/70/60/20 EHP 10025 | str 281 dex 66 frenzy 3 crit 5 hit% 95
+w=1.3                                        pts 108 | DPS 918189 | life 2537 armour 17438 res 75/75/65/20 EHP 14088 | str 311 dex 76 frenzy 3 crit 5 hit% 100
+  	Backup Plan(2), Smash(4), Curved Weapon(1), Shockproof(4), Voracious(3), Cruel Methods(3), Blazing Arms(3), Blade Flurry(5), Heavy Weaponry(4), Saqawal's Talon(3), Saqawal's Hide(1), Combat Prowess(3), Greatsword(6), Cross Strike(2)
+cost	323	leech	449.81973986389	cycle s	1.1958715771032	burst s	0.92764378478664
+IDS	23797 46060 42981 34747 6529 62237 4377 45488 1221 29997 30636 57292 37084 151 24753 35743 59281 58815 41512 17686 58528 14091 57774 41147 58109 43575 47893 50273 2394 43461 25990 25753 23993 45363 5710 31370 32448 3131 44419 13708 36170 53853 10048 29788

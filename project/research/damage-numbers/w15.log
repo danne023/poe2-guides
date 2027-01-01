@@ -1,0 +1,34 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+R	Vaal Guard	attack speed only	per 27177 army 253656	spd	0.5941770647653	cd	1.683	hit	45655	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	ring	per 33014 army 308130	spd	0.72150072150072	cd	1.386	hit	45655	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	ring+as	per 33014 army 308130	spd	0.72150072150072	cd	1.386	hit	45655	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	ring21	per 32245 army 300949	spd	0.70472163495419	cd	1.419	hit	45655	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	bundle1	per 38429 army 372548	spd	0.72150072150072	cd	1.386	hit	53124	spirit	36	349	ES	8600	EHP	23870	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	bundle1 no idol	per 36049 army 349471	spd	0.72150072150072	cd	1.386	hit	49841	spirit	36	349	ES	8600	EHP	23870	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	bundle2	per 44853 army 434825	spd	0.84175084175084	cd	1.188	hit	53124	spirit	36	349	ES	8600	EHP	23870	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Plague Harvester	fast+as	per 13539 army 74578	spd	0.9002849002849	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	fast+as+bundle	per 16205 army 92712	spd	0.92307692307692	cd	nil	hit	17555	spirit	61	349	ES	8600	EHP	23870	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	old+bundle	per 15113 army 86469	spd	0.64387464387464	cd	nil	hit	23472	spirit	61	349	ES	8600	EHP	23870	mlife	28533	mv	1.2	lvl	Basic Attack
+SO	28544	Socket	Jewel Socket
+PC	54814	Notable	Profane Commander	30% increased Presence Area of Effect / 4% increased Spirit
+PC	59498	Normal	Presence Area	20% increased Presence Area of Effect
+PC	53675	Normal	Presence Area	15% increased Presence Area of Effect
+PTS	110

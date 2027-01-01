@@ -1,0 +1,33 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Uniques loaded
+Rares loaded
+Startup time: 0 ms
+R	Vaal Guard	base	per 27177 army 253656	spd	0.5941770647653	cd	1.683	hit	45655	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	ring cdr 25 x1	per 33014 army 308130	spd	0.72150072150072	cd	1.386	hit	45655	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	ring cdr 25 x2	per 34168 army 318902	spd	0.74666666666667	cd	1.188	hit	45655	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	warlord	per 29135 army 271929	spd	0.5941770647653	cd	1.683	hit	48938	spirit	36	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	jewel	per 27716 army 258682	spd	0.5941770647653	cd	1.683	hit	46558	spirit	36	336	ES	8600	EHP	23870	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	ralakesh	per 27177 army 268577	spd	0.5941770647653	cd	1.683	hit	45655	spirit	34	336	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	profane	per 27177 army 263471	spd	0.5941770647653	cd	1.683	hit	45655	spirit	36	349	ES	8348	EHP	23106	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	warlord+primate+jewel+profane	per 31633 army 306666	spd	0.5941770647653	cd	1.683	hit	53124	spirit	36	349	ES	8600	EHP	23870	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Vaal Guard	all+2 rings	per 41197 army 399386	spd	0.77333333333333	cd	1.188	hit	53124	spirit	36	349	ES	8600	EHP	23870	mlife	14267	mv	1.2	lvl	Explosive Grenade
+R	Plague Harvester	base	per 12621 army 69517	spd	0.62678062678063	cd	nil	hit	20135	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	fast	per 12168 army 67026	spd	0.80911680911681	cd	nil	hit	15039	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	fast no brut	per 11377 army 62665	spd	0.72934472934473	cd	nil	hit	15598	spirit	61	336	ES	8348	EHP	23106	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	fast+sceptre16+jewel	per 14162 army 78008	spd	0.92307692307692	cd	nil	hit	15342	spirit	61	336	ES	8600	EHP	23870	mlife	28533	mv	1.2	lvl	Basic Attack
+R	Plague Harvester	fast+all	per 16205 army 92712	spd	0.92307692307692	cd	nil	hit	17555	spirit	61	349	ES	8600	EHP	23870	mlife	28533	mv	1.2	lvl	Basic Attack

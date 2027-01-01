@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explosive bleed Duelist</title>
+<meta name="claude:search" content="Step-by-step Path of Exile 2 Duelist build guide for an Explosive Bleed character, level 17 to endgame. Set your level, answer a short character check to learn what to fix first, see the next task and what unlocks soon, search anything, or tap a game word for its meaning. Picture tabs show an animated fight with the button combo, gem sockets, a passive tree route map, a gear figure with sword comparer and resistance tracker, boss tips and quick fixes. Dark blood-red arena look. Also called a leveling guide or build walkthrough.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Grenze+Gotisch:wght@600;700&display=swap">
+<style>
+:root{--red:#a3152a;--deep:#1c090d;--mid:#32121a;--up:#4a1c27;--bone:#fff1e4;--soft:#e6c9be;--ice:#bdeefb;--ink:#22090e;--steel:#c3ced3}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;color-scheme:dark;background:var(--deep);color:var(--bone);font:500 18px/1.42 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Grenze Gotisch",Georgia,serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5.4vw,50px)}h2{font-size:clamp(29px,4.4vw,40px)}h3{font-size:27px}
+p{margin:0}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+.band{padding:clamp(20px,3.4vw,40px) max(5vw,16px)}.in{max-width:1060px;margin:auto}
+.btn{min-height:48px;padding:8px 20px;border-radius:7px;background:var(--bone);color:var(--ink);font-weight:800;font-size:18px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg button{min-height:44px;padding:6px 16px;border-radius:7px;background:var(--up);font-weight:700}
+.seg button[aria-pressed=true]{background:var(--bone);color:var(--ink)}
+.ic{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:relative;background:linear-gradient(#c62a35,#8f1425);overflow:hidden;padding-bottom:26px!important}
+#sky{position:absolute;inset:0;width:100%;height:100%}
+header .in{position:relative}
+#lvl{display:flex;align-items:center;gap:7px;margin-top:10px;font-weight:800;font-size:21px}#lvl label{margin-right:5px}
+#lvl button{width:46px;height:46px;border-radius:50%;background:var(--bone);color:var(--ink);font-size:28px;font-weight:800;line-height:1}
+#lvl input{width:70px;height:46px;border:3px solid var(--bone);border-radius:8px;background:var(--ink);color:var(--bone);text-align:center;font:800 24px "Alegreya Sans",sans-serif;appearance:textfield}#lvl input::-webkit-inner-spin-button{display:none}
+@media(max-width:600px){#sky circle{display:none}#sword{margin-top:46px!important}#you{top:-19px!important}}
+#ck{margin-top:12px;color:var(--red)}@media(min-width:601px){header .in{--c:1}#ck{position:absolute;left:300px;top:clamp(46px,6.4vw,66px);margin:0}}
+#you{position:absolute;top:-6%;transform:translate(-50%,-50%);background:var(--ice);color:var(--ink);font-weight:800;font-size:16px;line-height:1;padding:6px 10px;border-radius:6px;transition:left .4s}#you::after{content:"";position:absolute;left:calc(50% - 7px);top:100%;border:7px solid transparent;border-top-color:var(--ice);border-bottom:0}
+#sword{position:relative;margin-top:clamp(30px,4vw,50px)}
+#sword svg{display:block;width:100%;height:auto;overflow:visible}
+#fill{transition:width .5s}
+#marks button{position:absolute;top:50%;width:clamp(44px,7vw,68px);height:clamp(44px,7vw,68px);transform:translate(-50%,-50%);border-radius:50%;border:3px solid var(--ink);background:var(--bone);color:var(--ink);font-weight:800;font-size:clamp(18px,2.6vw,25px)}
+#marks button[aria-pressed=true]{background:var(--ink);color:var(--bone);border-color:var(--bone);box-shadow:0 0 0 4px var(--ink)}
+</style>
+<header class="band">
+<svg id="sky" viewBox="0 0 1200 420" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<circle cx="1110" cy="92" r="66" fill="#f39a6b"/><circle cx="1110" cy="92" r="50" fill="#ffc593"/>
+<path d="M0 210Q600 90 1200 210V420H0z" fill="#8d1527"/>
+<g id="arch" fill="#5f0d1c"></g>
+<path d="M0 330Q600 268 1200 330V420H0z" fill="#4b0c17"/><path d="M0 372Q600 322 1200 372V420H0z" fill="#2a0a10"/>
+</svg>
+<div class="in">
+<h1>Explosive Bleed Duelist</h1>
+<div id="lvl"><label for="lv">My level</label><button id="ld" aria-label="Level down">&minus;</button><input id="lv" type="number" min="1" max="100" inputmode="numeric"><button id="lu" aria-label="Level up">+</button></div><button id="ck" class="btn">Check my character</button>
+<div id="sword">
+<svg viewBox="0 0 1000 170" aria-hidden="true">
+<defs><linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f7f8"/><stop offset=".5" stop-color="#b9c6cc"/><stop offset=".5" stop-color="#8b9aa3"/><stop offset="1" stop-color="#c3ced3"/></linearGradient><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b2a2c"/><stop offset="1" stop-color="#260c11"/></linearGradient>
+<clipPath id="fu"><path d="M168 68H880L930 85 880 102H168Z"/></clipPath></defs>
+<path d="M160 58H905Q960 66 998 100 950 134 905 142H160Z" fill="#3a0a13" opacity=".55"/>
+<path d="M150 40H905Q965 52 998 85 965 118 905 130H150Z" fill="url(#st)"/>
+<path d="M168 68H880L930 85 880 102H168Z" fill="#6f7d86"/>
+<g clip-path="url(#fu)"><rect id="fill" x="150" y="60" width="100" height="50" fill="#c3102d"/></g>
+<rect x="44" y="70" width="96" height="30" rx="6" fill="url(#gr)"/>
+<path d="M58 70l10 30M76 70l10 30M94 70l10 30M112 70l10 30" stroke="#a06a5a" stroke-width="4"/>
+<circle cx="28" cy="85" r="24" fill="#8b9aa3"/><circle cx="28" cy="85" r="13" fill="#bdeefb"/><path d="M8 72a24 24 0 0 1 40 0" fill="none" stroke="#f4f7f8" stroke-width="4"/>
+<path d="M134 8Q156 26 152 85 156 144 134 162 172 156 174 85 172 14 134 8Z" fill="#c3ced3"/><path d="M152 85Q156 144 134 162 172 156 174 85Z" fill="#7d8b94"/>
+</svg>
+<div id="you">You</div><div id="marks" role="group" aria-label="Look at any step"></div>
+</div>
+</div></header>
+
+<style>
+#hi{background:var(--ice);color:var(--ink)}#hi .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;align-items:center}#hi h3{grid-column:1/-1}#hi ol{margin:0;padding-left:24px;font-size:19px}
+@media(max-width:600px){#hi .in{grid-template-columns:1fr}#hi .btn{justify-self:start}}
+#peek{background:var(--ice);color:var(--ink);padding:9px max(5vw,16px)}#peek .in{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;font-weight:700}#peek button{min-height:44px;padding:6px 16px;border-radius:7px;background:var(--ink);color:var(--bone);font-weight:800}
+.wd{font-weight:inherit;text-decoration:underline dotted 2px;text-underline-offset:4px;display:inline;line-height:inherit;text-align:inherit}
+#soon{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}#soon strong{align-self:center;font-weight:800;margin-right:4px}#soon button{display:flex;gap:10px;align-items:center;min-height:44px;padding:5px 14px 5px 6px;border-radius:9px;background:#f3d9c9;text-align:left;font-weight:700;line-height:1.2}#soon b{background:var(--red);color:#fff;border-radius:6px;padding:6px 9px;font-weight:800;white-space:nowrap}
+#path,#all{grid-column:1/-1}#path summary{cursor:pointer;font-weight:800;min-height:44px;padding-top:9px}
+#ways{display:grid;gap:6px;padding-bottom:6px}#ways button{display:grid;grid-template-columns:54px 1fr auto;gap:12px;align-items:center;text-align:left;padding:9px 14px 9px 9px;border-radius:9px;background:#f3d9c9;line-height:1.25}#ways i{font:800 22px/46px "Alegreya Sans",sans-serif;height:46px;border-radius:8px;background:var(--ink);color:var(--bone);text-align:center}#ways b{display:block;font-weight:800;font-size:19px}#ways em{font-style:normal;font-weight:800;color:var(--red);white-space:nowrap}
+#now{background:var(--bone);color:var(--ink)}
+#now .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:center}
+#now h2{margin-bottom:3px}#goal{font-size:19px}
+#next{grid-column:1/-1;background:var(--ink);color:var(--bone);border-radius:10px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:center}
+#next small{display:block;color:var(--ice);font-size:17px;font-weight:700}#nt{font-size:clamp(21px,2.9vw,26px);font-weight:800;line-height:1.22}
+#nb{display:flex;flex-wrap:wrap;gap:8px}#nb .lnk{min-height:48px;padding:8px 16px;border-radius:7px;background:var(--up);font-weight:700}
+#pips{display:flex;gap:6px}#pips i{width:30px;height:12px;border-radius:6px;background:#d9bfb2}#pips i.on{background:var(--red)}
+#all{grid-column:1/-1}#all summary{cursor:pointer;font-weight:800;min-height:44px;padding-top:9px}
+#todo{list-style:none;margin:0;padding:0}
+#todo label{display:grid;grid-template-columns:28px 1fr;gap:13px;padding:9px 0;cursor:pointer;min-height:44px}
+#todo input{appearance:none;width:28px;height:28px;margin:0;border:3px solid var(--ink);border-radius:5px;cursor:pointer;display:grid;place-items:center}
+#todo input:checked{background:var(--red);border-color:var(--red)}
+#todo input:checked::after{content:"";width:8px;height:14px;border:solid #fff;border-width:0 4px 4px 0;transform:translateY(-2px) rotate(45deg)}
+#todo input:checked+span{opacity:.6;text-decoration:line-through}
+@media(max-width:600px){#next{grid-template-columns:1fr}#now .in{grid-template-columns:1fr}}
+</style>
+<section id="hi" class="band" hidden><div class="in"><h3>New here? Three steps</h3><ol><li>Set your level, then tap <b>Check my character</b>.</li><li>Fix what it tells you, then do the one task on the card below.</li><li>Lost? Tap Search, or tap any underlined word.</li></ol><button class="btn" id="ok">Got it</button></div></section>
+<section id="peek" hidden><div class="in"><span id="pk"></span><button id="bk"></button></div></section>
+<section id="now" class="band"><div class="in">
+<div><h2 id="sn"></h2><p id="goal"></p></div><div id="pips" role="img"></div>
+<div id="next"><div><small id="nl"></small><div id="nt"></div></div><div id="nb"></div></div>
+<div id="soon"></div>
+<details id="all"><summary>See all tasks for this step</summary><ul id="todo"></ul></details>
+<details id="path"><summary>See the whole path, 17 to 85</summary><div id="ways"></div></details>
+</div></section>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--red)}
+#bar{display:flex;gap:10px;align-items:center;max-width:1060px;margin:auto;padding:6px max(5vw,16px) 2px}
+#bar button{min-height:44px;border-radius:8px;font-weight:800;font-size:17px;display:block;padding:4px 14px}#bl0{background:var(--ink);white-space:nowrap;flex:none}#bn{flex:1;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:4px 0!important;font-weight:700!important;visibility:hidden}#bn.on{visibility:visible}
+#fs{background:var(--bone)!important;color:var(--ink);display:flex!important;gap:8px;align-items:center;flex:none}#fs svg{width:21px;height:21px;margin:0}
+#nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));max-width:1060px;margin:auto}
+#nav button{padding:7px 2px 8px;font-weight:800;font-size:clamp(14px,2.2vw,19px);line-height:1.2}
+#nav svg{width:clamp(26px,4.4vw,36px);height:clamp(26px,4.4vw,36px);margin:0 auto 3px}
+#nav button[aria-pressed=true]{background:var(--deep)}
+main{min-height:560px}main section{scroll-margin-top:140px}
+.lead{font-size:20px;margin:6px 0 18px;max-width:38em}
+</style>
+<nav aria-label="Guide sections"><div id="bar"><button id="bl0"></button><button id="bn"></button><button id="fs"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="14"/><path d="M31 31l13 13"/></svg>Search</button></div><div id="nav"></div></nav>
+<main class="band"><div class="in">
+
+<style>
+#fh{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;margin-bottom:14px}
+#arena{border-radius:12px;overflow:hidden;background:#5f0d1c}
+#scene{display:block;width:100%;height:auto}
+#scene g,#scene path{transform-box:view-box}
+#pl,#sw1,#en{transition:transform .45s cubic-bezier(.3,1.3,.6,1)}
+#sw1{transform-origin:176px 196px;transform:rotate(-62deg)}
+[data-a=P] #pl{transform:translateX(150px)}[data-a=P] #sw1{transform:rotate(0)}
+[data-a=K] #pl{transform:translateX(110px)}[data-a=K] #sw1{transform:rotate(-8deg)}
+[data-a=B] #sw1{transform:rotate(-90deg)}
+[data-a=D] #pl{transform:translateX(385px)}[data-a=D] #sw1{transform:rotate(18deg)}
+[data-a=G] #pl{transform:translate(150px,-58px)}[data-a=G] #sw1{transform:rotate(38deg)}
+[data-a=P] #en,[data-a=K] #en,[data-a=G] #en,[data-a=N] #en{transform:translateX(9px)}
+.fx{opacity:0;transition:opacity .3s}
+[data-a=I] #fxI,[data-a=R] #fxR,[data-a=N] #fxN,[data-a=D] #fxD{opacity:1}
+#aura{opacity:0;transition:opacity .3s}.st #aura{opacity:.9}
+#drip{transition:opacity .4s}
+#two{display:none}.dual #two{display:block}
+#cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 34px;padding:16px 20px;background:var(--mid);border-radius:0 0 12px 12px}
+#cap b{display:block;font:700 30px/1.1 "Grenze Gotisch",serif}
+#cap p{font-size:20px}#stn{color:var(--ice);font-weight:800;font-size:17px;min-height:25px}
+.mt{display:grid;grid-template-columns:104px 1fr;gap:10px;align-items:center;font-weight:700;font-size:17px;padding:3px 0}
+.mt div{height:15px;border-radius:8px;background:var(--deep);overflow:hidden}.mt div i{display:block;height:100%;border-radius:8px;transition:width .5s}
+.mt span{display:flex;gap:7px}.mt span i{width:17px;height:17px;transform:rotate(45deg);background:var(--deep);border:2px solid #7a4450}.mt span i.on{background:var(--ice);border-color:var(--ice)}
+#stp{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px}
+#stp button{width:100%;height:100%;min-height:62px;padding:9px 6px;border-radius:8px;background:var(--mid);font-weight:700;font-size:16px;line-height:1.15}
+#stp svg{width:32px;height:32px;margin:0 auto 5px}#stp button[aria-pressed=true]{background:var(--bone);color:var(--red)}#stp button[aria-pressed=true] span{color:var(--ink)}
+.note{font-size:15px;color:var(--soft);margin-top:10px}
+@media(max-width:600px){#cap{grid-template-columns:1fr}#stp span{display:none}#stp svg{margin:auto}}
+</style>
+<section id="v0">
+<div id="fh"><h2>How to fight</h2><div class="seg" id="mode"></div></div>
+<div id="arena">
+<svg id="scene" viewBox="0 0 640 270" role="img" aria-label="A duelist fighting a horned brute, showing the current step">
+<rect width="640" height="270" fill="#7d1525"/><circle cx="500" cy="62" r="40" fill="#f3a06f"/>
+<path d="M0 120Q320 70 640 120V270H0z" fill="#5f0d1c"/><g id="arch2" fill="#3f0913"></g>
+<path d="M0 206Q320 188 640 206V270H0z" fill="#c98a63"/><path d="M0 236Q320 222 640 236V270H0z" fill="#a9694b"/>
+<g id="en">
+<ellipse cx="438" cy="238" rx="92" ry="12" fill="#7a432f"/>
+<path d="M362 236Q352 150 392 124 440 100 484 124 522 152 514 236z" fill="#3b2230"/><path d="M438 108Q470 106 484 124 522 152 514 236H462Q486 160 438 108z" fill="#281420"/>
+<path d="M398 112Q396 74 438 72 480 74 478 112 474 142 438 146 402 142 398 112z" fill="#59384a"/><path d="M438 72Q480 74 478 112 474 142 438 146z" fill="#442838"/>
+<path d="M402 88Q370 84 362 46 388 66 412 72zM474 88Q506 84 514 46 488 66 464 72z" fill="#fff1e4"/>
+<path d="M412 102l18 8-16 6zM464 102l-18 8 16 6z" fill="#ffc593"/><path d="M420 128l6 8 6-8 6 8 6-8 6 8 6-8" fill="none" stroke="#fff1e4" stroke-width="4"/>
+<path d="M364 170Q340 176 336 210l24 6q4-20 14-24zM512 170q24 6 28 40l-24 6q-4-20-14-24z" fill="#3b2230"/>
+<g id="drip" fill="#e01e3c"><path d="M400 168q10 16 0 24-10-8 0-24zM438 158q12 20 0 30-12-10 0-30zM476 172q10 16 0 24-10-8 0-24zM418 200q9 14 0 21-9-7 0-21zM458 202q9 14 0 21-9-7 0-21z"/></g>
+</g>
+<g id="fxN" class="fx" fill="#ff5a6e" stroke="#fff1e4" stroke-width="3"><path d="M352 206l-14-44 26 30zM392 116l-32-34 44 14zM484 116l34-34-46 14zM524 206l16-46-28 32zM438 60l-10-40 22 0z"/></g>
+<g id="fxD" class="fx" stroke="#bdeefb" stroke-width="7" stroke-linecap="round"><path d="M250 168h210M230 196h250M270 222h180"/></g>
+<g id="pl">
+<ellipse cx="140" cy="240" rx="50" ry="9" fill="#7a432f"/>
+<g id="aura" fill="none" stroke="#ff4a62" stroke-width="6"><path d="M92 236Q66 150 140 96 214 150 188 236"/></g>
+<path d="M106 238l6-62q28-16 56 0l6 62-18-10-12 10-8-8-12 8z" fill="#c3102d"/><path d="M142 168q14 0 26 8l6 62-18-10-12 10z" fill="#8f1425"/>
+<path d="M116 178q24-12 48 0l-4 34h-40z" fill="#c3ced3"/><path d="M140 172q12 0 24 6l-4 34h-20z" fill="#8b9aa3"/>
+<path d="M114 158Q110 112 140 110 170 112 166 158L152 170H128z" fill="#dfe6e9"/><path d="M140 110Q170 112 166 158L152 170H140z" fill="#a5b3ba"/>
+<path d="M120 134h40v8h-15v20h-10v-20h-15z" fill="#22090e"/><path d="M112 118Q116 84 146 84 176 88 180 116 160 98 140 104 124 106 112 118z" fill="#c3102d"/>
+<path d="M160 180l18 12-6 12-18-10z" fill="#c3ced3"/>
+<g id="sw1"><path d="M190 188h118l20 8-20 8H190z" fill="#f4f7f8"/><path d="M190 196h138l-20 8H190z" fill="#a5b3ba"/><path d="M184 178h9v36h-9z" fill="#ffc593"/><path d="M160 192h26v8h-26z" fill="#5b2a2c"/><g id="two" transform="rotate(26 176 196)"><path d="M190 188h118l20 8-20 8H190z" fill="#f4f7f8"/><path d="M190 196h138l-20 8H190z" fill="#a5b3ba"/><path d="M184 178h9v36h-9z" fill="#ffc593"/></g></g>
+<g id="fxI" class="fx" fill="none" stroke="#fff1e4" stroke-width="6" stroke-linecap="round"><path d="M188 118q16 22 0 46M210 104q26 36 0 74M232 90q36 50 0 102"/></g>
+<g id="fxR" class="fx" fill="#ffb066"><path d="M84 236q-14-40 8-66 0 20 12 26 0-40 22-62-4 40 10 52 6-34 24-50-4 34 10 46 8-14 8-26 24 40 8 80z" opacity=".8"/></g>
+</g>
+</svg>
+<div id="cap"><div><b id="cn"></b><p id="cd"></p><div id="stn"></div></div><div id="mts"></div></div>
+</div>
+<ol id="stp"></ol>
+<p class="note">Tap a step to see it. The bars show the idea, not real numbers.</p>
+</section>
+
+<style>
+#gems{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.sk{background:var(--mid);border-radius:12px;padding:16px 18px}
+.sk h3{display:flex;gap:12px;align-items:center;font-size:25px}.sk h3 svg{width:46px;height:46px;padding:8px;border-radius:50%;background:var(--red);flex:none}
+.sk ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(82px,1fr));gap:12px 8px}
+.sk li{text-align:center;font-weight:700;font-size:16px;line-height:1.2}.sk li svg{display:block;width:52px;height:52px;margin:0 auto 5px}.sk li small{display:block;font-size:15px;color:var(--soft)}
+.sk p{margin-top:12px;color:var(--soft)}
+#sets{margin-top:32px}#sets ol{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#sets li{background:var(--steel);color:var(--ink);border-radius:12px;padding:16px 14px;text-align:center;font-size:17px;line-height:1.25}
+#sets svg{display:block;height:92px;margin:0 auto 10px}#sets b{display:block;font-size:19px;font-weight:800;margin-bottom:4px}
+@media(max-width:600px){#sets ol{grid-template-columns:1fr}#sets li{display:grid;grid-template-columns:52px 1fr;text-align:left;align-items:center;gap:0 14px}#sets svg{height:64px;margin:0;grid-row:1/3}#sets b{margin:0;align-self:end}#sets span{align-self:start}}
+</style>
+<section id="v1" hidden><h2>Put these gems in</h2><p class="lead" id="gl"></p><div id="gems"></div><div id="sets"></div></section>
+
+<style>
+#rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:18px 32px;align-items:start}
+#map{display:block;width:100%;height:auto;max-height:640px;background:#120508;border-radius:12px}
+#legs{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#legs button{width:100%;text-align:left;display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:10px 14px;border-radius:10px;background:var(--mid);min-height:58px}
+#legs i{width:38px;height:38px;border-radius:50%;background:var(--ice);color:var(--ink);font:800 19px/38px "Alegreya Sans",sans-serif;text-align:center}
+#legs b{display:block;font-size:20px;line-height:1.2}#legs em{font-style:normal;font-weight:800;color:var(--ice);white-space:nowrap}
+#legs span span{display:none;color:var(--soft);font-size:17px;margin-top:4px}
+#legs button[aria-pressed=true]{background:var(--bone);color:var(--ink)}#legs button[aria-pressed=true] span span{display:block;color:#5a2d38}#legs button[aria-pressed=true] em{color:var(--red)}#legs button[aria-pressed=true] i{background:var(--red);color:#fff}
+</style>
+<style>#wsp{margin-top:12px;padding:14px 16px;border-radius:10px;background:var(--up);font-size:17px}#wsp b{display:block;font-size:19px}#legs .hv{display:inline-block;font-size:15px;font-weight:800;color:var(--ice)}#legs button[aria-pressed=true] .hv{color:var(--red);display:inline-block}</style><section id="v2" hidden><h2>Spend points in this order</h2><p class="lead" id="rt"></p><div id="rg"><svg id="map" role="img" aria-label="Map of the passive tree route for this step"></svg><div><ol id="legs"></ol><div id="wsp"><b>Weapon set points</b> <span></span></div></div></div></section>
+
+<style>
+#dw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px 34px;align-items:start}
+#doll{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;background:var(--mid);border-radius:14px;padding:14px;max-width:460px}
+#doll button{border-radius:10px;background:var(--deep);padding:10px 4px 9px;font-weight:700;font-size:16px;color:var(--soft)}
+#doll svg{display:block;width:54px;height:54px;margin:0 auto 5px}
+#doll button[aria-pressed=true]{background:var(--bone);color:var(--ink)}
+#it h3{font-size:34px}#it>p{font-size:21px;margin-top:6px}#it .rn{font-weight:800;color:var(--ice);font-size:18px}
+.bl{margin-top:16px}.bl b{font-size:21px;font-weight:800}.bl p{color:var(--soft);font-size:17px}
+.bl svg{display:block;height:34px;max-width:100%;margin:5px 0}
+#need{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:30px;background:var(--red);border-radius:12px;padding:18px 22px}#need b{display:block;font:700 44px/1 "Grenze Gotisch",serif}#need p{flex:1 0 100%}
+#tools{background:var(--steel);color:var(--ink);border-radius:14px;padding:20px;margin-top:30px}
+#tools h3{margin-bottom:12px}#tools .seg{margin-bottom:20px}#tools .seg button{background:#9fb0b8}#tools .seg button[aria-pressed=true]{background:var(--ink);color:var(--bone)}
+.pane{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px 40px;align-items:start}
+.f{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}.f b{flex:1 0 100%;font-size:19px}
+.f label{flex:1 1 78px;font-size:15px;font-weight:700}
+.f input{display:block;width:100%;height:46px;margin-top:3px;padding:0 10px;border:3px solid var(--ink);border-radius:7px;background:#fff;color:var(--ink);font:700 18px "Alegreya Sans",sans-serif}
+.res>strong{display:block;font:700 30px/1.1 "Grenze Gotisch",serif;margin-bottom:12px}
+.bar{margin-bottom:12px;font-weight:700}.bar div{height:20px;background:#95a5ad;border-radius:10px;overflow:hidden;margin-top:3px}.bar i{display:block;height:100%;background:var(--red)}
+.mini{min-height:44px;padding:6px 14px;border-radius:7px;background:var(--ink);color:var(--bone);font-weight:700;margin:0 8px 8px 0}
+#rx{display:block;padding:14px;background:var(--ink);color:var(--bone);border-radius:7px;font:16px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;margin-bottom:12px;user-select:all}
+</style>
+<section id="v3" hidden><h2>What to wear</h2><p class="lead">Tap a slot.</p>
+<div id="dw"><div id="doll"></div><div id="it" aria-live="polite"></div></div><div id="need"></div>
+<div id="tools"><h3>Check my gear</h3>
+<div class="seg"><button id="t0">Compare swords</button><button id="t1">Resistances</button><button id="t2">Two swords yet?</button><button id="t3">Shop search</button></div>
+<div class="pane" id="p-0"><div>
+<div class="f"><b>Sword I use now</b><label>Low damage<input id="g-a1" type="number" min="0" step="any" inputmode="decimal"></label><label>High damage<input id="g-a2" type="number" min="0" step="any" inputmode="decimal"></label><label>Attacks/sec<input id="g-a3" type="number" min="0" step="any" inputmode="decimal"></label></div>
+<div class="f"><b>Sword I found</b><label>Low damage<input id="g-b1" type="number" min="0" step="any" inputmode="decimal"></label><label>High damage<input id="g-b2" type="number" min="0" step="any" inputmode="decimal"></label><label>Attacks/sec<input id="g-b3" type="number" min="0" step="any" inputmode="decimal"></label></div>
+</div><div class="res" id="r-0" aria-live="polite"></div></div>
+<div class="pane" id="p-1"><div class="f"><b>From your character sheet</b><label>Fire %<input id="g-fire" type="number" step="any"></label><label>Cold %<input id="g-cold" type="number" step="any"></label><label>Lightning %<input id="g-light" type="number" step="any"></label></div><div class="res" id="r-1" aria-live="polite"></div></div>
+<div class="pane" id="p-2"><div>
+<div class="f"><b>Me</b><label>Strength<input id="g-str" type="number" min="0" step="any" inputmode="decimal"></label><label>Dexterity<input id="g-dex" type="number" min="0" step="any" inputmode="decimal"></label></div>
+<div class="f"><b>What one sword normally needs</b><label>Strength<input id="g-rs" type="number" min="0" step="any" inputmode="decimal"></label><label>Dexterity<input id="g-rd" type="number" min="0" step="any" inputmode="decimal"></label></div>
+<button class="mini" id="gs">Greatsword</button><button class="mini" id="hl">Holy Longsword</button></div><div class="res" id="r-2" aria-live="polite"></div></div>
+<div class="pane" id="p-3"><div><code id="rx">"\d+% i.+mov|all melee|to attacks$|d physical dam|um life|spirit"</code><button class="mini" id="cp">Copy</button></div><div class="res"><strong>Useful gear lights up</strong>Paste it, quotes included, into the search box at a vendor or your stash. If the box cuts it off, delete <b>|spirit</b>.</div></div>
+</div></section>
+
+<style>
+#bl{display:grid;gap:12px}
+#bl details{background:var(--mid);border-radius:12px;padding:0 18px}
+#bl summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:58px 1fr 22px;gap:14px;align-items:center;padding:13px 0}#bl summary::after{content:"";width:12px;height:12px;border:solid var(--ice);border-width:0 4px 4px 0;transform:rotate(45deg)}#bl [open] summary::after{transform:rotate(-135deg)}#bl summary::-webkit-details-marker{display:none}
+#bl summary svg{width:58px;height:58px}#bl b{display:block;font:700 27px/1.1 "Grenze Gotisch",serif}#bl small{font-size:16px;color:var(--soft)}
+#bl ol{list-style:none;margin:0;padding:0 0 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}
+#bl li{background:var(--up);border-radius:9px;padding:12px 14px;font-size:19px;line-height:1.32}
+</style>
+<section id="v4" hidden><h2>Bosses at this level</h2><p class="lead" id="bt"></p><div id="bl"></div></section>
+
+<style>
+#probs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px;margin-top:16px}
+#probs button{min-height:62px;padding:10px 14px;border-radius:10px;background:var(--red);font-weight:800;font-size:19px;line-height:1.15}
+#probs button[aria-pressed=true]{background:var(--bone);color:var(--ink)}
+#fixout{list-style:none;counter-reset:n;margin:18px 0 34px;padding:0;display:grid;gap:9px;min-height:190px;align-content:start}
+#fixout li{counter-increment:n;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:center;background:var(--mid);border-radius:10px;padding:12px 16px;font-size:20px}
+#fixout li::before{content:counter(n);width:38px;height:38px;border-radius:50%;background:var(--ice);color:var(--ink);font-weight:800;line-height:38px;text-align:center}
+#glo{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 34px}#glo button{min-height:44px;padding:6px 15px;border-radius:8px;background:var(--up);font-weight:700}
+#cmp summary{font:700 27px/1.2 "Grenze Gotisch",serif;cursor:pointer;min-height:44px;padding-top:6px}#cmp p{margin:10px 0 16px;max-width:40em}
+#rows{display:grid;gap:8px}
+#rows div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1.3fr);gap:6px 24px;padding:15px 18px;border-radius:10px;background:var(--mid)}
+#rows div:first-child{background:var(--bone);color:var(--ink)}#rows b{font-size:20px;line-height:1.2;font-weight:800}
+#rows small{display:block;font-size:15px;font-weight:700;opacity:.8}
+@media(max-width:600px){#rows div{grid-template-columns:1fr}}
+</style>
+<section id="v5" hidden><h2>What feels wrong?</h2><div id="probs"></div><ol id="fixout"></ol>
+<h2>What does that word mean?</h2><div id="glo"></div>
+<details id="cmp"><summary>Why this build and not another?</summary>
+<p>Nobody has published a fair damage test between these, so this is a judgement on fit. If you mostly want the fastest map clear, Eviscerate is still the top choice.</p>
+<div id="rows"></div></details></section>
+</div></main>
+
+<style>
+footer{font-size:16px;color:var(--soft);background:var(--mid)}footer a{color:var(--ice)}footer summary{cursor:pointer;min-height:44px;padding-top:9px;font-weight:700}
+</style>
+<style>
+dialog{border:0;padding:0;color:var(--ink);background:var(--bone);border-radius:14px;width:min(620px,calc(100vw - 24px));max-height:min(80vh,720px);overflow:auto}dialog::backdrop{background:rgba(18,5,8,.72)}
+#find{margin-top:7vh}#find form{position:sticky;top:0;background:var(--bone);display:grid;grid-template-columns:1fr auto;gap:10px;padding:16px}
+#q{height:50px;border:3px solid var(--ink);border-radius:8px;padding:0 14px;font:700 19px "Alegreya Sans",sans-serif;background:#fff;color:var(--ink)}
+#res{padding:0 16px 16px;display:grid;gap:6px}#res button{text-align:left;padding:10px 14px;border-radius:9px;background:#f3d9c9;line-height:1.25;min-height:50px}#res b{display:block;font-weight:800;font-size:19px}#res p{padding:6px 2px}
+#word{margin:auto auto 18px;padding:20px 22px 22px}#word h3{font-size:32px;margin-bottom:6px}#word p{font-size:20px;margin-bottom:16px}
+</style>
+<dialog id="find" aria-label="Search the guide"><form method="dialog"><input id="q" type="text" placeholder="Try mana, Jamanra or Skewer" autocomplete="off" aria-label="Search"><button class="btn" style="background:var(--ink);color:var(--bone)">Close</button></form><div id="res"></div></dialog>
+<dialog id="word"><h3 id="wt"></h3><p id="wm"></p><form method="dialog"><button class="btn" style="background:var(--ink);color:var(--bone)">Got it</button></form></dialog>
+<style>
+#chk form,#cr{padding:20px 22px}#chk h3{font-size:32px}#chk fieldset{border:0;margin:18px 0 0;padding:0}#chk legend{font-weight:800;font-size:19px;padding:0 0 8px}
+#chk .ch{display:flex;flex-wrap:wrap;gap:8px}#chk .ch button{min-height:46px;padding:7px 16px;border-radius:8px;background:#f3d9c9;font-weight:700}#chk .ch button[aria-pressed=true]{background:var(--ink);color:var(--bone)}
+#chk select{width:100%;height:50px;border:3px solid var(--ink);border-radius:8px;padding:0 10px;font:700 18px "Alegreya Sans",sans-serif;background:#fff;color:var(--ink)}
+#cr ol{list-style:none;counter-reset:n;margin:14px 0 18px;padding:0;display:grid;gap:8px}#cr li{counter-increment:n;display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center;background:#f3d9c9;border-radius:10px;padding:12px 14px;line-height:1.28}#cr li::before{content:counter(n);width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;line-height:36px;text-align:center}#cr li b{display:block;font-size:20px}#cr li button{min-height:44px;padding:5px 13px;border-radius:7px;background:var(--ink);color:var(--bone);font-weight:700}
+#cr h4{font-size:19px;margin:0 0 4px}.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.dk{background:var(--ink);color:var(--bone)}
+@media(max-width:480px){#cr li{grid-template-columns:38px 1fr}#cr li button{grid-column:2;justify-self:start}}
+</style>
+<dialog id="chk" aria-label="Check my character"><form id="cf" method="dialog"></form><div id="cr" hidden></div></dialog>

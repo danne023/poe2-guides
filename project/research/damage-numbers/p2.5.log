@@ -1,0 +1,24 @@
+Loading main script...
+Loading passive tree data for version '1_0'...
+Loading passive tree assets...
+Processing tree...
+missing node 24665
+missing node 63710
+missing node 35715
+missing node 28429
+missing node 26353
+missing node 950
+missing node 53403
+missing node 50198
+missing node 10889
+missing node 51916
+missing node 54579
+missing node 16732
+Startup time: 0 ms
+Uniques loaded
+Rares loaded
+start                                        pts 64 | DPS 388465 | life 2507 armour 10361 res 75/70/60/20 EHP 10025 | str 281 dex 66 frenzy 3 crit 5 hit% 95
+w=2.5                                        pts 108 | DPS 515676 | life 2567 armour 21294 res 75/75/65/20 EHP 20587 | str 341 dex 76 frenzy 3 crit 5 hit% 99
+  	Backup Plan(2), Shockproof(4), Brutal(2), Smash(2), Saqawal's Talon(4), Saqawal's Hide(1), Curved Weapon(1), Leather Bound Gauntlets(7), Defiance(3), Knight of Izaro(8), Heavy Weaponry(3), Afterimage(5), General's Bindings(2)
+cost	323	leech	385.50923266886	cycle s	1.5318650701156	burst s	1.1882756799578
+IDS	23797 16744 24748 65324 6529 62237 53647 64471 34433 32354 4716 17686 43575 41512 37612 13279 61657 17750 54099 58528 9863 46475 41147 58109 51446 6626 24009 28175 31370 658 17150 45363 35743 59281 1221 5710 8493 32448 13708 36170 23888 53853 1861 29399

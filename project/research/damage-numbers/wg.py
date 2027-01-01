@@ -1,0 +1,7 @@
+from pob import L
+L.execute(open('/home/claude/pob2/lib.lua').read())
+L.execute('''newBuild()
+for _,w in ipairs{"Brutality I","Brutality II","Prolonged Duration I","Unleash","Magnified Area I","Magnified Area II","Multishot I","Multishot II","Last Gasp","Fire Attunement","Rapid Attacks I","Rapid Casting II","Elemental Armament II","Feeding Frenzy I","Feeding Frenzy II","Meat Shield II","Muster","Concentrated Area","Bleed III","Rage III","Heavy Swing","Heft","Shock","Overamplification","Elemental Penetration","Danse Macabre","Cooldown Recovery II","Living Bomb","Detonate Dead","Commandment","Bidding II","Sacrificial Lamb I","Heightened Curse"} do local ok for id,g in pairs(data.gems) do if g.name==w then ok=1 print("Q",w,g.Tier,g.reqStr>0 and "STR" or g.reqDex>0 and "DEX" or "INT",g.grantedEffect.support and "sup" or "skill") break end end if not ok then print("Q??",w) end end
+for _,w in ipairs{"Bind Spectre","Demon Magus","Spectre: {0} ","Vassal of K'Tash","Pain Offering","Skeletal Warrior"} do for id,g in pairs(data.skills) do if g.name==w then print("D",w,id,g.description) end end end
+for id,n in pairs(build.spec.tree.nodes) do if n.ascendancyName=="Infernalist" and n.type=="Notable" then print("I",n.dn,table.concat(n.sd or {}," / ")) end end
+for id,g in pairs(data.gems) do if g.name:find("Spectre") or g.name:find("Magus") then print("GN",g.name,g.Tier,(g.grantedEffect.description or ""):sub(1,400)) end end''')
