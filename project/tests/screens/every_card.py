@@ -17,6 +17,6 @@ with sync_playwright() as p:
     for g in sys.argv[1:] or C:
         for w,h,k in((1080,820,1),(460,740,1),(340,400,1),(760,560,1.3),(460,900,1.6),(1500,1000,1.6)):
             q=b.new_page(viewport={'width':w,'height':h});er=[];q.on('pageerror',lambda e:er.append(str(e)[:200]));q.add_init_script(I);q.goto('file://'+ROOT+f'build/test-pages/{g}.html?s=a')
-            q.evaluate("([big,k])=>{__f('mode',big);__f('log',{on:true,f:'x'});for(let i=0;i<Math.round((k-1)*10);i++){document.querySelector('#ov [data-o=set]').click();document.querySelector('#ov [data-k=\"1\"]').click();document.querySelector('#ov [data-o=set]').click()}document.querySelector('#ov [data-t=tree]').click();}",[w>740,k])
+            q.evaluate("([big,k])=>{__f('mode',big);__f('start',{a:false});__f('log',{on:true,f:'x'});for(let i=0;i<Math.round((k-1)*10);i++){document.querySelector('#ov [data-o=set]').click();document.querySelector('#ov [data-k=\"1\"]').click();document.querySelector('#ov [data-o=set]').click()}document.querySelector('#ov [data-t=tree]').click();}",[w>740,k])
             L=list(range(1,101)) if w==1080 else [1,2,5,9,16,23,31,45,52,66,80,100]
             r=q.evaluate(JS.replace('CL',repr(C[g])),[L,['now','tree','combo','skills','gear','boss']]);print(g,w,h,k,'cards',r[0],r[1],er[:3],flush=True);q.close()

@@ -5,37 +5,37 @@
   "note": []
  },
  "app": {
-  "v": 600,
-  "n": "0.6.0",
+  "v": 700,
+  "n": "0.7.0",
   "note": [
-   "New look: darker and calmer, closer to the game",
-   "One plain font that is easier to read",
-   "Every group has its own box with a title and lines",
-   "Messages no longer cover your buttons"
+   "Points are counted from the quests you finished",
+   "The map moves softly and shows the way to any point",
+   "New: your road, a small map, and what your tree gives you",
+   "Gear like your inventory, and your combo step by step"
   ]
  },
  "dagger": {
-  "v": 1,
+  "v": 2,
   "note": [
-   "First version"
+   "Right number of points, and the new dark look"
   ]
  },
  "shadow": {
-  "v": 1,
+  "v": 2,
   "note": [
-   "First version"
+   "Right number of points, and a wrong title fixed"
   ]
  },
  "witch": {
-  "v": 1,
+  "v": 2,
   "note": [
-   "First version"
+   "Right number of points, and the new dark look"
   ]
  },
  "duelist": {
-  "v": 1,
+  "v": 2,
   "note": [
-   "First version"
+   "Right number of points, and a wrong title fixed"
   ]
  }
 }

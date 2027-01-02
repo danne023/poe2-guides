@@ -116,6 +116,9 @@ addEventListener('resize',fit);on()}
 </script>
 <nav aria-label="Guide sections">''')
 r("add('Where to farm'","add('Text size and eyesight','Bigger text, far-sighted, near-sighted, plain letters',()=>$('aa').click(),'font big small glasses read zoom accessibility');add('Where to farm'")
-s,k=re.subn(r'Checked December \d+, 2026, patch 1\.0\.1\.','Checked January 1, 2027, patch 1.0.1, Hotfix 9.',s);assert k==1,k
+s,k=re.subn(r'Checked December \d+, 2026, patch 1\.0\.1\.','Checked January 2, 2027, patch 1.0.1, Hotfix 10.',s);assert k==1,k
 r('Farming: <a','Game file: <a href="https://www.pathofexile.com/developer/docs/game#buildplanner">the game\u2019s own rules for build files</a>. Act bosses: RaidDex, RPGStash, xBoosty and Output Lag, compared with each other. Farming: <a')
+# the special screen has its own title in every build
+for k,(t,d) in {'shadow':('Trap board','Throw traps on a small map and see what you hit.'),'duelist':('Chain reaction','Blow up a whole pack with one hit.')}.items():
+    if k==C:s,n=re.subn(r'>My army</h2>(\s*<p[^>]*>)[^<]*</p>',lambda m:f'>{t}</h2>'+m[1]+d+'</p>',s);assert n==1,n
 open(F,'w').write(s);print(C,len(s)//1024,'KB')

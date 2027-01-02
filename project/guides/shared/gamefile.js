@@ -2,13 +2,13 @@
 const IDS=__IDS__;
 const plainT=t=>String(t||'').replace(/<[^>]*>/g,'').replace(/[{}]/g,'').replace(/[\u2018\u2019]/g,"'").replace(/[\u201c\u201d]/g,'"');
 const gcode=n=>{const c=IDS.g[n.replace(/\u2019/g,"'")];return c&&c.replace(/^~/,'Metadata/Items/Gem/').replace(/^=/,'Metadata/Items/Gems/')};
-const pointLv=n=>{for(let v=1;v<100;v++)if(pts(v)>=n)return v;return 100};
+const pointLv=(n,f=pts)=>{for(let v=1;v<100;v++)if(f(v)>=n)return v;return 100};
 /* look at the guide as if you were another level, then put everything back */
-const asIf=(end,v,f,own)=>{const K=st.k,I=st.i,L=lv;st.k={...K,end:[end,1],tw:['',1],tr:[own||'',1]};lv=v;st.i=at(v);setPath();try{return f()}finally{st.k=K;st.i=I;lv=L;setPath()}};
+const asIf=(end,v,f,own)=>{const K=st.k,I=st.i,L=lv;st.k={...K,end:[end,1],tw:['',1],bk:['1'.repeat(12),1],tr:[own||'',1]};lv=v;st.i=at(v);setPath();try{return f()}finally{st.k=K;st.i=I;lv=L;setPath()}};
 const gameBuild=end=>{const S=IDS.p.split('|'),out=[],add=(i,a,b,n)=>{const t=tn(i),y=isAt(i)?IDS.attr:why[t];out.push({id:S[i],level_interval:[a,b],additional_text:plainT(`Point ${n}`+(y?`: ${y}`:''))})};
  /* passives: the order of the guide, with the level at which you can have each point */
- const s0=asIf('b',65,()=>plan().seq),n0=Math.min(pts(65),s0.length),own=new Set(s0.slice(0,n0)),P1=asIf(end,100,()=>{const p=plan();return{seq:p.seq,ex:new Set(p.extra)}},enc(own)),ex=[...own].filter(i=>P1.ex.has(i)).length;
- s0.slice(0,n0).forEach((i,k)=>add(i,pointLv(k+1),P1.ex.has(i)?65:100,k+1));P1.seq.forEach((i,k)=>add(i,Math.max(n0<pts(65)?pointLv(n0+k+1):66,pointLv(n0-ex+k+1)),100,n0-ex+k+1));
+ const s0=asIf('b',65,()=>plan().seq),n0=Math.min(pts0(65),s0.length),own=new Set(s0.slice(0,n0)),P1=asIf(end,100,()=>{const p=plan();return{seq:p.seq,ex:new Set(p.extra)}},enc(own)),ex=[...own].filter(i=>P1.ex.has(i)).length;
+ s0.slice(0,n0).forEach((i,k)=>add(i,pointLv(k+1,pts0),P1.ex.has(i)?65:100,k+1));P1.seq.forEach((i,k)=>add(i,Math.max(n0<pts0(65)?pointLv(n0+k+1,pts0):66,pointLv(n0-ex+k+1,pts0)),100,n0-ex+k+1));
  const ST=asIf(end,100,()=>stages.map(s=>({l:s.l,t:s.t.map(x=>x[1]).join(' ')}))),all=ST.map(s=>s.t).join(' ');
  IDS.picks.forEach(([r,l,L])=>{if(new RegExp(r).test(all))L.forEach(([id,t])=>out.push({id,level_interval:[l,100],additional_text:plainT(t)}))});
  /* skills: one entry each, and every support gem with the levels where you want it */

@@ -15,11 +15,12 @@ def guides():
     for c in('shadow','dagger','witch'):run(f'guides/{c}','python3','build.py')                                # the other builds start from it
     for c in('shadow','dagger','witch','duelist'):
         run('guides/shared','python3','finish.py',f'{ROOT}/build/guides/{c}.html',c)
+        run('tools','python3','new_look.py',f'{ROOT}/build/guides/{c}.html')
         run('tools','python3','add_fonts.py',f'{ROOT}/build/guides/{c}.html',f'{ROOT}/build/site/{c}.html')
     for f in os.listdir(f'{ROOT}/website-src'):shutil.copy(f'{ROOT}/website-src/{f}',f'{ROOT}/build/site/{f}')
     print('guides: build/site')
 def parts():
-    guides();shutil.rmtree(f'{ROOT}/build/program',ignore_errors=True);shutil.copytree(f'{ROOT}/overlay/program',f'{ROOT}/build/program');run('tools','python3','make_parts.py');run('tools','node','make_test_pages.js');print('update files: build/site/app')
+    guides();shutil.rmtree(f'{ROOT}/build/program',ignore_errors=True);shutil.copytree(f'{ROOT}/overlay/program',f'{ROOT}/build/program');run('tools','python3','make_parts.py');run('tools','node','make_test_pages.js');run('tools','node','make_web_window.js');print('update files: build/site/app')
 def windows():
     parts()
     if not os.path.isdir(f'{ROOT}/overlay/node_modules'):run('overlay','npm','ci')

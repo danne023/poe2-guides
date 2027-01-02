@@ -100,7 +100,16 @@ const soon=[[6,'Intimidate'],[10,'Herald of Blood'],[14,'Perforate and Rending D
 const old17=()=>!val('lv')&&Object.keys(st.k).some(k=>/^[ab]\d$/.test(k)&&val(k));
 let lv=+val('lv')||(old17()?17:1);
 const spot=v=>{const i=at(v),a=stages[i],b=stages[i+1];return b?pos(i)+(v-a.l)/(b.l-a.l)*(pos(i+1)-pos(i)):Math.min(97,pos(i)+(v-85)*.3)};
-const pts=v=>v-1+(v<10?0:v<12?2:v<18?4:v<31?8:v<45?12:v<53?16:v<59?20:24);
+/* skill points: one for each level, and 2 for each of 12 quests. A quest counts when you ticked it, or when you are past its place on the road.
+   Then the number is the same as in the game. It used to be a guess from the level alone */
+let bkL=null;const bkZ=()=>bkL||(bkL=Z.map((z,i)=>({i,l:z.l,n:z.n})).filter(({i})=>/^2 passive points/.test(Z[i].r||''))),bkN=['The Crowbell','Una\u2019s lute','Kabala','The Final Letter','Mighty Silverfist','The Sacrificial Heart','Omniphobia','The three tests','Thrax','Armando\u2019s book','Oriana\u2019s book','Doryani\u2019s gift'];
+const bkOn=j=>{const s=(val('bk')||'')[j];return s==='1'||s!=='0'&&bkZ()[j].i<here()},bkDone=()=>bkZ().reduce((n,q,j)=>n+bkOn(j),0);
+const bkTap=j=>{const s=[...String(val('bk')||'').padEnd(12,'-')];s[j]=bkOn(j)?'0':'1';put('bk',s.join(''))};
+/* the plan for any character: every quest done at its level */
+const pts0=v=>v-1+2*bkZ().filter(q=>q.l<=v).length;
+const pts=v=>v<lv?Math.min(pts0(v),v-1+2*bkDone()):v-1+2*(bkDone()+(v>lv?bkZ().filter((q,j)=>!bkOn(j)&&q.l<=v&&q.l>lv).length:0));
+const bkShow=()=>{const a=Z[Math.min(here(),Z.length-1)].a;return bkZ().map((q,j)=>({...q,j,on:bkOn(j)})).filter(q=>Z[q.i].a<=a||q.on)};
+const bkHtml=()=>bkShow().map(q=>`<button data-bk="${q.j}" aria-pressed="${q.on}"><i></i><span><b>${bkN[q.j]}</b>${acts[Z[q.i].a].n}, ${q.n}</span></button>`).join('');
 $('marks').innerHTML=stages.map((s,i)=>`<span style="left:${pos(i)}%">${s.l}</span>`).join('');
 const setLv=(v,keep)=>{v=Math.max(1,Math.min(100,Math.round(+v)||1));lv=v;if(!keep)put('lv',v);st.i=at(v);save();draw()};
 const jump=(i,v)=>{if(i!=null&&i!==st.i){st.i=i;save();draw()}if(v!=null){view(v);document.querySelector('nav').scrollIntoView({block:'start'})}};

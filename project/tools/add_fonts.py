@@ -2,7 +2,7 @@
 import os;ROOT=os.environ['PROJECT']+'/'
 import base64,re,sys
 src,out=sys.argv[1:3];s=open(src).read();css=''
-for pkg,fam,ws in (('grenze-gotisch','Grenze Gotisch',(600,700)),('alegreya-sans','Alegreya Sans',(400,500,700,800))):
+for pkg,fam,ws in (('source-sans-3','Source Sans 3',(400,600,700)),):
     for w in ws:
         p=ROOT+f'guides/fonts/{pkg}-latin-{w}-normal.woff2'
         css+=f"@font-face{{font-family:'{fam}';font-weight:{w};font-display:swap;src:url(data:font/woff2;base64,{base64.b64encode(open(p,'rb').read()).decode()}) format('woff2')}}\n"

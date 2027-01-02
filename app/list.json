@@ -6,66 +6,66 @@
   "note": []
  },
  "app": {
-  "v": 600,
-  "n": "0.6.0",
-  "file": "app-600.gz",
-  "sha": "0491aa72b749bf022a140a2fc33a0ca1fd53f1db23eaf1af4c4ae3bc42502351",
-  "size": 135711,
+  "v": 700,
+  "n": "0.7.0",
+  "file": "app-700.gz",
+  "sha": "20c9e9782db99c2ebe57f17538488c36667eb0ecd73d3febe04596d817a73f48",
+  "size": 141049,
   "api": 1,
   "note": [
-   "New look: darker and calmer, closer to the game",
-   "One plain font that is easier to read",
-   "Every group has its own box with a title and lines",
-   "Messages no longer cover your buttons"
+   "Points are counted from the quests you finished",
+   "The map moves softly and shows the way to any point",
+   "New: your road, a small map, and what your tree gives you",
+   "Gear like your inventory, and your combo step by step"
   ]
  },
  "builds": [
   {
    "id": "dagger",
-   "v": 1,
+   "v": 2,
    "n": "Nightfall Assassin Shadow",
-   "file": "dagger-1.gz",
-   "sha": "05cc9e4ea771af26e10e289bfe9d1c6a3d0be58fd91bc7a6e4fb68f7cc229f72",
-   "size": 288087,
+   "file": "dagger-2.gz",
+   "sha": "208324ba2ce266ea163bbd58ef7b7b14db123b40972f3586211108295b64549d",
+   "size": 204960,
    "api": 1,
    "note": [
-    "First version"
+    "Right number of points, and the new dark look"
    ]
   },
   {
    "id": "shadow",
-   "v": 1,
+   "v": 2,
    "n": "Trap Infiltrator Shadow",
-   "file": "shadow-1.gz",
-   "sha": "a6772a0782af05529f0dc5f448c3bcf1eade48868724375980677be25db614fd",
-   "size": 290040,
+   "file": "shadow-2.gz",
+   "sha": "c54a5486dc4dbf8f801979a39f529bb10e60bd1ddc721631411aae1ed5435ed9",
+   "size": 206819,
    "api": 1,
    "note": [
-    "First version"
+    "Right number of points, and a wrong title fixed"
    ]
   },
   {
    "id": "witch",
-   "v": 1,
+   "v": 2,
    "n": "Minion Army Witch",
-   "file": "witch-1.gz",
-   "sha": "adbbfe82934e4f9b7a14123fe79450610eba1b857766e88a459c9cdce2e6fb1e",
-   "size": 301342,
+   "file": "witch-2.gz",
+   "sha": "473ddbf303b53097cc35ad53426facb2134b1c22a36f9b62cc818d787b891b79",
+   "size": 217924,
    "api": 1,
    "note": [
-    "First version"
+    "Right number of points, and the new dark look"
    ]
   },
   {
    "id": "duelist",
-   "v": 1,
+   "v": 2,
    "n": "Explosive Bleed Duelist",
-   "file": "duelist-1.gz",
-   "sha": "afc8a84c17feda3563ce7d34d94f428e578560f658391d0205aaf3b0385b21db",
-   "size": 303492,
+   "file": "duelist-2.gz",
+   "sha": "12c8deae2d0b0baced634f1fd00037794e4a4674addb5d6c5c01a35a1d7a63c2",
+   "size": 220198,
    "api": 1,
    "note": [
-    "First version"
+    "Right number of points, and a wrong title fixed"
    ]
   }
  ]
